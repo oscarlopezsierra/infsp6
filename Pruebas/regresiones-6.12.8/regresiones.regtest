@@ -1,0 +1,78 @@
+* sacar_de_recipiente_cerrado
+> saca rubi de cofre
+Por desgracia el cofre está cerrado.
+> saca perla de caja
+Por desgracia la caja está cerrada.
+
+* modos_de_descripcion
+> breve
+Juego de regresiones está ahora en su modo normal
+> largo
+Juego de regresiones está ahora en su modo "largo"
+> superbreve
+Juego de regresiones está ahora en su modo "superbreve"
+
+* transcripcion
+> transcripcion
+>{fileref_prompt} transcripcion
+/^Iniciando la transcripción de$
+/^Juego de regresiones$
+> transcripcion
+La transcripción ya estaba activada.
+
+* objetos_concordancia
+> ponte botas
+> ponte gorro
+> come manzana
+> come pasteles
+> objetos
+las botas   (puestas)
+el gorro   (puesto)
+la manzana   (perdida)
+los pasteles   (perdidos)
+
+* baja_objeto
+> baja mesa
+No es algo donde puedas bajar.
+> bajar mesa
+No es algo donde puedas bajar.
+> baja de
+¿De dónde quieres bajar?
+
+* baja_direccion
+> baja
+No puedes ir por ahí.
+> bajar
+No puedes ir por ahí.
+> abajo
+No puedes ir por ahí.
+
+* protagonista_con_mayuscula
+> examina espejo
+[Tú] [ti mismo] [ti mismo]
+> voz 1
+> examina espejo
+[Yo] [yo mismo] [yo mismo]
+> voz plural 1
+> examina espejo
+/^\[Nosotros\] 
+> voz plural 2
+> examina espejo
+/^\[Vosotros\] 
+
+* protagonista_otro_cuerpo
+> cuerpo
+> examina espejo
+/^\[Tú\] 
+
+* protagonista_tercera_persona_con_nombre
+> voz 3
+> nombre
+> examina espejo
+[Jorge] [Jorge] [Jorge]
+
+* protagonista_sin_voz_narrativa
+> voz 3
+> encarna
+> examina espejo
+/^\[Marcos\] 

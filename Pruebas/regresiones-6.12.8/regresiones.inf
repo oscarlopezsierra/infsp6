@@ -1,0 +1,111 @@
+!% -Cu
+!% +language_name=Spanish
+! Juego mínimo que reproduce las regresiones de la sincronización con la
+! biblioteca inglesa 6.12.8. Se juega con regresiones.regtest.
+
+Constant Story "Juego de regresiones";
+Constant Headline "^Textos estropeados al pasar a la 6.12.8^";
+Constant NO_SCORE;
+
+Include "Parser";
+Include "Verblib";
+Include "SpanishG";
+
+Object Cocina "Cocina"
+  with description "Una cocina.",
+  has light female;
+
+Object -> cofre "cofre"
+  with name 'cofre',
+  has static container transparent openable lockable locked;
+
+Object -> -> rubi "rubí"
+  with name 'rubi';
+
+Object -> caja "caja"
+  with name 'caja',
+  has static female container transparent openable lockable locked;
+
+Object -> -> perla "perla"
+  with name 'perla',
+  has female;
+
+Object -> mesa "mesa"
+  with name 'mesa',
+  has static female;
+
+Object -> botas "botas"
+  with name 'botas',
+  has clothing female pluralname;
+
+Object -> gorro "gorro"
+  with name 'gorro',
+  has clothing;
+
+Object -> manzana "manzana"
+  with name 'manzana',
+  has edible female;
+
+Object -> pasteles "pasteles"
+  with name 'pasteles',
+  has edible pluralname;
+
+! Muestra cómo se nombra al protagonista con (The), (the) y (name).
+Object -> espejo "espejo"
+  with
+    name 'espejo',
+    description [;
+        print_ret "[", (The) player, "] [", (the) player, "] [", (name) player, "]";
+    ],
+  has static;
+
+! Un segundo cuerpo, sin nombre propio.
+Object -> robot "robot"
+  with
+    name 'robot',
+    short_name "robot",
+    narrative_voice 2,
+    narrative_tense PRESENT_TENSE,
+  has animate;
+
+! Un tercer cuerpo que no define voz narrativa.
+Object -> marcos "Marcos"
+  with name 'marcos',
+  has animate proper;
+
+[ VozSub;
+    player.narrative_voice = noun;
+    narrative_number = SINGULAR_NUMBER;
+    AsignarPersona();
+    "Voz ", noun, ".";
+];
+[ VozPluralSub;
+    player.narrative_voice = noun;
+    narrative_number = PLURAL_NUMBER;
+    AsignarPersona();
+    "Voz plural ", noun, ".";
+];
+[ NombreSub;
+    player.short_name = "Jorge";
+    "Nombre cambiado.";
+];
+[ CuerpoSub;
+    ChangePlayer(robot);
+    "Cuerpo cambiado.";
+];
+
+[ MarcosSub;
+    ChangePlayer(marcos);
+    "Ahora Marcos.";
+];
+
+Verb 'voz'
+    * number            -> Voz
+    * 'plural' number   -> VozPlural;
+Verb 'nombre' * -> Nombre;
+Verb 'cuerpo' * -> Cuerpo;
+Verb 'encarna' * -> Marcos;
+
+[ Initialise;
+    location = Cocina;
+];
