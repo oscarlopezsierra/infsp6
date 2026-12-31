@@ -25,6 +25,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import NamedTuple
 
+import comparador
+
 PRUEBAS = Path(__file__).resolve().parent
 RAIZ = PRUEBAS.parent
 BIBLIOTECA = "Libreria INFSP6"
@@ -65,6 +67,11 @@ class Juego(NamedTuple):
     @property
     def guion(self):
         return self.carpeta / f"{self.nombre}.regtest"
+
+    @property
+    def parejas(self):
+        """Órdenes en inglés y en español; las lleva en lugar del guion."""
+        return self.carpeta / f"{self.nombre}.parejas"
 
     @property
     def avisos(self):
@@ -236,7 +243,7 @@ def buscar_juegos(pedidos):
     for carpeta, subcarpetas, archivos in os.walk(PRUEBAS):
         subcarpetas[:] = [x for x in subcarpetas if not x.startswith(".")]
         encontrados |= {(Path(carpeta).relative_to(PRUEBAS) / Path(x).stem).as_posix()
-                        for x in archivos if x.endswith((".inf", ".regtest", ".avisos"))}
+                        for x in archivos if x.endswith((".inf", ".regtest", ".parejas", ".avisos"))}
     previstos = set(leer_lista(PRUEBAS / "juegos.txt"))
     problemas = [f"En {PRUEBAS} no está {x}, que figura en juegos.txt."
                  for x in sorted(previstos - encontrados)]
@@ -324,9 +331,9 @@ def revisar_guion(guion):
         raise Fallo(f"{guion.name}: casos que no dicen qué texto esperan: {', '.join(vacios)}")
 
 
-def compilar(juego, destino, opciones, entorno):
+def compilar(juego, destino, opciones, bibliotecas, entorno):
     r = ejecutar([entorno.compilador, *opciones,
-                  f"+include_path={entorno.biblioteca},{entorno.biblioteca_inglesa}",
+                  "+include_path=" + ",".join(str(b) for b in bibliotecas),
                   juego.fuente, destino])
     (destino.parent / "compilacion.txt").write_text(r.stdout, encoding="utf-8")
     # Manda el código de salida: no todos los errores se anuncian con «Error:».
@@ -370,19 +377,49 @@ def jugar(guion, archivo, entorno):
                                f"Partida completa: {partida}"]))
 
 
+def probar_guion(juego, compilado, configuracion, entorno):
+    revisar_guion(juego.guion)
+    compilar(juego, compilado, configuracion.opciones,
+             (entorno.biblioteca, entorno.biblioteca_inglesa), entorno)
+    jugar(juego.guion, compilado, entorno)
+
+
+def probar_parejas(juego, compilado, configuracion, entorno):
+    """Compila el juego en los dos idiomas y compara lo que hace cada orden."""
+    ingles, espanol = (compilado.parent / idioma / compilado.name for idioma in ("en", "es"))
+    for destino, opciones, bibliotecas in (
+            (ingles, (), (entorno.biblioteca_inglesa,)),
+            (espanol, ("+language_name=Spanish", "$#PRUEBA_ES=1"),
+             (entorno.biblioteca, entorno.biblioteca_inglesa))):
+        destino.parent.mkdir()
+        try:
+            compilar(juego, destino, configuracion.opciones + opciones, bibliotecas, entorno)
+        except Fallo as fallo:
+            raise Fallo(f"[{destino.parent.name}] {fallo}")
+    interprete = ["node", entorno.node_modules / "emglken" / "bin" / "emglken.js", "--rem=1"]
+    problemas, partidas = comparador.comparar(juego.parejas, ingles, espanol,
+                                              interprete, ESPERA_MAXIMA)
+    registro = compilado.parent / "partidas.txt"
+    registro.write_text(partidas, encoding="utf-8")
+    if problemas:
+        raise Fallo("\n".join([*problemas, f"Partidas completas: {registro}"]))
+
+
 def probar(juego, configuracion, entorno):
     """Compila y juega un juego en una configuración. Devuelve el fallo, o None."""
     carpeta = SALIDA / juego.nombre / configuracion.nombre.replace(" ", "-")
     carpeta.mkdir(parents=True)
     compilado = carpeta / f"juego.{configuracion.extension}"
     try:
-        for archivo in (juego.fuente, juego.guion):
-            if not archivo.is_file():
-                raise Fallo(f"falta {archivo.name}")
+        if not juego.fuente.is_file():
+            raise Fallo(f"falta {juego.fuente.name}")
+        if not juego.guion.is_file() and not juego.parejas.is_file():
+            raise Fallo(f"falta {juego.guion.name} o {juego.parejas.name}")
+        if juego.guion.is_file() and juego.parejas.is_file():
+            raise Fallo(f"sobra {juego.guion.name} o {juego.parejas.name}")
         revisar_cabecera(juego.fuente)
-        revisar_guion(juego.guion)
-        compilar(juego, compilado, configuracion.opciones, entorno)
-        jugar(juego.guion, compilado, entorno)
+        probar_uno = probar_parejas if juego.parejas.is_file() else probar_guion
+        probar_uno(juego, compilado, configuracion, entorno)
     except Fallo as fallo:
         return str(fallo)
     return None

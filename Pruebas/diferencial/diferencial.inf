@@ -1,0 +1,130 @@
+!% -Cu
+! Mundo compartido por los dos idiomas. La orden de la batería lo compila dos
+! veces: con la biblioteca inglesa y, con PRUEBA_ES definida, con INFSP6. Lo que
+! depende del idioma está en nombres-en.h y nombres-es.h; las órdenes, en
+! diferencial.parejas.
+
+Constant Story "Prueba diferencial";
+Constant Headline "^La misma situación en inglés y en español^";
+
+Include "Parser";
+Include ">testigo.h";
+Include "VerbLib";
+#Ifdef PRUEBA_ES;
+Include ">nombres-es.h";
+#Ifnot;
+Include ">nombres-en.h";
+#Endif;
+
+! Cada objeto necesita una clave: es el nombre con el que sale en el volcado.
+
+Object cocina
+  class N_Cocina
+  with clave "COCINA", n_to jardin, u_to desvan,
+  has light;
+
+Object jardin
+  class N_Jardin
+  with clave "JARDIN", s_to cocina,
+  has light;
+
+Object desvan
+  class N_Desvan
+  with clave "DESVAN", d_to cocina,
+  has light;
+
+Object mesa cocina
+  class N_Mesa
+  with clave "MESA",
+  has supporter enterable static;
+
+Object caja cocina
+  class N_Caja
+  with clave "CAJA",
+  has container openable open;
+
+Object moneda caja
+  class N_Moneda
+  with clave "MONEDA";
+
+Object armario cocina
+  class N_Armario
+  with clave "ARMARIO", with_key llave,
+  has container openable lockable locked static;
+
+Object llave cocina
+  class N_Llave
+  with clave "LLAVE";
+
+Object lampara cocina
+  class N_Lampara
+  with clave "LAMPARA",
+  has switchable;
+
+Object sombrero cocina
+  class N_Sombrero
+  with clave "SOMBRERO",
+  has clothing;
+
+Object abrigo cocina
+  class N_Abrigo
+  with clave "ABRIGO",
+  has clothing;
+
+Object bola_roja cocina
+  class N_BolaRoja
+  with clave "BOLA_ROJA";
+
+Object bola_verde cocina
+  class N_BolaVerde
+  with clave "BOLA_VERDE";
+
+! Hace todo lo que se le ordena.
+Object ana cocina
+  class N_Ana
+  with
+    clave "ANA",
+    orders [;
+        if (action == ##NotUnderstood) rfalse;
+        <(action) noun second, self>;
+        rtrue;
+    ],
+    life [;
+      Give:
+        move noun to self;
+        print "OK.^";
+        rtrue;
+    ],
+  has animate proper transparent;
+
+! Cuenta los turnos en los que corren los daemons.
+Object reloj
+  with clave "RELOJ", cuenta 0, daemon [; self.cuenta++; ];
+
+! «sit N» en las parejas: prepara la situación N sin usar la gramática que se
+! prueba.
+[ PreparaSub;
+    switch (noun) {
+      1: move sombrero to ana; give sombrero worn;
+      2: move llave to player;
+      3: give caja ~open transparent;
+      4: move sombrero to player; move abrigo to player;
+      5: move sombrero to player; give sombrero worn;
+      6: move player to mesa;
+      default: AnotaError(0);
+    }
+];
+
+[ Initialise;
+    location = cocina;
+    selfobj.orders = AnotaOrden;
+    StartDaemon(reloj);
+];
+
+#Ifdef PRUEBA_ES;
+Include "SpanishG";
+#Ifnot;
+Include "Grammar";
+#Endif;
+
+Verb meta 'zsit' * number -> Prepara;

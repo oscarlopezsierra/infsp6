@@ -21,8 +21,9 @@ python3 Pruebas/probar.py --biblioteca c3f7930           # la de un commit o ram
 ```
 
 La orden termina con código 1 si un juego no compila, si aparece un aviso no
-previsto (o falta uno previsto), si un texto no coincide o si falta un dato
-esperado: el juego, su guion, los casos o lo que cada caso espera.
+previsto (o falta uno previsto), si un texto no coincide, si una orden no hace lo
+mismo en inglés y en español o si falta un dato esperado: el juego, su guion o
+sus parejas, los casos o lo que cada caso espera.
 
 La biblioteca de `c3f7930` pasa `partida-corta` y falla en `regresiones`, que
 reproduce sus errores.
@@ -48,7 +49,7 @@ En una carpeta de `Pruebas/`, con el mismo nombre y distinta extensión. La ruta
 sin extensión, se añade a `juegos.txt`: la orden falla si falta un juego de esa
 lista o si hay alguno que no figura en ella.
 
-- `juego.inf`: el juego. Su cabecera `!%` lleva `-Cu` y
+- `juego.inf`: el juego. Su cabecera `!%` lleva `-Cu` y, salvo que tenga parejas,
   `+language_name=Spanish`, y no puede llevar `-D`, `-~D` ni `-w`, porque mandan
   sobre las opciones de la orden.
 - `juego.regtest`: el guion, para
@@ -57,8 +58,57 @@ lista o si hay alguno que no figura en ella.
   - las negaciones (`!texto`), que también se cumplen si el juego no responde;
   - lo que ya aparece en la orden, porque el intérprete la repite;
   - lo que sigue a `>{include}`, porque RegTest no lo comprueba.
+- `juego.parejas`, en lugar del guion: las órdenes que se comparan en inglés y en
+  español (véase el apartado siguiente).
 - `juego.avisos`, solo si hace falta: los avisos previstos del compilador, uno por
   línea y sin número de línea. Con `#` se escribe el motivo.
+
+## Comparar una orden en inglés y en español
+
+`diferencial/` compila un mismo mundo con la biblioteca inglesa y con INFSP6,
+juega cada caso en los dos idiomas y compara lo que hace cada orden: el estado del
+mundo, las acciones y los errores del parser. Los textos no se comparan.
+
+Los casos están en `diferencial/diferencial.parejas`. Cada uno es una partida
+nueva:
+
+```
+* orden a un personaje: quitar con «quita»
+sit 1
+~ la orden la ejecuta el protagonista, no Ana
+en: SOMBRERO.worn=no, acción orden a ANA Disrobe SOMBRERO -, acción ANA Disrobe SOMBRERO -
+es: SOMBRERO.worn=sí, acción JUGADOR Take SOMBRERO -
+ann, take off hat | ana, quita el sombrero
+```
+
+- `orden inglesa | orden española`: la pareja que se compara. Tienen que pedir lo
+  mismo: «climb up» no equivale a «sube»; «go up», sí.
+- `sit N`: prepara la situación N, definida en `PreparaSub` (`diferencial.inf`),
+  sin usar la gramática que se prueba.
+- `~ motivo`: la pareja siguiente, y solo ella, tiene una diferencia conocida. Las
+  líneas `en:` y `es:` dicen cuál. Se copian del fallo que da la prueba sin la
+  marca, tras comprobar que es la diferencia que explica el motivo. Si sale otra,
+  la prueba falla; si desaparece, también, para que se quite la marca. Cuando
+  cambia el estado, tiene que ser la última orden del caso, porque lo que siga ya
+  no se puede comparar.
+- `? motivo`: ningún idioma entiende la pareja siguiente, y es lo que se quiere
+  probar. Sin la marca, el caso es inválido y la prueba falla. También la necesita
+  lo que solo se le dice a un personaje, como «ana, hola».
+- `{f} nombre`: responde a la petición del nombre de un archivo, al guardar o
+  cargar.
+- `#`: comentario.
+
+`testigo.h` vuelca el estado cada vez que el juego pide una orden o hace una
+pregunta de sí o no. Si falta un volcado, la prueba falla; por eso un caso no puede
+terminar la partida. Un objeto nuevo necesita una `clave` en `diferencial.inf` y
+su clase, con nombre y vocabulario, en `nombres-en.h` y en `nombres-es.h`. Si un
+objeto del mundo no tiene clave, la prueba falla.
+
+No se comparan los temas de conversación ni los números que se escriben: en las
+acciones salen como `valor`.
+
+Las dos partidas de cada caso, con sus volcados y los números de los mensajes,
+quedan en `Pruebas/.salida/diferencial/<configuración>/partidas.txt`.
 
 ## Comprobar la propia batería
 
