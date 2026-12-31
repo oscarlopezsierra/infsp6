@@ -32,6 +32,16 @@ borra al empezar: no conviene lanzar dos veces la orden a la vez en la misma
 copia. Lo descargado queda en `Pruebas/.cache/`; si se borra, se prepara de
 nuevo.
 
+## En GitHub Actions
+
+`.github/workflows/pruebas.yml` lanza esa misma orden, sin opciones, en cada PR y
+en cada subida a `desarrollo` o a `master`. En `desarrollo` es obligatoria: un
+cambio entra con un PR y solo se fusiona si pasa. Si tarda más de cinco minutos,
+falla.
+
+GitHub usa el archivo de la rama que se sube o, en un PR, el de su fusión con la
+rama de destino. Si ahí no está, no se prueba nada.
+
 ## Añadir un juego
 
 En una carpeta de `Pruebas/`, con el mismo nombre y distinta extensión. La ruta,

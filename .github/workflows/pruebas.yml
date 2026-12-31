@@ -1,0 +1,24 @@
+name: Batería de pruebas
+
+on:
+  pull_request:
+  push:
+    branches: [desarrollo, master]
+
+permissions:
+  contents: read
+
+jobs:
+  # El nombre es el de la comprobación obligatoria en desarrollo: si cambia,
+  # hay que cambiarlo también en las reglas del repositorio.
+  bateria:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: Pruebas/.cache
+          # probar.py decide cómo se construye el compilador que se guarda.
+          key: pruebas-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('Pruebas/dependencias.json', 'Pruebas/probar.py') }}
+      - run: python3 Pruebas/probar.py
