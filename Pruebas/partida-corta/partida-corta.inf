@@ -1,0 +1,31 @@
+!% -Cu
+!% +language_name=Spanish
+! Partida corta: lo imprescindible para saber que un juego arranca, entiende
+! órdenes con tildes y eñes, y responde. Se juega con partida-corta.regtest.
+
+Constant Story "Partida corta";
+Constant Headline "^Comprueba que todo arranca^";
+Constant NO_SCORE;
+
+Include "Parser";
+Include "Verblib";
+Include "SpanishG";
+
+Object Desvan "Desván"
+  with description "Un desván lleno de polvo.",
+  has light;
+
+Object -> pinon "piñón"
+  with
+    name 'piñón',
+    description "Un piñón sin pelar.";
+
+Object -> baul "baúl"
+  with
+    name 'baúl',
+    description "Un baúl de madera.",
+  has static container openable;
+
+[ Initialise;
+    location = Desvan;
+];

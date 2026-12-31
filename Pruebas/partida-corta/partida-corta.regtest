@@ -1,0 +1,29 @@
+* arranque
+/^Partida corta$
+/^Comprueba que todo arranca$
+/^Desván$
+Un desván lleno de polvo.
+
+* ordenes_con_tildes_y_enes
+> examina el piñón
+/^Un piñón sin pelar\.$
+> EXAMINA EL BAÚL
+/^Un baúl de madera\.$
+
+* mover_objetos
+> coge el piñón
+> inventario
+un piñón
+> abre el baúl
+> mete el piñón en el baúl
+> inventario
+!piñón
+> mira
+piñón
+
+* preguntas_de_si_o_no
+> abandonar
+/[¿?]
+> no
+> examina el baúl
+/^Un baúl de madera\.$

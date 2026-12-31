@@ -1,0 +1,32 @@
+{
+  "compilador": {
+    "version": "Inform 6.44",
+    "url": "https://ifarchive.org/if-archive/infocom/compilers/inform6/source/inform644_source.zip",
+    "sha256": "73abb84658dd243c5851d0127ffd7bed233009fed2fdd2b085437a746d160cae"
+  },
+  "biblioteca inglesa": {
+    "version": "6.12.8",
+    "url": "https://ifarchive.org/if-archive/infocom/compilers/inform6/library/inform6lib-6.12.8.zip",
+    "sha256": "d4e0c4c330fd4ac4d9ab7d1d6560b4b97cb2bfacfb040cb81337a6c128d9a9c5"
+  },
+  "emglken": {
+    "version": "0.7.2 (Bocfel 2.5.1 y Glulxe 0.6.1)",
+    "url": "https://registry.npmjs.org/emglken/-/emglken-0.7.2.tgz",
+    "sha256": "672a65fb2c6cb039e8d29d1c2cb64f3f4fe8565b7117e073004e82a8ee249df3"
+  },
+  "lodash-es": {
+    "version": "4.18.1 (lo usa Emglken)",
+    "url": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz",
+    "sha256": "b0c810e5cd4cd580ed7b18fc71384b9a80c151dc5c85b1729bd656a49e3f16f8"
+  },
+  "minimist": {
+    "version": "1.2.8 (lo usa Emglken)",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz",
+    "sha256": "350a76c115b393c19d24654834261e5dc9f0e8cc5e08f3937fa80140f3e4ce83"
+  },
+  "mute-stream": {
+    "version": "3.0.0 (lo usa Emglken)",
+    "url": "https://registry.npmjs.org/mute-stream/-/mute-stream-3.0.0.tgz",
+    "sha256": "09489744153746acf7572655eae3f591c7a38f4faa31e25831eb04fb2e4b68eb"
+  }
+}

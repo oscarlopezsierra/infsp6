@@ -7,6 +7,14 @@ comprobaciones; con las correcciones pasan todas.
 - `regresiones.inf`: el juego. Se compila en Z5 (`-v5`), Z8 (`-v8`) o Glulx (`-G`).
 - `regresiones.regtest`: el guion, para [RegTest](https://eblong.com/zarf/plotex/regtest.html).
 
+Forma parte de la batería de pruebas (véase `../LEEME.md`):
+
+```sh
+python3 Pruebas/probar.py regresiones
+```
+
+Para jugarlo a mano:
+
 ```sh
 inform -v5 "+include_path=Libreria INFSP6,<biblioteca inglesa>" \
   Pruebas/regresiones-6.12.8/regresiones.inf regresiones.z5
