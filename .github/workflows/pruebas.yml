@@ -3,7 +3,6 @@ name: Batería de pruebas
 on:
   pull_request:
   push:
-    branches: [desarrollo, master]
 
 permissions:
   contents: read
