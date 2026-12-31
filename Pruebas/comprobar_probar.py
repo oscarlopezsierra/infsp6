@@ -125,6 +125,22 @@ class Fallos(unittest.TestCase):
         self.agregar(self.guion, "\n* sin_esperado\n> mira\n")
         self.comprobar_que_falla("sin_esperado")
 
+    def test_falla_si_un_caso_espera_algo_tras_incluir_otro(self):
+        self.agregar(self.guion, "\n* -base\n> mira\nDesván\n"
+                                 "\n* incluye\n>{include} -base\nTEXTO QUE NO EXISTE\n")
+        self.comprobar_que_falla("{include}")
+
+    def test_falla_si_se_espera_una_expresion_vacia(self):
+        self.agregar(self.guion, "\n* vacia\n> mira\n/\n")
+        self.comprobar_que_falla("vacia")
+
+    def test_falla_si_la_cabecera_del_juego_fija_DEBUG_o_calla_los_avisos(self):
+        fuente = self.juego.read_text(encoding="utf-8")
+        for opcion in ("-D", "-~D", "-w"):
+            with self.subTest(opcion):
+                self.juego.write_text(f"!% {opcion}\n{fuente}", encoding="utf-8")
+                self.comprobar_que_falla(f"!% {opcion}")
+
     def test_falla_si_el_juego_termina_antes_de_tiempo(self):
         self.agregar(self.guion, "\n* se_acaba\n> abandonar\n> sí\n> mira\nDesván\n")
         self.comprobar_que_falla("se_acaba")
@@ -140,6 +156,15 @@ class Fallos(unittest.TestCase):
         codigo, salida = lanzar(self.pruebas, "--biblioteca", "no-existe")
         self.assertEqual(codigo, 1, salida)
         self.assertIn("no-existe", salida)
+
+    def test_se_detiene_si_la_suma_prevista_difiere_en_un_digito(self):
+        archivo = self.pruebas / "dependencias.json"
+        dependencias = json.loads(archivo.read_text(encoding="utf-8"))
+        minimist = dependencias["minimist"]
+        ultimo = "0" if minimist["sha256"][-1] != "0" else "1"
+        minimist["sha256"] = minimist["sha256"][:-1] + ultimo
+        archivo.write_text(json.dumps(dependencias), encoding="utf-8")
+        self.comprobar_que_falla("SHA-256")
 
     def test_se_detiene_si_una_descarga_tiene_otra_suma(self):
         archivo = self.pruebas / "dependencias.json"

@@ -24,18 +24,25 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from pathlib import Path
+from typing import NamedTuple
 
 PRUEBAS = Path(__file__).resolve().parent
 RAIZ = PRUEBAS.parent
 BIBLIOTECA = "Libreria INFSP6"
 CACHE = PRUEBAS / ".cache"
 SALIDA = PRUEBAS / ".salida"
-ESPERA = 20  # segundos por respuesta del intérprete
+ESPERA_MAXIMA = 20  # segundos por respuesta del intérprete
 
 FORMATOS = [("Z5", "-v5", "z5"), ("Z8", "-v8", "z8"), ("Glulx", "-G", "ulx")]
 CONFIGURACIONES = [(nombre + sufijo, [formato, debug], extension)
                    for debug, sufijo in (("-~D", ""), ("-D", " con DEBUG"))
                    for nombre, formato, extension in FORMATOS]
+
+
+class Herramientas(NamedTuple):
+    compilador: Path
+    biblioteca_inglesa: Path
+    node_modules: Path
 
 
 class Fallo(Exception):
@@ -69,7 +76,7 @@ def ejecutar(orden, **opciones):
 def obtener(nombre, dependencia):
     """Descarga y descomprime una dependencia, si no está ya en la caché."""
     suma = dependencia["sha256"]
-    destino = CACHE / f"{nombre.replace(' ', '-')}-{suma[:16]}"
+    destino = CACHE / f"{nombre.replace(' ', '-')}-{suma}"
     if destino.exists():
         return destino
     url = dependencia["url"]
@@ -132,7 +139,8 @@ def preparar_biblioteca_inglesa(descarga):
 
 
 def preparar_interpretes(descargas):
-    destino = CACHE / ("interpretes-" + "-".join(d.name[-8:] for d in descargas.values()))
+    nombres = " ".join(d.name for d in descargas.values())
+    destino = CACHE / f"interpretes-{hashlib.sha256(nombres.encode()).hexdigest()}"
     if not destino.exists():
         with carpeta_nueva(destino) as temporal:
             for nombre, descarga in descargas.items():
@@ -146,9 +154,10 @@ def preparar_herramientas():
             raise Fallo(f"Falta el programa «{programa}», necesario para {uso}.")
     dependencias = json.loads((PRUEBAS / "dependencias.json").read_text(encoding="utf-8"))
     descargas = {nombre: obtener(nombre, d) for nombre, d in dependencias.items()}
-    return (preparar_compilador(descargas.pop("compilador")),
-            preparar_biblioteca_inglesa(descargas.pop("biblioteca inglesa")),
-            preparar_interpretes(descargas))
+    return Herramientas(
+        compilador=preparar_compilador(descargas.pop("compilador")),
+        biblioteca_inglesa=preparar_biblioteca_inglesa(descargas.pop("biblioteca inglesa")),
+        node_modules=preparar_interpretes(descargas))
 
 
 def localizar_biblioteca(indicada):
@@ -191,18 +200,35 @@ def buscar_juegos(pedidos):
     return sorted(j for j in juegos if not pedidos or j.name in pedidos)
 
 
+def revisar_cabecera(fuente):
+    """Las opciones de la cabecera «!%» mandan sobre las de la orden."""
+    for linea in fuente.read_text(encoding="utf-8", errors="replace").splitlines():
+        if not linea.startswith("!%"):
+            break
+        if re.match(r"!%\s*-\S*[Dw]", linea):
+            raise Fallo(f"{fuente.name}: «{linea.strip()}» anula la configuración "
+                        "o los avisos; hay que quitarlo de la cabecera")
+
+
 def revisar_guion(guion):
-    """RegTest da por buenos un guion sin casos y un caso que no espera nada."""
+    """Rechaza lo que RegTest da por bueno sin haber comprobado nada."""
     esperados = {}
     caso = None
+    tras_incluir = False
     for linea in guion.read_text(encoding="utf-8").splitlines():
         linea = linea.strip()
-        if not linea or linea.startswith(("#", "**", ">")):
+        if not linea or linea.startswith(("#", "**")):
             continue
-        if linea.startswith("*"):
+        if linea.startswith(">"):
+            tras_incluir = linea[1:].startswith("{include}")
+        elif linea.startswith("*"):
             caso = linea[1:].strip()
             esperados[caso] = 0
-        elif caso is not None:
+            tras_incluir = False
+        elif tras_incluir:
+            raise Fallo(f"{guion.name}: en «{caso}», RegTest no comprueba lo que "
+                        f"sigue a {{include}}: {linea}")
+        elif caso is not None and linea != "/":
             esperados[caso] += 1
     # RegTest no juega los que empiezan por «-» o «_»: solo se incluyen en otros.
     esperados = {c: n for c, n in esperados.items() if not c.startswith(("-", "_"))}
@@ -221,9 +247,8 @@ def leer_avisos_previstos(archivo):
 
 
 def compilar(juego, destino, opciones, herramientas, biblioteca):
-    compilador, inglesa, _ = herramientas
-    r = ejecutar([compilador, "-Cu", *opciones, "+language_name=Spanish",
-                  f"+include_path={biblioteca},{inglesa}",
+    r = ejecutar([herramientas.compilador, "-Cu", *opciones, "+language_name=Spanish",
+                  f"+include_path={biblioteca},{herramientas.biblioteca_inglesa}",
                   juego.with_suffix(".inf"), destino])
     (destino.parent / "compilacion.txt").write_text(r.stdout, encoding="utf-8")
     # Manda el código de salida: no todos los errores se anuncian con «Error:».
@@ -255,9 +280,9 @@ def resumir_partida(partida):
 def jugar(guion, archivo, herramientas):
     # RegTest separa la orden del intérprete por espacios. Con un enlace en la
     # carpeta de la partida, da igual que la ruta del repositorio los tenga.
-    (archivo.parent / "node_modules").symlink_to(herramientas[2])
+    (archivo.parent / "node_modules").symlink_to(herramientas.node_modules)
     r = ejecutar([sys.executable, "-I", "-X", "utf8", PRUEBAS / "regtest" / "regtest.py",
-                  "--rem", "-t", ESPERA, "-v",
+                  "--rem", "-t", ESPERA_MAXIMA, "-v",
                   "-i", "node node_modules/emglken/bin/emglken.js --rem=1",
                   "-g", archivo.name, guion], cwd=archivo.parent)
     partida = archivo.parent / "partida.txt"
@@ -277,6 +302,7 @@ def probar(juego, configuracion, herramientas, biblioteca):
         for archivo in (juego.with_suffix(".inf"), guion):
             if not archivo.is_file():
                 raise Fallo(f"falta {archivo.name}")
+        revisar_cabecera(juego.with_suffix(".inf"))
         revisar_guion(guion)
         archivo = carpeta / f"juego.{extension}"
         compilar(juego, archivo, opciones, herramientas, biblioteca)
@@ -310,7 +336,7 @@ def main():
         if fallo:
             print("    " + fallo.replace("\n", "\n    "))
     malas = sum(1 for f in fallos if f)
-    print(f"\n{len(tareas) - malas} de {len(tareas)} configuraciones pasan.")
+    print(f"\n{len(tareas) - malas} de {len(tareas)} pruebas pasan.")
     return 1 if malas else 0
 
 

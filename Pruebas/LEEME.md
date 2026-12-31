@@ -36,10 +36,12 @@ nuevo.
 
 En una carpeta de `Pruebas/`, con el mismo nombre y distinta extensión:
 
-- `juego.inf`: el juego.
+- `juego.inf`: el juego. Su cabecera `!%` no puede llevar `-D`, `-~D` ni `-w`,
+  porque mandan sobre las opciones de la orden.
 - `juego.regtest`: el guion, para
   [RegTest](https://eblong.com/zarf/plotex/regtest.html). Cada caso debe esperar
-  al menos un texto.
+  al menos un texto propio, y no justo después de `>{include}`: RegTest no lo
+  comprueba.
 - `juego.avisos`, solo si hace falta: los avisos previstos del compilador, uno por
   línea y sin número de línea. Con `#` se escribe el motivo.
 
