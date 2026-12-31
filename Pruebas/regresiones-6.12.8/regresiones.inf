@@ -66,6 +66,7 @@ Object -> robot "robot"
     short_name "robot",
     narrative_voice 2,
     narrative_tense PRESENT_TENSE,
+    orders [; Empty: L__M(##EmptyT, 1, noun); rtrue; ],
   has animate;
 
 ! Un tercer cuerpo que no define voz narrativa.

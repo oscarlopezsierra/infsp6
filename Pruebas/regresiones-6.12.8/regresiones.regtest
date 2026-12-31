@@ -76,3 +76,29 @@ No puedes ir por ahí.
 > encarna
 > examina espejo
 /^\[Marcos\] 
+
+* vaciar_lo_que_no_es_recipiente
+> vaciame
+Tú no puedes tener cosas dentro.
+> vacia botas
+Las botas no pueden tener cosas dentro.
+> vacia mesa
+La mesa no puede tener cosas dentro.
+> robot, vaciame
+Tú no puedes tener cosas dentro.
+> voz 1
+> vaciame
+Yo no puedo tener cosas dentro.
+> voz plural 1
+> vaciame
+Nosotros no podemos tener cosas dentro.
+> voz plural 2
+> vaciame
+Vosotros no podéis tener cosas dentro.
+> voz 3
+> vaciame
+# En Glulx sale «él mismo» en minúscula: otro error, aún sin corregir.
+/^[Éé]l mismo no puede tener cosas dentro
+> voz plural 3
+> vaciame
+Ellos mismos no pueden tener cosas dentro.
