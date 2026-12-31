@@ -45,7 +45,6 @@ Replace BestGuess;
 
 Replace AskPlayer;
 Replace ChangePlayer;
-Replace CDefart INFSP_CDefart; ! la del núcleo queda como INFSP_CDefart
 
 
 ! ---------------------------------------------------------------------------
