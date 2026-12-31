@@ -29,10 +29,24 @@ class Error(Exception):
 
 # --- Parejas ---------------------------------------------------------------
 
+class Diferencia(NamedTuple):
+    """Lo que no coincide de una orden, descrito para cada idioma."""
+    ingles: str
+    espanol: str
+
+    def __str__(self):
+        return f"  en: {self.ingles}\n  es: {self.espanol}"
+
+
+class Conocida(NamedTuple):
+    motivo: str
+    diferencia: Diferencia
+
+
 class Pareja(NamedTuple):
     ingles: str
     espanol: str
-    diferencia: str | None = None   # motivo de la diferencia conocida
+    conocida: Conocida | None = None
     sin_entender: str | None = None  # motivo por el que nadie entiende la orden
 
     def __str__(self):
@@ -43,7 +57,7 @@ class Situacion(NamedTuple):
     """Prepara el mundo con el verbo de prueba «zsit», igual en los dos idiomas."""
     ingles: str
     espanol: str
-    diferencia = sin_entender = None
+    conocida = sin_entender = None
 
     def __str__(self):
         return self.ingles.removeprefix("z")
@@ -54,17 +68,34 @@ class Caso(NamedTuple):
     pasos: list
 
 
-MARCAS = {"~": "diferencia", "?": "sin_entender"}
+MARCAS = {"~": "conocida", "?": "sin_entender"}
 
 
 def leer_casos(archivo):
     casos = []
-    marcas = {}
+    marcas = {}  # las que esperan su pareja, con su motivo
+    esperado = {}  # lo que declara la marca «~» para «en» y para «es»
+
+    def rechazar(problema):
+        raise Error(f"{archivo.name}: en «{casos[-1].nombre}», {problema}")
 
     def comprobar_marcas():
         if marcas:
-            raise Error(f"{archivo.name}: en «{casos[-1].nombre}», una marca «~» o «?» "
-                        f"no va delante de una orden: {', '.join(marcas.values())}")
+            rechazar("una marca «~» o «?» no va delante de una orden: "
+                     + ", ".join(marcas.values()))
+
+    def tomar_marcas():
+        """Da los datos de la pareja que salen de las marcas, y las olvida."""
+        datos = dict(marcas)
+        if "conocida" in datos:
+            if not (esperado.get("en") and esperado.get("es")):
+                rechazar("falta la diferencia esperada (líneas «en:» y «es:») de una "
+                         f"marca «~»: {datos['conocida']}")
+            datos["conocida"] = Conocida(datos["conocida"],
+                                         Diferencia(esperado["en"], esperado["es"]))
+        marcas.clear()
+        esperado.clear()
+        return datos
 
     for linea in archivo.read_text(encoding="utf-8").splitlines():
         linea = linea.strip()
@@ -78,21 +109,25 @@ def leer_casos(archivo):
         elif linea[0] in MARCAS:
             motivo = linea[1:].strip()
             if not motivo:
-                raise Error(f"{archivo.name}: en «{casos[-1].nombre}», falta el motivo "
-                            f"de una marca «{linea[0]}»")
+                rechazar(f"falta el motivo de una marca «{linea[0]}»")
             if MARCAS[linea[0]] in marcas:
                 comprobar_marcas()
             marcas[MARCAS[linea[0]]] = motivo
+        elif linea.startswith(("en:", "es:")):
+            idioma, _, descripcion = linea.partition(":")
+            if "conocida" not in marcas:
+                rechazar(f"no sigue a una marca «~»: {linea}")
+            if idioma in esperado:
+                rechazar(f"línea «{idioma}:» repetida: {linea}")
+            esperado[idioma] = descripcion.strip()
         elif re.fullmatch(r"sit \d+", linea):
             comprobar_marcas()
             casos[-1].pasos.append(Situacion("z" + linea, "z" + linea))
         else:
             ordenes = [x.strip() for x in linea.split("|")]
             if len(ordenes) != 2 or not all(ordenes):
-                raise Error(f"{archivo.name}: en «{casos[-1].nombre}», no es una pareja "
-                            f"«orden inglesa | orden española»: {linea}")
-            casos[-1].pasos.append(Pareja(*ordenes, **marcas))
-            marcas.clear()
+                rechazar(f"no es una pareja «orden inglesa | orden española»: {linea}")
+            casos[-1].pasos.append(Pareja(*ordenes, **tomar_marcas()))
     comprobar_marcas()
 
     if not casos:
@@ -256,33 +291,32 @@ class Partida:
 
 # --- Comparación -----------------------------------------------------------
 
-def describir(valores):
-    return ", ".join(str(v) for v in valores) or "(nada)"
+EFECTO = "efecto distinto"
 
-
-def diferencia_de_efecto(ingles, espanol):
+def comparar_volcados(ingles, espanol):
+    """Da qué clases de diferencia hay y la diferencia, o ([], None) si no hay."""
     if ingles is None or espanol is None:
         if ingles is espanol:
-            return None
-        return ("efecto distinto: solo pide un archivo el juego en "
-                + ("inglés" if ingles is None else "español"))
+            return [], None
+        return [EFECTO], Diferencia(*("pide un archivo" if v is None else "no pide un archivo"
+                                      for v in (ingles, espanol)))
+    clases, lados = [], ([], [])
     claves = sorted(k for k in ingles.estado.keys() | espanol.estado.keys()
                     if ingles.estado.get(k) != espanol.estado.get(k))
-    if not claves:
-        return None
-    lados = (describir(f"{k}={v.estado.get(k, 'no')}" for k in claves)
-             for v in (ingles, espanol))
-    return "efecto distinto\n  en: {}\n  es: {}".format(*lados)
-
-
-def otras_diferencias(ingles, espanol):
-    if ingles is None:
-        return
-    for titulo, en, es in (
-            ("acción distinta", ingles.acciones, espanol.acciones),
-            ("error del parser distinto", ingles.errores, espanol.errores)):
+    if claves:
+        clases.append(EFECTO)
+        for lado, volcado in zip(lados, (ingles, espanol)):
+            lado += [f"{k}={volcado.estado.get(k, 'no')}" for k in claves]
+    for clase, nombre, en, es in (
+            ("acción distinta", "acción", ingles.acciones, espanol.acciones),
+            ("error del parser distinto", "error", ingles.errores, espanol.errores)):
         if en != es:
-            yield f"{titulo}\n  en: {describir(en)}\n  es: {describir(es)}"
+            clases.append(clase)
+            for lado, valores in zip(lados, (en, es)):
+                lado += [f"{nombre} {v}" for v in valores]
+    if not clases:
+        return [], None
+    return clases, Diferencia(*(", ".join(lado) or "(nada)" for lado in lados))
 
 
 def revisar_paso(paso, ingles, espanol, es_ultimo):
@@ -292,23 +326,26 @@ def revisar_paso(paso, ingles, espanol, es_ultimo):
         return ["no existe la situación"], False
     if nadie and not paso.sin_entender:
         return ["caso inválido: ningún idioma entiende la orden\n"
-                f"  en: error {describir(ingles.errores)}\n"
-                f"  es: error {describir(espanol.errores)}"], False
+                f"  en: error {', '.join(ingles.errores) or '(ninguno)'}\n"
+                f"  es: error {', '.join(espanol.errores) or '(ninguno)'}"], False
     if paso.sin_entender and not nadie:
         return [f"se declara que nadie entiende la orden, pero sí se entiende: "
                 f"{paso.sin_entender}"], False
 
-    efecto = diferencia_de_efecto(ingles, espanol)
-    diferencias = [efecto] if efecto else list(otras_diferencias(ingles, espanol))
-    if paso.diferencia:
-        if not diferencias:
-            return [f"ya no hay diferencia; hay que quitar la marca: {paso.diferencia}"], True
-        if efecto and not es_ultimo:
-            return ["tras una diferencia conocida de efecto no se compara nada: "
-                    "lo que sigue va en otro caso"], False
-        diferencias = []
-    # Tras un efecto distinto, lo que sigue sería arrastre.
-    return diferencias, not efecto
+    clases, diferencia = comparar_volcados(ingles, espanol)
+    seguir = EFECTO not in clases  # tras un efecto distinto, lo demás sería arrastre
+    if not paso.conocida:
+        return [f"{', '.join(clases)}\n{diferencia}"] if clases else [], seguir
+    motivo, declarada = paso.conocida
+    if not clases:
+        return [f"ya no hay diferencia; hay que quitar la marca: {motivo}"], seguir
+    if diferencia != declarada:
+        return [f"la diferencia no es la declarada: {motivo}\n"
+                f"declarada:\n{declarada}\nobtenida:\n{diferencia}"], seguir
+    if not seguir and not es_ultimo:
+        return ["tras una diferencia conocida de efecto no se compara nada: "
+                "lo que sigue va en otro caso"], seguir
+    return [], seguir
 
 
 def comparar_caso(caso, ingles, espanol, registro):
@@ -326,9 +363,10 @@ def comparar_caso(caso, ingles, espanol, registro):
     paso = "(inicio)"
     try:
         registro.append(f"\n> {paso}")
-        efecto = diferencia_de_efecto(pedir("en", ingles.empezar), pedir("es", espanol.empezar))
-        if efecto:
-            raise Error(efecto)
+        clases, diferencia = comparar_volcados(pedir("en", ingles.empezar),
+                                               pedir("es", espanol.empezar))
+        if clases:
+            raise Error(f"{', '.join(clases)}\n{diferencia}")
         for numero, paso in enumerate(caso.pasos, 1):
             registro.append(f"\n> {paso}")
             nuevos, seguir = revisar_paso(paso, pedir("en", ingles.ordenar, paso.ingles),

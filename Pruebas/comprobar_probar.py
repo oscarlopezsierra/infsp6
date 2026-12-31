@@ -337,7 +337,7 @@ class Diferencial(CopiaDeUnJuego):
                 self.comprobar_que_falla_en_todas("caso inválido")
 
     def test_una_diferencia_conocida_no_da_por_valida_una_orden_que_nadie_entiende(self):
-        self.escribir("~ motivo", "take kye | xyzzy")
+        self.escribir("~ motivo", "en: error 1", "es: error 11", "take kye | xyzzy")
         self.comprobar_que_falla_en_todas("caso inválido")
 
     def test_pasa_si_el_caso_declara_que_nadie_entiende_la_orden(self):
@@ -359,22 +359,42 @@ class Diferencial(CopiaDeUnJuego):
 
     # Diferencias conocidas.
 
-    def test_pasa_si_la_diferencia_es_conocida(self):
-        self.escribir("wait | espera", "~ se provoca aquí", "take key | coge la caja")
+    EXAMINAR = ("~ se provoca aquí",
+                "en: acción JUGADOR Examine LAMPARA -",
+                "es: acción JUGADOR Examine LLAVE -",
+                "examine lamp | examina la llave")
+    COGER = ("~ se provoca aquí",
+             "en: LLAVE.en=JUGADOR, LLAVE.moved=sí, acción JUGADOR Take LLAVE -",
+             "es: LLAVE.en=COCINA, LLAVE.moved=no, acción JUGADOR Take MESA -",
+             "take key | coge la mesa")
+
+    def test_pasa_si_la_diferencia_es_la_declarada(self):
+        self.escribir(*self.EXAMINAR, "wait | espera", *self.COGER)
         self.comprobar_que_pasa()
 
+    def test_falla_si_la_diferencia_no_es_la_declarada(self):
+        for pareja in ("take key | examina la mesa", "take key | xyzzy", "take coin | coge la mesa"):
+            with self.subTest(pareja):
+                self.escribir(*self.COGER[:-1], pareja)
+                self.comprobar_que_falla_en_todas("la diferencia no es la declarada")
+
+    def test_el_fallo_da_la_diferencia_como_se_declara(self):
+        self.escribir(self.COGER[-1])
+        salida = self.comprobar_que_falla_en_todas("efecto distinto")
+        for linea in self.COGER[1:3]:
+            self.assertEqual(salida.count(linea + "\n"), len(CONFIGURACIONES), salida)
+
     def test_falla_si_desaparece_la_diferencia_conocida(self):
-        self.escribir("~ se provoca aquí", "take key | coge la llave")
+        self.escribir(*self.COGER[:-1], "take key | coge la llave")
         salida = self.comprobar_que_falla_en_todas("ya no hay diferencia")
         self.assertIn("se provoca aquí", salida)
 
     def test_la_diferencia_conocida_solo_vale_para_su_orden(self):
-        self.escribir("~ se provoca aquí", "examine box | examina la llave",
-                      "take key | coge la caja")
+        self.escribir(*self.EXAMINAR, "take key | coge la caja")
         self.comprobar_que_falla_en_todas("take key | coge la caja: efecto distinto")
 
     def test_falla_si_hay_ordenes_tras_una_diferencia_conocida_de_efecto(self):
-        self.escribir("~ se provoca aquí", "take key | coge la caja", "wait | espera")
+        self.escribir(*self.COGER, "wait | espera")
         self.comprobar_que_falla_en_todas("no se compara")
 
     # Formato de las parejas.
@@ -394,7 +414,12 @@ class Diferencial(CopiaDeUnJuego):
                 ("* a\nwait | espera\n~ motivo\n", "no va delante de una orden"),
                 ("* a\n~ motivo\n* b\nwait | espera\n", "no va delante de una orden"),
                 ("* a\n~ motivo\nsit 1\nwait | espera\n", "no va delante de una orden"),
-                ("* a\n~ uno\n~ dos\nwait | espera\n", "no va delante de una orden")):
+                ("* a\n~ uno\n~ dos\nwait | espera\n", "no va delante de una orden"),
+                ("* a\n~ motivo\nwait | espera\n", "falta la diferencia esperada"),
+                ("* a\n~ motivo\nen: x\nwait | espera\n", "falta la diferencia esperada"),
+                ("* a\n~ motivo\nen: x\nes:\nwait | espera\n", "falta la diferencia esperada"),
+                ("* a\n~ motivo\nen: x\nen: y\nes: z\nwait | espera\n", "repetida"),
+                ("* a\nen: x\nwait | espera\n", "no sigue a una marca «~»")):
             with self.subTest(texto):
                 self.parejas.write_text(texto, encoding="utf-8")
                 self.comprobar_que_falla_en_todas(motivo)

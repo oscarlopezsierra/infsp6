@@ -55,6 +55,8 @@ down | baja
 * ponerse varias prendas
 sit 4
 ~ «ponte» no admite varios objetos
+en: ABRIGO.moved=sí, ABRIGO.worn=sí, RELOJ.cuenta=1, SOMBRERO.moved=sí, SOMBRERO.worn=sí, turno=1, acción JUGADOR Wear SOMBRERO -, acción JUGADOR Wear ABRIGO -
+es: ABRIGO.moved=no, ABRIGO.worn=no, RELOJ.cuenta=0, SOMBRERO.moved=no, SOMBRERO.worn=no, turno=0, error 7
 wear hat and coat | ponte el sombrero y el abrigo
 
 * orden a un personaje: coger
@@ -67,10 +69,14 @@ ann, take off hat | ana, quítate el sombrero
 * orden a un personaje: quitar con «quita»
 sit 1
 ~ la orden la ejecuta el protagonista, no Ana
+en: SOMBRERO.worn=no, acción orden a ANA Disrobe SOMBRERO -, acción ANA Disrobe SOMBRERO -
+es: SOMBRERO.worn=sí, acción JUGADOR Take SOMBRERO -
 ann, take off hat | ana, quita el sombrero
 
 * orden a un personaje: subir
 ~ la orden la ejecuta el protagonista, no Ana
+en: ANA.en=DESVAN, DESVAN.visited=no, JUGADOR.en=COCINA, lugar=COCINA, lugar_real=COCINA, acción orden a ANA Go DIR15 -, acción ANA Go DIR15 -
+es: ANA.en=COCINA, DESVAN.visited=sí, JUGADOR.en=DESVAN, lugar=DESVAN, lugar_real=DESVAN, acción JUGADOR Go DIR15 -
 ann, go up | ana, sube
 
 * guardar y cargar

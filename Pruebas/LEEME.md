@@ -73,21 +73,24 @@ Los casos están en `diferencial/diferencial.parejas`. Cada uno es una partida
 nueva:
 
 ```
-* ponerse varias prendas
-sit 4
-~ «ponte» no admite varios objetos
-wear hat and coat | ponte el sombrero y el abrigo
+* orden a un personaje: quitar con «quita»
+sit 1
+~ la orden la ejecuta el protagonista, no Ana
+en: SOMBRERO.worn=no, acción orden a ANA Disrobe SOMBRERO -, acción ANA Disrobe SOMBRERO -
+es: SOMBRERO.worn=sí, acción JUGADOR Take SOMBRERO -
+ann, take off hat | ana, quita el sombrero
 ```
 
 - `orden inglesa | orden española`: la pareja que se compara. Tienen que pedir lo
   mismo: «climb up» no equivale a «sube»; «go up», sí.
 - `sit N`: prepara la situación N, definida en `PreparaSub` (`diferencial.inf`),
   sin usar la gramática que se prueba.
-- `~ motivo`: la pareja siguiente, y solo ella, tiene una diferencia conocida. Si
-  la diferencia desaparece, la prueba falla para que se quite la marca. Si cambia
-  el estado, tiene que ser la última orden del caso, porque lo que siga ya no se
-  puede comparar. La marca admite cualquier diferencia en esa pareja, así que
-  conviene mirar `partidas.txt` al ponerla.
+- `~ motivo`: la pareja siguiente, y solo ella, tiene una diferencia conocida. Las
+  líneas `en:` y `es:` dicen cuál. Se copian del fallo que da la prueba sin la
+  marca, tras comprobar que es la diferencia que explica el motivo. Si sale otra,
+  la prueba falla; si desaparece, también, para que se quite la marca. Cuando
+  cambia el estado, tiene que ser la última orden del caso, porque lo que siga ya
+  no se puede comparar.
 - `? motivo`: ningún idioma entiende la pareja siguiente, y es lo que se quiere
   probar. Sin la marca, el caso es inválido y la prueba falla. También la necesita
   lo que solo se le dice a un personaje, como «ana, hola».
