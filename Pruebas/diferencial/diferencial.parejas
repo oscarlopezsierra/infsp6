@@ -1,0 +1,92 @@
+# Parejas «orden inglesa | orden española». El formato está en ../LEEME.md.
+
+* coger, meter y sacar
+take key | coge la llave
+put key in box | mete la llave en la caja
+take coin from box | saca la moneda de la caja
+drop it | suéltala
+
+* cerradura
+sit 2
+unlock wardrobe with key | abre el armario con la llave
+open wardrobe | abre el armario
+close wardrobe | cierra el armario
+lock wardrobe with key | cierra el armario con la llave
+
+* moverse y volver
+north | norte
+south | sur
+up | arriba
+down | abajo
+
+* esperar y mirar
+wait | espera
+look | mira
+examine box | examina la caja
+switch on lamp | enciende la lámpara
+turn off lamp | apaga la lámpara
+
+* error del parser: no gasta turno
+? el unicornio no existe
+take unicorn | coge el unicornio
+wait | espera
+
+* pregunta de desambiguación
+take ball | coge la bola
+red | la roja
+drop red ball | deja la bola roja
+
+* pregunta por el objeto que falta
+take | coge
+key | la llave
+
+* sacar de un recipiente cerrado
+sit 3
+take coin from box | saca la moneda de la caja
+
+* quitarse la ropa
+sit 5
+take off hat | quítate el sombrero
+
+* subir sin más
+go up | sube
+down | baja
+
+* ponerse varias prendas
+sit 4
+~ «ponte» no admite varios objetos
+wear hat and coat | ponte el sombrero y el abrigo
+
+* orden a un personaje: coger
+ann, take key | ana, coge la llave
+
+* orden a un personaje: quitarse
+sit 1
+ann, take off hat | ana, quítate el sombrero
+
+* orden a un personaje: quitar con «quita»
+sit 1
+~ la orden la ejecuta el protagonista, no Ana
+ann, take off hat | ana, quita el sombrero
+
+* orden a un personaje: subir
+~ la orden la ejecuta el protagonista, no Ana
+ann, go up | ana, sube
+
+* guardar y cargar
+save | guardar
+{f} partida | {f} partida
+take key | coge la llave
+restore | cargar
+{f} partida | {f} partida
+wait | espera
+
+* deshacer
+take key | coge la llave
+undo | undo
+wait | espera
+
+* abandonar y arrepentirse
+quit | abandonar
+no | no
+wait | espera

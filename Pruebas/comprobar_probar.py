@@ -3,7 +3,7 @@
     python3 Pruebas/comprobar_probar.py
 
 Cada prueba lanza probar.py sobre una copia temporal de Pruebas/ que solo
-contiene la partida corta, estropeada de una manera concreta.
+contiene un juego, estropeado de una manera concreta.
 """
 
 import json
@@ -44,24 +44,25 @@ class PartidaCorta(unittest.TestCase):
         self.comprobar_que_pasa("--biblioteca", "c3f7930")
 
 
-class Fallos(unittest.TestCase):
+class CopiaDeUnJuego(unittest.TestCase):
+    """Base: una copia de Pruebas/ con un solo juego, que está en su carpeta."""
+    nombre = None
+
     def setUp(self):
         temporal = tempfile.TemporaryDirectory()
         self.addCleanup(temporal.cleanup)
         self.pruebas = Path(temporal.name) / "Pruebas"
         self.pruebas.mkdir()
-        for nombre in ("probar.py", "dependencias.json"):
+        for nombre in ("probar.py", "comparador.py", "dependencias.json"):
             shutil.copy(PRUEBAS / nombre, self.pruebas)
-        for nombre in ("regtest", "partida-corta"):
+        for nombre in ("regtest", self.nombre):
             shutil.copytree(PRUEBAS / nombre, self.pruebas / nombre)
         # Comparte lo ya descargado, para no pedirlo en cada prueba.
         (PRUEBAS / ".cache").mkdir(exist_ok=True)
         (self.pruebas / ".cache").symlink_to(PRUEBAS / ".cache")
-        self.juego = self.pruebas / "partida-corta" / "partida-corta.inf"
-        self.guion = self.juego.with_suffix(".regtest")
+        self.juego = self.pruebas / self.nombre / f"{self.nombre}.inf"
         self.lista = self.pruebas / "juegos.txt"
-        self.lista.write_text("partida-corta/partida-corta\n", encoding="utf-8")
-        self.avisos = self.juego.with_suffix(".avisos")
+        self.lista.write_text(f"{self.nombre}/{self.nombre}\n", encoding="utf-8")
 
     def lanzar_copia(self, *argumentos):
         return lanzar(self.pruebas, "--biblioteca", str(BIBLIOTECA), *argumentos)
@@ -76,6 +77,15 @@ class Fallos(unittest.TestCase):
         self.assertIn(motivo, salida)
         self.assertNotIn("Traceback", salida)
         return salida
+
+
+class Fallos(CopiaDeUnJuego):
+    nombre = "partida-corta"
+
+    def setUp(self):
+        super().setUp()
+        self.guion = self.juego.with_suffix(".regtest")
+        self.avisos = self.juego.with_suffix(".avisos")
 
     def test_la_copia_sin_estropear_pasa(self):
         codigo, salida = self.lanzar_copia()
@@ -210,6 +220,192 @@ class Fallos(unittest.TestCase):
         archivo.write_text(json.dumps(dependencias), encoding="utf-8")
         salida = self.comprobar_que_falla("SHA-256")
         self.assertNotIn("partida-corta", salida)
+
+
+class Diferencial(CopiaDeUnJuego):
+    nombre = "diferencial"
+
+    def setUp(self):
+        super().setUp()
+        self.parejas = self.juego.with_suffix(".parejas")
+        self.testigo = self.juego.with_name("testigo.h")
+
+    def escribir(self, *lineas):
+        self.parejas.write_text("\n".join(["* caso", *lineas, ""]), encoding="utf-8")
+
+    def comprobar_que_pasa(self):
+        codigo, salida = self.lanzar_copia()
+        self.assertEqual(codigo, 0, salida)
+        for configuracion in CONFIGURACIONES:
+            self.assertIn(f"bien   diferencial, {configuracion}", salida.splitlines())
+
+    def comprobar_que_falla_en_todas(self, motivo):
+        salida = self.comprobar_que_falla(motivo)
+        self.assertEqual(salida.count(motivo), len(CONFIGURACIONES), salida)
+        return salida
+
+    def test_la_copia_sin_estropear_pasa(self):
+        self.comprobar_que_pasa()
+
+    def test_no_compara_los_textos(self):
+        nombres = self.juego.with_name("nombres-es.h")
+        nombres.write_text(nombres.read_text(encoding="utf-8").replace('"llave"', '"ganzúa"'),
+                           encoding="utf-8")
+        self.escribir("take key | coge la llave", "inventory | inventario")
+        self.comprobar_que_pasa()
+
+    def test_falla_si_difiere_el_efecto(self):
+        self.escribir("take key | coge la caja")
+        self.comprobar_que_falla_en_todas("efecto distinto")
+
+    def test_falla_si_solo_difiere_la_accion(self):
+        self.escribir("examine box | examina la llave")
+        self.comprobar_que_falla_en_todas("acción distinta")
+
+    def test_falla_si_solo_difiere_el_error_del_parser(self):
+        self.escribir("? prueba los errores", "take unicorn | xyzzy la llave")
+        self.comprobar_que_falla_en_todas("error del parser distinto")
+
+    # Volcados que faltan.
+
+    def estropear(self, archivo, antes, despues):
+        texto = archivo.read_text(encoding="utf-8")
+        self.assertIn(antes, texto)
+        archivo.write_text(texto.replace(antes, despues, 1), encoding="utf-8")
+
+    def test_falla_si_falta_el_volcado_inicial(self):
+        self.estropear(self.testigo, "Prompt:\n        Vuelca();", "Prompt:")
+        self.escribir("wait | espera")
+        self.comprobar_que_falla_en_todas("(inicio): [en] falta el volcado")
+
+    def test_falla_si_falta_un_volcado_a_mitad_en_los_dos_idiomas(self):
+        self.estropear(self.testigo, "Prompt:\n        Vuelca();",
+                       "Prompt:\n        if (turns < 2) Vuelca();")
+        self.escribir("wait | espera", "wait | espera", "wait | espera")
+        self.comprobar_que_falla_en_todas("falta el volcado")
+
+    def test_falla_si_falta_el_volcado_en_una_pregunta(self):
+        self.estropear(self.testigo, "lm_n);\n        Vuelca();", "lm_n);")
+        self.escribir("quit | abandonar", "no | no")
+        self.comprobar_que_falla_en_todas("quit | abandonar: [en] falta el volcado")
+
+    def test_no_toma_por_nuevo_un_volcado_que_repite_el_interprete(self):
+        self.estropear(self.testigo, "Prompt:\n        Vuelca();",
+                       "Prompt:\n        if (~~cargada) Vuelca();")
+        self.estropear(self.testigo, "Object LibraryMessages", "Global cargada;\nObject LibraryMessages")
+        self.estropear(self.testigo, "      default:\n",
+                       "      default:\n        if (action == ##Restore) cargada = true;\n")
+        self.escribir("save | guardar", "{f} partida | {f} partida",
+                      "restore | cargar", "{f} partida | {f} partida")
+        self.comprobar_que_falla_en_todas("falta el volcado")
+
+    def test_falla_si_la_partida_termina(self):
+        self.escribir("quit | abandonar", "yes | sí")
+        self.comprobar_que_falla_en_todas("yes | sí: [en]")
+
+    def test_falla_si_las_anotaciones_no_caben_en_el_volcado(self):
+        self.estropear(self.testigo, "MAX_ANOTACIONES = 60", "MAX_ANOTACIONES = 1")
+        self.escribir("take key | coge la llave")
+        self.comprobar_que_falla_en_todas("MAX_ANOTACIONES")
+
+    def test_falla_si_el_caso_acaba_sin_responder_a_la_peticion_de_un_archivo(self):
+        self.escribir("save | guardar")
+        self.comprobar_que_falla_en_todas("sin dar el nombre del archivo")
+
+    def test_distingue_las_acciones_de_control(self):
+        self.escribir("score | breve")
+        self.comprobar_que_falla_en_todas("acción distinta")
+
+    def test_distingue_una_pregunta_del_parser_de_un_rechazo_o_de_otra_pregunta(self):
+        for pareja in ("take | lalve, espera", "take ball | coge"):
+            with self.subTest(pareja):
+                self.escribir(pareja)
+                self.comprobar_que_falla_en_todas(f"{pareja}: acción distinta")
+
+    def test_falla_si_un_objeto_no_tiene_clave(self):
+        self.estropear(self.juego, 'class N_BolaRoja\n  with clave "BOLA_ROJA"', "class N_BolaRoja")
+        self.escribir("wait | espera")
+        self.comprobar_que_falla_en_todas("sin clave")
+
+    # Órdenes que nadie entiende.
+
+    def test_falla_si_ningun_idioma_entiende_la_orden(self):
+        for pareja in ("take kye | coge la lalve", "ann, tkae key | ana, cgoe la llave",
+                       "table, wait | mesa, espera", "kye, wait | lalve, espera"):
+            with self.subTest(pareja):
+                self.escribir(pareja)
+                self.comprobar_que_falla_en_todas("caso inválido")
+
+    def test_una_diferencia_conocida_no_da_por_valida_una_orden_que_nadie_entiende(self):
+        self.escribir("~ motivo", "take kye | xyzzy")
+        self.comprobar_que_falla_en_todas("caso inválido")
+
+    def test_pasa_si_el_caso_declara_que_nadie_entiende_la_orden(self):
+        self.escribir("? no está a la vista", "take unicorn | coge el unicornio")
+        self.comprobar_que_pasa()
+
+    def test_falla_si_alguien_entiende_la_orden_que_se_declara_sin_entender(self):
+        self.escribir("? no es verdad", "take key | coge la llave")
+        self.comprobar_que_falla_en_todas("sí se entiende")
+
+    def test_la_declaracion_solo_vale_para_su_orden(self):
+        self.escribir("? no está a la vista", "take unicorn | coge el unicornio",
+                      "take kye | coge la lalve")
+        self.comprobar_que_falla_en_todas("take kye | coge la lalve: caso inválido")
+
+    def test_falla_si_no_existe_la_situacion(self):
+        self.escribir("sit 99", "wait | espera")
+        self.comprobar_que_falla_en_todas("no existe la situación")
+
+    # Diferencias conocidas.
+
+    def test_pasa_si_la_diferencia_es_conocida(self):
+        self.escribir("wait | espera", "~ se provoca aquí", "take key | coge la caja")
+        self.comprobar_que_pasa()
+
+    def test_falla_si_desaparece_la_diferencia_conocida(self):
+        self.escribir("~ se provoca aquí", "take key | coge la llave")
+        salida = self.comprobar_que_falla_en_todas("ya no hay diferencia")
+        self.assertIn("se provoca aquí", salida)
+
+    def test_la_diferencia_conocida_solo_vale_para_su_orden(self):
+        self.escribir("~ se provoca aquí", "examine box | examina la llave",
+                      "take key | coge la caja")
+        self.comprobar_que_falla_en_todas("take key | coge la caja: efecto distinto")
+
+    def test_falla_si_hay_ordenes_tras_una_diferencia_conocida_de_efecto(self):
+        self.escribir("~ se provoca aquí", "take key | coge la caja", "wait | espera")
+        self.comprobar_que_falla_en_todas("no se compara")
+
+    # Formato de las parejas.
+
+    def test_falla_si_las_parejas_estan_mal_escritas(self):
+        for texto, motivo in (
+                ("", "no tiene casos"),
+                ("* vacío\n", "«vacío» no tiene órdenes"),
+                ("* solo_prepara\nsit 1\n", "«solo_prepara» no tiene órdenes"),
+                ("wait | espera\n", "antes del primer caso"),
+                ("* a\nwait | espera\n* a\nwait | espera\n", "dos casos"),
+                ("* a\nwait\n", "no es una pareja"),
+                ("* a\nwait |\n", "no es una pareja"),
+                ("* a\nwait | espera | aguarda\n", "no es una pareja"),
+                ("* a\n~\nwait | espera\n", "falta el motivo"),
+                ("* a\n?\nwait | espera\n", "falta el motivo"),
+                ("* a\nwait | espera\n~ motivo\n", "no va delante de una orden"),
+                ("* a\n~ motivo\n* b\nwait | espera\n", "no va delante de una orden"),
+                ("* a\n~ motivo\nsit 1\nwait | espera\n", "no va delante de una orden"),
+                ("* a\n~ uno\n~ dos\nwait | espera\n", "no va delante de una orden")):
+            with self.subTest(texto):
+                self.parejas.write_text(texto, encoding="utf-8")
+                self.comprobar_que_falla_en_todas(motivo)
+
+    def test_falla_si_faltan_las_parejas(self):
+        self.parejas.unlink()
+        self.comprobar_que_falla_en_todas("diferencial.parejas")
+
+    def test_falla_si_hay_parejas_y_guion(self):
+        self.juego.with_suffix(".regtest").write_text("* a\n> mira\nCocina\n", encoding="utf-8")
+        self.comprobar_que_falla_en_todas("sobra")
 
 
 if __name__ == "__main__":

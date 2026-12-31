@@ -1,3 +1,4 @@
 # Juegos de la batería, sin extensión. La orden falla si falta uno o si sobra.
+diferencial/diferencial
 partida-corta/partida-corta
 regresiones-6.12.8/regresiones
