@@ -34,14 +34,19 @@ nuevo.
 
 ## Añadir un juego
 
-En una carpeta de `Pruebas/`, con el mismo nombre y distinta extensión:
+En una carpeta de `Pruebas/`, con el mismo nombre y distinta extensión. La ruta,
+sin extensión, se añade a `juegos.txt`: la orden falla si falta un juego de esa
+lista o si hay alguno que no figura en ella.
 
-- `juego.inf`: el juego. Su cabecera `!%` no puede llevar `-D`, `-~D` ni `-w`,
-  porque mandan sobre las opciones de la orden.
+- `juego.inf`: el juego. Su cabecera `!%` lleva `-Cu` y
+  `+language_name=Spanish`, y no puede llevar `-D`, `-~D` ni `-w`, porque mandan
+  sobre las opciones de la orden.
 - `juego.regtest`: el guion, para
   [RegTest](https://eblong.com/zarf/plotex/regtest.html). Cada caso debe esperar
-  al menos un texto propio, y no justo después de `>{include}`: RegTest no lo
-  comprueba.
+  al menos un texto propio. No valen como tal:
+  - las negaciones (`!texto`), que también se cumplen si el juego no responde;
+  - lo que ya aparece en la orden, porque el intérprete la repite;
+  - lo que sigue a `>{include}`, porque RegTest no lo comprueba.
 - `juego.avisos`, solo si hace falta: los avisos previstos del compilador, uno por
   línea y sin número de línea. Con `#` se escribe el motivo.
 

@@ -59,9 +59,11 @@ class Fallos(unittest.TestCase):
         (self.pruebas / ".cache").symlink_to(PRUEBAS / ".cache")
         self.juego = self.pruebas / "partida-corta" / "partida-corta.inf"
         self.guion = self.juego.with_suffix(".regtest")
+        self.lista = self.pruebas / "juegos.txt"
+        self.lista.write_text("partida-corta/partida-corta\n", encoding="utf-8")
         self.avisos = self.juego.with_suffix(".avisos")
 
-    def lanzar(self, *argumentos):
+    def lanzar_copia(self, *argumentos):
         return lanzar(self.pruebas, "--biblioteca", str(BIBLIOTECA), *argumentos)
 
     def agregar(self, archivo, texto):
@@ -69,14 +71,14 @@ class Fallos(unittest.TestCase):
             f.write(texto)
 
     def comprobar_que_falla(self, motivo, *argumentos):
-        codigo, salida = self.lanzar(*argumentos)
+        codigo, salida = self.lanzar_copia(*argumentos)
         self.assertEqual(codigo, 1, salida)
         self.assertIn(motivo, salida)
         self.assertNotIn("Traceback", salida)
         return salida
 
     def test_la_copia_sin_estropear_pasa(self):
-        codigo, salida = self.lanzar()
+        codigo, salida = self.lanzar_copia()
         self.assertEqual(codigo, 0, salida)
 
     def test_falla_si_no_compila(self):
@@ -98,7 +100,7 @@ class Fallos(unittest.TestCase):
                               + "\n[ Avisa x; ];\n", encoding="utf-8")
         self.agregar(self.avisos,
                      '# Motivo: se provoca aquí.\nLocal variable "x" declared but not used\n')
-        codigo, salida = self.lanzar()
+        codigo, salida = self.lanzar_copia()
         self.assertEqual(codigo, 0, salida)
 
     def test_falla_si_desaparece_un_aviso_previsto(self):
@@ -145,8 +147,40 @@ class Fallos(unittest.TestCase):
         self.agregar(self.guion, "\n* se_acaba\n> abandonar\n> sí\n> mira\nDesván\n")
         self.comprobar_que_falla("se_acaba")
 
-    def test_falla_si_no_hay_juegos(self):
+    def test_falla_si_un_caso_solo_tiene_negaciones(self):
+        self.agregar(self.guion, "\n* solo_niega\n> mira\n!unicornio\n{invert}dragón\n")
+        self.comprobar_que_falla("solo_niega")
+
+    def test_falla_si_el_eco_de_la_orden_basta_para_cumplir_lo_esperado(self):
+        fuente = self.guion.read_text(encoding="utf-8")
+        for esperado in ("unicornio", "{vital}unicornio", "{count=1}unicornio",
+                         "/unicornio$", "/^>?examina"):
+            with self.subTest(esperado):
+                self.guion.write_text(f"{fuente}\n* eco\n> examina unicornio\n{esperado}\n",
+                                      encoding="utf-8")
+                self.comprobar_que_falla("«eco»")
+
+    def test_falla_si_se_borra_un_juego(self):
         shutil.rmtree(self.juego.parent)
+        self.comprobar_que_falla("no está partida-corta/partida-corta")
+
+    def test_falla_si_un_juego_no_esta_en_la_lista(self):
+        for carpeta in (self.pruebas, self.pruebas / "a" / "b"):
+            with self.subTest(carpeta):
+                carpeta.mkdir(parents=True, exist_ok=True)
+                perdido = carpeta / "perdido.inf"
+                shutil.copy(self.juego, perdido)
+                self.comprobar_que_falla("perdido no está en juegos.txt")
+                perdido.unlink()
+
+    def test_falla_si_dos_juegos_se_llaman_igual(self):
+        shutil.copytree(self.juego.parent, self.pruebas / "otra")
+        self.agregar(self.lista, "otra/partida-corta\n")
+        self.comprobar_que_falla("se llaman igual")
+
+    def test_falla_si_la_lista_de_juegos_esta_vacia(self):
+        shutil.rmtree(self.juego.parent)
+        self.lista.write_text("", encoding="utf-8")
         self.comprobar_que_falla("no hay ningún juego")
 
     def test_falla_si_se_pide_un_juego_que_no_existe(self):
