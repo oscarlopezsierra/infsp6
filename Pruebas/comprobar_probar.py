@@ -53,7 +53,8 @@ class CopiaDeUnJuego(unittest.TestCase):
         self.addCleanup(temporal.cleanup)
         self.pruebas = Path(temporal.name) / "Pruebas"
         self.pruebas.mkdir()
-        for nombre in ("probar.py", "comparador.py", "dependencias.json"):
+        for nombre in ("probar.py", "comparador.py", "interprete.py", "textos.py",
+                       "dependencias.json"):
             shutil.copy(PRUEBAS / nombre, self.pruebas)
         for nombre in ("regtest", self.nombre):
             shutil.copytree(PRUEBAS / nombre, self.pruebas / nombre)
@@ -431,6 +432,139 @@ class Diferencial(CopiaDeUnJuego):
     def test_falla_si_hay_parejas_y_guion(self):
         self.juego.with_suffix(".regtest").write_text("* a\n> mira\nCocina\n", encoding="utf-8")
         self.comprobar_que_falla_en_todas("sobra")
+
+
+class Mensajes(CopiaDeUnJuego):
+    nombre = "mensajes"
+
+    def setUp(self):
+        super().setUp()
+        self.textos = self.juego.with_suffix(".textos")
+
+    def leer(self):
+        return self.textos.read_text(encoding="utf-8")
+
+    def cambiar(self, antes, despues, archivo):
+        texto = archivo.read_text(encoding="utf-8")
+        self.assertIn(antes, texto)
+        archivo.write_text(texto.replace(antes, despues), encoding="utf-8")
+
+    def copiar_biblioteca(self, antes, despues):
+        """Da una copia de INFSP6 con un cambio en Spanish.h."""
+        copia = self.pruebas.parent / "biblioteca"
+        shutil.copytree(BIBLIOTECA, copia)
+        self.cambiar(antes, despues, copia / "Spanish.h")
+        return str(copia)
+
+    def quitar_mensaje(self, titulo):
+        """Quita un mensaje del archivo de textos."""
+        secciones = self.leer().split("\n* ")
+        quedan = [s for s in secciones if not s.startswith(titulo + "\n")
+                  and not s.startswith(titulo + " [")]
+        self.assertEqual(len(quedan), len(secciones) - 1)
+        self.textos.write_text("\n* ".join(quedan), encoding="utf-8")
+
+    def test_la_copia_sin_estropear_pasa_y_cuenta_lo_que_falta_por_revisar(self):
+        codigo, salida = self.lanzar_copia()
+        self.assertEqual(codigo, 0, salida)
+        for configuracion in CONFIGURACIONES:
+            self.assertIn(f"bien   mensajes, {configuracion}", salida.splitlines())
+        self.assertIn("347 pares de acción y número", salida)
+        self.assertRegex(salida, r"\d+ con errores conocidos")
+        self.assertRegex(salida, r"\d+ con sospechas")
+        self.assertRegex(salida, r"\d+ mensajes pendientes de lectura")
+
+    def test_falla_si_cambia_un_mensaje(self):
+        copia = self.copiar_biblioteca("fuera de lo común.", "fuera de lo normal.")
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+        self.assertEqual(codigo, 1, salida)
+        self.assertEqual(salida.count("«Listen 1»"), len(CONFIGURACIONES), salida)
+        self.assertIn("fuera de lo normal.", salida)
+
+    def test_falla_si_cambia_un_espacio_o_un_salto_de_linea(self):
+        for antes, despues in (("No escuch\", (as_)", "No  escuch\", (as_)"),
+                               ("Pasa el tiempo...\";", "Pasa el tiempo... \";"),
+                               ("Pasa el tiempo...\";", "Pasa el tiempo...^\";")):
+            with self.subTest(despues):
+                shutil.rmtree(self.pruebas.parent / "biblioteca", ignore_errors=True)
+                copia = self.copiar_biblioteca(antes, despues)
+                codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+                self.assertEqual(codigo, 1, salida)
+
+    def test_falla_si_un_mensaje_no_tiene_texto_ni_motivo(self):
+        self.quitar_mensaje("Listen 1")
+        self.comprobar_que_falla("«Listen 1»: no está en mensajes.textos")
+
+    def test_falla_si_la_biblioteca_inglesa_tiene_un_mensaje_nuevo(self):
+        cache = self.pruebas / ".cache"
+        cache.unlink()
+        cache.mkdir()
+        for carpeta in (PRUEBAS / ".cache").iterdir():
+            if carpeta.name.startswith("biblioteca-inglesa"):
+                shutil.copytree(carpeta, cache / carpeta.name, symlinks=True)
+            else:
+                (cache / carpeta.name).symlink_to(carpeta)
+        [verblib] = cache.glob("biblioteca-inglesa-*/*/verblib.h")
+        self.cambiar("[ YesSub; L__M(##Yes); ];",
+                     "[ YesSub; L__M(##Yes); if (noun) L__M(##Yes, 2, noun); ];", verblib)
+        self.comprobar_que_falla("«Yes 2»: no está en mensajes.textos")
+
+    def test_falla_si_sobra_un_mensaje(self):
+        self.agregar(self.textos, "\n* Listen 99\nsiempre\n|Nada.¶\n")
+        self.comprobar_que_falla("«Listen 99»: ya no existe")
+
+    def test_falla_si_un_texto_vacio_no_tiene_motivo(self):
+        self.agregar(self.textos, "\n* Listen 99\nsiempre\n-\n")
+        self.comprobar_que_falla("falta el motivo")
+
+    def test_falla_si_un_error_conocido_no_tiene_motivo(self):
+        self.agregar(self.textos, "\n* Listen 99\n!\nsiempre\n|Nada.¶\n")
+        self.comprobar_que_falla("falta el motivo")
+
+    def test_falla_si_una_diferencia_entre_formatos_no_tiene_motivo(self):
+        self.agregar(self.textos, "\n* Listen 99\nsiempre\n|Nada.¶\n@ Glulx:\nsiempre\n|Algo.¶\n")
+        self.comprobar_que_falla("falta el motivo")
+
+    def test_falla_si_desaparece_una_diferencia_entre_formatos(self):
+        texto = "siempre\n|Pasa el tiempo...¶\n"
+        self.cambiar(texto, texto + "@ Glulx: motivo\n" + texto, self.textos)
+        self.comprobar_que_falla("ya no hay diferencia")
+
+    def test_falla_si_el_juego_no_llega_al_final(self):
+        self.cambiar("print \"^%%F^\";", "", self.juego)
+        self.comprobar_que_falla("no ha terminado")
+
+    def comprobar_que_pide_el_motivo(self, antes, despues):
+        """Tras guardar los textos de otra biblioteca, falta escribir un motivo."""
+        copia = self.copiar_biblioteca(antes, despues)
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia, "--escribir-textos")
+        self.assertEqual(codigo, 0, salida)
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+        self.assertEqual(codigo, 1, salida)
+        self.assertIn("falta el motivo", salida)
+
+    def test_un_texto_que_desaparece_no_hereda_el_motivo_de_otro(self):
+        self.comprobar_que_pide_el_motivo(
+            'print_ret (The) actor, " te entrega ", (the) x1, ".";',
+            'if (actor has pluralname) rtrue; '
+            'print_ret (The) actor, " te entrega ", (the) x1, ".";')
+
+    def test_una_diferencia_nueva_no_hereda_el_motivo_de_otra(self):
+        self.comprobar_que_pide_el_motivo(
+            '2: if (actor == player) "No ", (puedes_) " salir ", (del) x1,',
+            '2:\n#Ifdef TARGET_GLULX;\nif (x1 has pluralname) "Solo en Glulx.";\n#Endif;\n'
+            'if (actor == player) "No ", (puedes_) " salir ", (del) x1,')
+
+    def test_escribe_los_textos_sin_perder_las_marcas_ni_dar_nada_por_aprobado(self):
+        aprobado = self.leer().replace(" [pendiente]\n", "\n")
+        self.textos.write_text(aprobado, encoding="utf-8")
+        copia = self.copiar_biblioteca("fuera de lo común.", "fuera de lo normal.")
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia, "--escribir-textos")
+        self.assertEqual(codigo, 0, salida)
+        self.assertIn("Listen 1", salida)
+        esperado = (aprobado.replace("fuera de lo común.", "fuera de lo normal.")
+                    .replace("\n* Listen 1\n", "\n* Listen 1 [pendiente]\n"))
+        self.assertEqual(self.leer(), esperado)
 
 
 if __name__ == "__main__":

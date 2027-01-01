@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compila y juega la batería de pruebas en Z5, Z8 y Glulx, con y sin DEBUG.
 
-    python3 Pruebas/probar.py [--biblioteca CARPETA_O_COMMIT] [juego ...]
+    python3 Pruebas/probar.py [--biblioteca CARPETA_O_COMMIT] [--escribir-textos] [juego ...]
 
 Termina con código 0 solo si todo compila sin avisos imprevistos y todas las
 partidas dan lo esperado. Véase LEEME.md.
@@ -26,12 +26,15 @@ from pathlib import Path
 from typing import NamedTuple
 
 import comparador
+import interprete
+import textos
 
 PRUEBAS = Path(__file__).resolve().parent
 RAIZ = PRUEBAS.parent
 BIBLIOTECA = "Libreria INFSP6"
 CACHE = PRUEBAS / ".cache"
 SALIDA = PRUEBAS / ".salida"
+EXTENSIONES = (".inf", ".regtest", ".parejas", ".textos", ".avisos")
 ESPERA_MAXIMA = 20  # segundos por respuesta del intérprete
 
 
@@ -39,6 +42,11 @@ class Configuracion(NamedTuple):
     nombre: str
     opciones: tuple
     extension: str
+
+    @property
+    def etiquetas(self):
+        """Lo que la distingue en un archivo de textos: el formato y DEBUG."""
+        return set(self.nombre.split()) - {"con"}
 
 
 CONFIGURACIONES = [Configuracion(nombre + sufijo, (formato, debug), extension)
@@ -54,6 +62,10 @@ class Entorno(NamedTuple):
     biblioteca_inglesa: Path
     compilador: Path
     node_modules: Path
+
+    @property
+    def interprete(self):
+        return ["node", self.node_modules / "emglken" / "bin" / "emglken.js", "--rem=1"]
 
 
 class Juego(NamedTuple):
@@ -72,6 +84,11 @@ class Juego(NamedTuple):
     def parejas(self):
         """Órdenes en inglés y en español; las lleva en lugar del guion."""
         return self.carpeta / f"{self.nombre}.parejas"
+
+    @property
+    def textos(self):
+        """Mensajes de la biblioteca; los lleva en lugar del guion."""
+        return self.carpeta / f"{self.nombre}.textos"
 
     @property
     def avisos(self):
@@ -243,7 +260,7 @@ def buscar_juegos(pedidos):
     for carpeta, subcarpetas, archivos in os.walk(PRUEBAS):
         subcarpetas[:] = [x for x in subcarpetas if not x.startswith(".")]
         encontrados |= {(Path(carpeta).relative_to(PRUEBAS) / Path(x).stem).as_posix()
-                        for x in archivos if x.endswith((".inf", ".regtest", ".parejas", ".avisos"))}
+                        for x in archivos if x.endswith(EXTENSIONES)}
     previstos = set(leer_lista(PRUEBAS / "juegos.txt"))
     problemas = [f"En {PRUEBAS} no está {x}, que figura en juegos.txt."
                  for x in sorted(previstos - encontrados)]
@@ -396,29 +413,79 @@ def probar_parejas(juego, compilado, configuracion, entorno):
             compilar(juego, destino, configuracion.opciones + opciones, bibliotecas, entorno)
         except Fallo as fallo:
             raise Fallo(f"[{destino.parent.name}] {fallo}")
-    interprete = ["node", entorno.node_modules / "emglken" / "bin" / "emglken.js", "--rem=1"]
     problemas, partidas = comparador.comparar(juego.parejas, ingles, espanol,
-                                              interprete, ESPERA_MAXIMA)
+                                              entorno.interprete, ESPERA_MAXIMA)
     registro = compilado.parent / "partidas.txt"
     registro.write_text(partidas, encoding="utf-8")
     if problemas:
         raise Fallo("\n".join([*problemas, f"Partidas completas: {registro}"]))
 
 
-def probar(juego, configuracion, entorno):
-    """Compila y juega un juego en una configuración. Devuelve el fallo, o None."""
+def obtener_textos(juego, compilado, configuracion, entorno):
+    """Compila el juego con la lista de mensajes de la biblioteca inglesa y los da."""
+    try:
+        pares, _ = textos.listar_pares(entorno.biblioteca_inglesa)
+        textos.escribir_pares(pares, compilado.parent / "pares.h")
+        compilar(juego, compilado, configuracion.opciones,
+                 (entorno.biblioteca, entorno.biblioteca_inglesa, compilado.parent), entorno)
+        obtenidos = textos.jugar(compilado, entorno.interprete, ESPERA_MAXIMA)
+        textos.comprobar_pares(pares, obtenidos)
+    except interprete.Error as error:
+        raise Fallo(str(error))
+    return obtenidos
+
+
+def probar_textos(juego, compilado, configuracion, entorno):
+    obtenidos = obtener_textos(juego, compilado, configuracion, entorno)
+    try:
+        problemas = textos.comparar(juego.textos, obtenidos, configuracion.etiquetas)
+    except interprete.Error as error:
+        raise Fallo(str(error))
+    if problemas:
+        raise Fallo("\n".join(problemas))
+
+
+def actualizar_textos(juego, entorno):
+    """Guarda los textos que imprime el juego en todas las configuraciones."""
+    def obtener_los_de(configuracion):
+        compilado = preparar_salida(juego, configuracion)
+        return configuracion.etiquetas, obtener_textos(juego, compilado, configuracion, entorno)
+
+    with ThreadPoolExecutor(os.cpu_count()) as grupo:
+        obtenidos = list(grupo.map(obtener_los_de, CONFIGURACIONES))
+    try:
+        cambian = textos.actualizar(juego.textos, obtenidos)
+    except interprete.Error as error:
+        raise Fallo(str(error))
+    print(f"{juego.textos.name}: cambian {len(cambian)} mensajes, que quedan pendientes "
+          "de lectura.")
+    for titulo in cambian:
+        print(f"  {titulo}")
+
+
+def preparar_salida(juego, configuracion):
+    """Crea la carpeta de una configuración. Da la ruta del juego compilado."""
     carpeta = SALIDA / juego.nombre / configuracion.nombre.replace(" ", "-")
     carpeta.mkdir(parents=True)
-    compilado = carpeta / f"juego.{configuracion.extension}"
+    return carpeta / f"juego.{configuracion.extension}"
+
+
+def probar(juego, configuracion, entorno):
+    """Compila y juega un juego en una configuración. Devuelve el fallo, o None."""
+    compilado = preparar_salida(juego, configuracion)
+    formas = ((juego.guion, probar_guion), (juego.parejas, probar_parejas),
+              (juego.textos, probar_textos))
+    nombres = " o ".join(archivo.name for archivo, _ in formas)
     try:
         if not juego.fuente.is_file():
             raise Fallo(f"falta {juego.fuente.name}")
-        if not juego.guion.is_file() and not juego.parejas.is_file():
-            raise Fallo(f"falta {juego.guion.name} o {juego.parejas.name}")
-        if juego.guion.is_file() and juego.parejas.is_file():
-            raise Fallo(f"sobra {juego.guion.name} o {juego.parejas.name}")
+        presentes = [probar_uno for archivo, probar_uno in formas if archivo.is_file()]
+        if not presentes:
+            raise Fallo(f"falta {nombres}")
+        if len(presentes) > 1:
+            raise Fallo(f"sobra {nombres}")
         revisar_cabecera(juego.fuente)
-        probar_uno = probar_parejas if juego.parejas.is_file() else probar_guion
+        [probar_uno] = presentes
         probar_uno(juego, compilado, configuracion, entorno)
     except Fallo as fallo:
         return str(fallo)
@@ -431,6 +498,8 @@ def main():
     analizador.add_argument("--biblioteca", default=str(RAIZ / BIBLIOTECA),
                             metavar="CARPETA_O_COMMIT",
                             help="INFSP6 que se prueba (por defecto, la de esta copia)")
+    analizador.add_argument("--escribir-textos", action="store_true",
+                            help="guarda los mensajes que se imprimen, en lugar de probar")
     analizador.add_argument("juegos", nargs="*", metavar="juego",
                             help="juegos que se prueban (por defecto, todos)")
     argumentos = analizador.parse_args()
@@ -440,6 +509,13 @@ def main():
     print(f"Biblioteca: {entorno.biblioteca}")
 
     shutil.rmtree(SALIDA, ignore_errors=True)
+    if argumentos.escribir_textos:
+        con_textos = [j for j in juegos if j.textos.is_file()]
+        if not con_textos:
+            raise Fallo("Ninguno de esos juegos lleva un archivo .textos.")
+        for juego in con_textos:
+            actualizar_textos(juego, entorno)
+        return 0
     tareas = [(j, c) for j in juegos for c in CONFIGURACIONES]
     with ThreadPoolExecutor(os.cpu_count()) as grupo:
         fallos = list(grupo.map(lambda t: probar(*t, entorno), tareas))
@@ -447,6 +523,13 @@ def main():
         print(f"{'FALLA' if fallo else 'bien '}  {juego.nombre}, {configuracion.nombre}")
         if fallo:
             print("    " + fallo.replace("\n", "\n    "))
+    for juego in juegos:
+        if juego.textos.is_file():
+            try:
+                _, pares = textos.listar_pares(entorno.biblioteca_inglesa)
+                print(f"\n{textos.resumir(juego.textos, pares)}")
+            except interprete.Error:
+                pass  # el archivo está mal escrito, y ya lo dice cada prueba
     malas = sum(1 for f in fallos if f)
     print(f"\n{len(tareas) - malas} de {len(tareas)} pruebas pasan.")
     return 1 if malas else 0

@@ -1,0 +1,7502 @@
+# Los mensajes numerados que imprime la biblioteca, agrupados por mensaje. Lo escribe
+# «probar.py --escribir-textos mensajes» y lo compara «probar.py mensajes». El formato
+# se explica en ../LEEME.md. Las marcas «!», «?», «-» y «@» se ponen a mano.
+#
+# [pendiente] es lo que una persona aún no ha aprobado.
+
+* Answer 1
+siempre
+|No hay respuesta.¶
+
+* Ask 1
+siempre
+|No hay respuesta.¶
+
+* Attack 1
+siempre
+|La violencia no es la solución.¶
+
+* Blow 1 [pendiente]
+todos: 1s
+|Mi soplido no produce ningún efecto.¶
+todos: 1p
+|Nuestro soplido no produce ningún efecto.¶
+todos: 2s
+|Tu soplido no produce ningún efecto.¶
+todos: 2p
+|Vuestro soplido no produce ningún efecto.¶
+! con otro personaje, no dice quién actúa
+todos: 3 orco elfas
+|Su soplido no produce ningún efecto.¶
+
+* Burn 1
+todos: 1s 3s orco
+|Con esa peligrosa acción no lograría nada.¶
+todos: 1p
+|Con esa peligrosa acción no lograríamos nada.¶
+todos: 2s
+|Con esa peligrosa acción no lograrías nada.¶
+todos: 2p
+|Con esa peligrosa acción no lograríais nada.¶
+todos: 3p elfas
+|Con esa peligrosa acción no lograrían nada.¶
+
+* Burn 2
+todos: 1s 3s orco
+|Con esa peligrosa acción no lograría nada.¶
+todos: 1p
+|Con esa peligrosa acción no lograríamos nada.¶
+todos: 2s
+|Con esa peligrosa acción no lograrías nada.¶
+todos: 2p
+|Con esa peligrosa acción no lograríais nada.¶
+todos: 3p elfas
+|Con esa peligrosa acción no lograrían nada.¶
+
+* Buy 1
+siempre
+|No hay nada en venta.¶
+
+* Climb 1
+todos: 1s 3s orco
+|No creo que vaya a lograr nada así.¶
+todos: 1p
+|No creo que vayamos a lograr nada así.¶
+todos: 2s
+|No creo que vayas a lograr nada así.¶
+todos: 2p
+|No creo que vayáis a lograr nada así.¶
+todos: 3p elfas
+|No creo que vayan a lograr nada así.¶
+
+* Climb 2
+todos: 1s 3s orco
+|No creo que vaya a lograr nada así.¶
+todos: 1p
+|No creo que vayamos a lograr nada así.¶
+todos: 2s
+|No creo que vayas a lograr nada así.¶
+todos: 2p
+|No creo que vayáis a lograr nada así.¶
+todos: 3p elfas
+|No creo que vayan a lograr nada así.¶
+
+* Close 1
+siempre
+|No es algo que pueda cerrarse.¶
+
+* Close 2
+gorro perro
+|Ya estaba cerrado.¶
+botas
+|Ya estaban cerradas.¶
+ana agua
+|Ya estaba cerrada.¶
+yo
+|Ya estabas cerrado.¶
+
+* Close 3 [pendiente]
+gorro: 1s
+|Cierro el gorro.¶
+gorro: 1p
+|Cerramos el gorro.¶
+gorro: 2s
+|Cierras el gorro.¶
+gorro: 2p
+|Cerráis el gorro.¶
+gorro: 3s
+|Cierra el gorro.¶
+gorro: 3p
+|Cierran el gorro.¶
+gorro: orco
+|El orco cierra el gorro.¶
+gorro: elfas
+|Las elfas cierran el gorro.¶
+botas: 1s
+|Cierro las botas.¶
+botas: 1p
+|Cerramos las botas.¶
+botas: 2s
+|Cierras las botas.¶
+botas: 2p
+|Cerráis las botas.¶
+botas: 3s
+|Cierra las botas.¶
+botas: 3p
+|Cierran las botas.¶
+botas: orco
+|El orco cierra las botas.¶
+botas: elfas
+|Las elfas cierran las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Cierras Ana.¶
+perro
+|Cierras el perro.¶
+agua
+|Cierras agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Cierras ti mismo.¶
+
+* Close 4 [pendiente]
+gorro: 1s
+|(primero cierro el gorro)¶
+gorro: 1p
+|(primero cerramos el gorro)¶
+gorro: 2s
+|(primero cierras el gorro)¶
+gorro: 2p
+|(primero cerráis el gorro)¶
+gorro: 3s orco
+|(primero cierra el gorro)¶
+gorro: 3p elfas
+|(primero cierran el gorro)¶
+botas: 1s
+|(primero cierro las botas)¶
+botas: 1p
+|(primero cerramos las botas)¶
+botas: 2s
+|(primero cierras las botas)¶
+botas: 2p
+|(primero cerráis las botas)¶
+botas: 3s orco
+|(primero cierra las botas)¶
+botas: 3p elfas
+|(primero cierran las botas)¶
+! falta la «a» ante el nombre de una persona
+ana
+|(primero cierras Ana)¶
+perro
+|(primero cierras el perro)¶
+agua
+|(primero cierras agua)¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|(primero cierras ti mismo)¶
+
+* CommandsOff 1
+siempre
+|[Grabación de órdenes finalizada.]¶
+
+* CommandsOff 2
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+siempre
+|[Grabación de órdenes ya estaba finalizada.]¶
+
+* CommandsOn 1
+siempre
+|[Grabación de órdenes activada.]¶
+
+* CommandsOn 2 [pendiente]
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+! parece un éxito, y es que no se puede grabar mientras se reproducen órdenes
+siempre
+|[Órdenes relanzadas.]¶
+
+* CommandsOn 3
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+siempre
+|[Grabación de órdenes ya activada.]¶
+
+* CommandsOn 4
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+siempre
+|[Fallo en la grabación de órdenes.]¶
+
+* CommandsRead 1 [pendiente]
+! son las órdenes grabadas, no «acciones»
+siempre
+|[Relanzando acciones.]¶
+
+* CommandsRead 2
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+siempre
+|[Las órdenes ya están siendo relanzadas.]¶
+
+* CommandsRead 3
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+siempre
+|[Fallo en la reejecución de órdenes: grabación en curso.]¶
+
+* CommandsRead 4
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+siempre
+|[Fallo en la reejecución de órdenes.]¶
+
+* CommandsRead 5 [pendiente]
+siempre
+- solo existe en Glulx
+@ Glulx: los casos 2 a 5 solo existen en Glulx
+! son las órdenes grabadas, no «acciones»
+siempre
+|[Acciones ejecutadas: fin del proceso.]¶
+
+* Consult 1
+gorro: 1s
+|No descubro nada interesante en el gorro sobre ese tema.¶
+gorro: 1p
+|No descubrimos nada interesante en el gorro sobre ese tema.¶
+gorro: 2s
+|No descubres nada interesante en el gorro sobre ese tema.¶
+gorro: 2p
+|No descubrís nada interesante en el gorro sobre ese tema.¶
+gorro: 3s
+|No descubre nada interesante en el gorro sobre ese tema.¶
+gorro: 3p
+|No descubren nada interesante en el gorro sobre ese tema.¶
+gorro: orco
+|El orco no descubre nada interesante en el gorro sobre ese tema.¶
+gorro: elfas
+|Las elfas no descubren nada interesante en el gorro sobre ese tema.¶
+botas: 1s
+|No descubro nada interesante en las botas sobre ese tema.¶
+botas: 1p
+|No descubrimos nada interesante en las botas sobre ese tema.¶
+botas: 2s
+|No descubres nada interesante en las botas sobre ese tema.¶
+botas: 2p
+|No descubrís nada interesante en las botas sobre ese tema.¶
+botas: 3s
+|No descubre nada interesante en las botas sobre ese tema.¶
+botas: 3p
+|No descubren nada interesante en las botas sobre ese tema.¶
+botas: orco
+|El orco no descubre nada interesante en las botas sobre ese tema.¶
+botas: elfas
+|Las elfas no descubren nada interesante en las botas sobre ese tema.¶
+ana
+|No descubres nada interesante en Ana sobre ese tema.¶
+perro
+|No descubres nada interesante en el perro sobre ese tema.¶
+agua
+|No descubres nada interesante en agua sobre ese tema.¶
+yo
+|No descubres nada interesante en ti mismo sobre ese tema.¶
+
+* Cut 1
+gorro: 1s
+|Cortándolo no lograré gran cosa.¶
+gorro: 1p
+|Cortándolo no lograremos gran cosa.¶
+gorro perro yo: 2s
+|Cortándolo no lograrás gran cosa.¶
+gorro: 2p
+|Cortándolo no lograréis gran cosa.¶
+gorro: 3s orco
+|Cortándolo no logrará gran cosa.¶
+gorro: 3p elfas
+|Cortándolo no lograrán gran cosa.¶
+botas: 1s
+|Cortándolas no lograré gran cosa.¶
+botas: 1p
+|Cortándolas no lograremos gran cosa.¶
+botas: 2s
+|Cortándolas no lograrás gran cosa.¶
+botas: 2p
+|Cortándolas no lograréis gran cosa.¶
+botas: 3s orco
+|Cortándolas no logrará gran cosa.¶
+botas: 3p elfas
+|Cortándolas no lograrán gran cosa.¶
+ana agua
+|Cortándola no lograrás gran cosa.¶
+
+* Cut 2
+gorro: 1s
+|Cortándolo no lograré gran cosa.¶
+gorro: 1p
+|Cortándolo no lograremos gran cosa.¶
+gorro perro yo: 2s
+|Cortándolo no lograrás gran cosa.¶
+gorro: 2p
+|Cortándolo no lograréis gran cosa.¶
+gorro: 3s orco
+|Cortándolo no logrará gran cosa.¶
+gorro: 3p elfas
+|Cortándolo no lograrán gran cosa.¶
+botas: 1s
+|Cortándolas no lograré gran cosa.¶
+botas: 1p
+|Cortándolas no lograremos gran cosa.¶
+botas: 2s
+|Cortándolas no lograrás gran cosa.¶
+botas: 2p
+|Cortándolas no lograréis gran cosa.¶
+botas: 3s orco
+|Cortándolas no logrará gran cosa.¶
+botas: 3p elfas
+|Cortándolas no lograrán gran cosa.¶
+ana agua
+|Cortándola no lograrás gran cosa.¶
+
+* Dig 1
+siempre
+|Excavar no servirá de nada aquí.¶
+
+* Disrobe 1
+todos: 1s
+|No llevo puesto eso.¶
+todos: 1p
+|No llevamos puesto eso.¶
+todos: 2s
+|No llevas puesto eso.¶
+todos: 2p
+|No lleváis puesto eso.¶
+todos: 3s
+|No lleva puesto eso.¶
+todos: 3p
+|No llevan puesto eso.¶
+todos: orco
+|El orco no lleva puesto eso.¶
+todos: elfas
+|Las elfas no llevan puesto eso.¶
+
+* Disrobe 2 [pendiente]
+gorro: 1s
+|Me quito el gorro.¶
+gorro: 1p
+|Nos quitamos el gorro.¶
+gorro: 2s
+|Te quitas el gorro.¶
+gorro: 2p
+|Os quitáis el gorro.¶
+gorro: 3s
+|Se quita el gorro.¶
+gorro: 3p
+|Se quitan el gorro.¶
+gorro: orco
+|El orco se quita el gorro.¶
+gorro: elfas
+|Las elfas se quitan el gorro.¶
+botas: 1s
+|Me quito las botas.¶
+botas: 1p
+|Nos quitamos las botas.¶
+botas: 2s
+|Te quitas las botas.¶
+botas: 2p
+|Os quitáis las botas.¶
+botas: 3s
+|Se quita las botas.¶
+botas: 3p
+|Se quitan las botas.¶
+botas: orco
+|El orco se quita las botas.¶
+botas: elfas
+|Las elfas se quitan las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Te quitas Ana.¶
+perro
+|Te quitas el perro.¶
+agua
+|Te quitas agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Te quitas ti mismo.¶
+
+* Disrobe 3 [pendiente]
+gorro: 1s
+|(primero me quito el gorro)¶
+gorro: 1p
+|(primero nos quitamos el gorro)¶
+gorro: 2s
+|(primero te quitas el gorro)¶
+gorro: 2p
+|(primero os quitáis el gorro)¶
+gorro: 3s orco
+|(primero se quita el gorro)¶
+gorro: 3p elfas
+|(primero se quitan el gorro)¶
+botas: 1s
+|(primero me quito las botas)¶
+botas: 1p
+|(primero nos quitamos las botas)¶
+botas: 2s
+|(primero te quitas las botas)¶
+botas: 2p
+|(primero os quitáis las botas)¶
+botas: 3s orco
+|(primero se quita las botas)¶
+botas: 3p elfas
+|(primero se quitan las botas)¶
+! falta la «a» ante el nombre de una persona
+ana
+|(primero te quitas Ana)¶
+perro
+|(primero te quitas el perro)¶
+agua
+|(primero te quitas agua)¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|(primero te quitas ti mismo)¶
+
+* Disrobe 4 [pendiente]
+gorro: 1s
+|Tengo que quitarme primero el gorro.¶
+! es «tenemos»
+gorro: 1p
+|Teneemos que quitarnos primero el gorro.¶
+gorro: 2s
+|Tienes que quitarte primero el gorro.¶
+gorro: 2p
+|Tenéis que quitaros primero el gorro.¶
+gorro: 3s
+|Tiene que quitarse primero el gorro.¶
+gorro: 3p
+|Tienen que quitarse primero el gorro.¶
+gorro: orco
+|El orco tiene que quitarse primero el gorro.¶
+gorro: elfas
+|Las elfas tienen que quitarse primero el gorro.¶
+botas: 1s
+|Tengo que quitarme primero las botas.¶
+! es «tenemos»
+botas: 1p
+|Teneemos que quitarnos primero las botas.¶
+botas: 2s
+|Tienes que quitarte primero las botas.¶
+botas: 2p
+|Tenéis que quitaros primero las botas.¶
+botas: 3s
+|Tiene que quitarse primero las botas.¶
+botas: 3p
+|Tienen que quitarse primero las botas.¶
+botas: orco
+|El orco tiene que quitarse primero las botas.¶
+botas: elfas
+|Las elfas tienen que quitarse primero las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Tienes que quitarte primero Ana.¶
+perro
+|Tienes que quitarte primero el perro.¶
+agua
+|Tienes que quitarte primero agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Tienes que quitarte primero ti mismo.¶
+
+* Drink 1
+siempre
+|Eso no parece potable.¶
+
+* Drop 1 [pendiente]
+! no termina la línea
+gorro
+|El gorro ya está ahí.|
+! no termina la línea
+botas
+|Las botas ya están ahí.|
+! no termina la línea
+ana
+|Ana ya está ahí.|
+! no termina la línea
+perro
+|El perro ya está ahí.|
+! no termina la línea
+! empieza en minúscula
+agua
+|agua ya está ahí.|
+! no termina la línea
+yo
+|Tú ya estás ahí.|
+
+* Drop 3
+gorro perro yo
+|Dejado.¶
+botas
+|Dejadas.¶
+ana agua
+|Dejada.¶
+
+* Drop 4 (en un recipiente) [pendiente]
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1s
+|Tengo que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1p
+|Teneemos que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2s
+|Tienes que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2p
+|Tenéis que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3s
+|Tiene que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3p
+|Tienen que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: orco
+|El orco tiene que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: elfas
+|Las elfas tienen que coger primero el gorro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1s
+|Tengo que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1p
+|Teneemos que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2s
+|Tienes que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2p
+|Tenéis que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3s
+|Tiene que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3p
+|Tienen que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: orco
+|El orco tiene que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: elfas
+|Las elfas tienen que coger primero las botas de dentro de el cofre antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+ana
+|Tienes que coger primero a Ana de dentro de el cofre antes de dejarla.|
+! «de el» se contrae en «del»
+! no termina la línea
+perro
+|Tienes que coger primero al perro de dentro de el cofre antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+agua
+|Tienes que coger primero agua de dentro de el cofre antes de dejarla.|
+! «de el» se contrae en «del»
+! no termina la línea
+yo
+|Tienes que coger primero a ti mismo de dentro de el cofre antes de dejarlo.|
+
+* Drop 4 (en un soporte) [pendiente]
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1s
+|Tengo que coger primero el gorro de encima de el estante antes de dejarlo.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1p
+|Teneemos que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2s
+|Tienes que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2p
+|Tenéis que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3s
+|Tiene que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3p
+|Tienen que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: orco
+|El orco tiene que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: elfas
+|Las elfas tienen que coger primero el gorro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1s
+|Tengo que coger primero las botas de encima de el estante antes de dejarlas.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1p
+|Teneemos que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2s
+|Tienes que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2p
+|Tenéis que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3s
+|Tiene que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3p
+|Tienen que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: orco
+|El orco tiene que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: elfas
+|Las elfas tienen que coger primero las botas de encima de el estante antes de dejarlas.|
+! «de el» se contrae en «del»
+! no termina la línea
+ana
+|Tienes que coger primero a Ana de encima de el estante antes de dejarla.|
+! «de el» se contrae en «del»
+! no termina la línea
+perro
+|Tienes que coger primero al perro de encima de el estante antes de dejarlo.|
+! «de el» se contrae en «del»
+! no termina la línea
+agua
+|Tienes que coger primero agua de encima de el estante antes de dejarla.|
+! «de el» se contrae en «del»
+! no termina la línea
+yo
+|Tienes que coger primero a ti mismo de encima de el estante antes de dejarlo.|
+
+* Eat 1
+siempre
+|Eso es simplemente incomestible.¶
+
+* Eat 2 [pendiente]
+gorro: 1s
+|Me como el gorro. No está mal.¶
+gorro: 1p
+|Nos comemos el gorro. No está mal.¶
+gorro: 2s
+|Te comes el gorro. No está mal.¶
+gorro: 2p
+|Os coméis el gorro. No está mal.¶
+gorro: 3s
+|Se come el gorro. No está mal.¶
+gorro: 3p
+|Se comen el gorro. No está mal.¶
+gorro: orco
+|El orco se come el gorro.¶
+gorro: elfas
+|Las elfas se comen el gorro.¶
+botas: 1s
+|Me como las botas. No está mal.¶
+botas: 1p
+|Nos comemos las botas. No está mal.¶
+botas: 2s
+|Te comes las botas. No está mal.¶
+botas: 2p
+|Os coméis las botas. No está mal.¶
+botas: 3s
+|Se come las botas. No está mal.¶
+botas: 3p
+|Se comen las botas. No está mal.¶
+botas: orco
+|El orco se come las botas.¶
+botas: elfas
+|Las elfas se comen las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Te comes Ana. No está mal.¶
+perro
+|Te comes el perro. No está mal.¶
+agua
+|Te comes agua. No está mal.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Te comes ti mismo. No está mal.¶
+
+* EmptyT 1 [pendiente]
+gorro
+|El gorro no puede tener cosas dentro.¶
+botas
+|Las botas no pueden tener cosas dentro.¶
+ana
+|Ana no puede tener cosas dentro.¶
+perro
+|El perro no puede tener cosas dentro.¶
+! empieza en minúscula
+agua
+|agua no puede tener cosas dentro.¶
+yo
+|Tú no puedes tener cosas dentro.¶
+
+* EmptyT 2 [pendiente]
+gorro
+|El gorro está cerrado.¶
+botas
+|Las botas están cerradas.¶
+ana
+|Ana está cerrada.¶
+perro
+|El perro está cerrado.¶
+! empieza en minúscula
+agua
+|agua está cerrada.¶
+yo
+|Tú estás cerrado.¶
+
+* EmptyT 3 [pendiente]
+gorro
+|El gorro ya está vacío.¶
+botas
+|Las botas ya están vacías.¶
+ana
+|Ana ya está vacía.¶
+perro
+|El perro ya está vacío.¶
+! empieza en minúscula
+agua
+|agua ya está vacía.¶
+yo
+|Tú ya estás vacío.¶
+
+* EmptyT 4
+todos: 1s
+|No puedo vaciar un objeto sobre sí mismo.¶
+todos: 1p
+|No podemos vaciar un objeto sobre sí mismo.¶
+todos: 2s
+|No puedes vaciar un objeto sobre sí mismo.¶
+todos: 2p
+|No podéis vaciar un objeto sobre sí mismo.¶
+todos: 3s orco
+|No puede vaciar un objeto sobre sí mismo.¶
+todos: 3p elfas
+|No pueden vaciar un objeto sobre sí mismo.¶
+
+* Enter 1 (recipiente) [pendiente]
+gorro: 1s
+|Pero si ya estoy en el gorro.¶
+gorro: 1p
+|Pero si ya estamos en el gorro.¶
+gorro: 2s
+|Pero si ya estás en el gorro.¶
+gorro: 2p
+|Pero si ya estáis en el gorro.¶
+! es «está», con tilde
+gorro: 3s
+|Pero si ya esta en el gorro.¶
+gorro: 3p
+|Pero si ya están en el gorro.¶
+! es «está», con tilde
+gorro: orco
+|Pero si el orco ya esta en el gorro.¶
+gorro: elfas
+|Pero si las elfas ya están en el gorro.¶
+botas: 1s
+|Pero si ya estoy en las botas.¶
+botas: 1p
+|Pero si ya estamos en las botas.¶
+botas: 2s
+|Pero si ya estás en las botas.¶
+botas: 2p
+|Pero si ya estáis en las botas.¶
+! es «está», con tilde
+botas: 3s
+|Pero si ya esta en las botas.¶
+botas: 3p
+|Pero si ya están en las botas.¶
+! es «está», con tilde
+botas: orco
+|Pero si el orco ya esta en las botas.¶
+botas: elfas
+|Pero si las elfas ya están en las botas.¶
+ana
+|Pero si ya estás en Ana.¶
+perro
+|Pero si ya estás en el perro.¶
+agua
+|Pero si ya estás en agua.¶
+yo
+|Pero si ya estás en ti mismo.¶
+
+* Enter 1 (soporte) [pendiente]
+gorro: 1s
+|Pero si ya estoy sobre el gorro.¶
+gorro: 1p
+|Pero si ya estamos sobre el gorro.¶
+gorro: 2s
+|Pero si ya estás sobre el gorro.¶
+gorro: 2p
+|Pero si ya estáis sobre el gorro.¶
+! es «está», con tilde
+gorro: 3s
+|Pero si ya esta sobre el gorro.¶
+gorro: 3p
+|Pero si ya están sobre el gorro.¶
+! es «está», con tilde
+gorro: orco
+|Pero si el orco ya esta sobre el gorro.¶
+gorro: elfas
+|Pero si las elfas ya están sobre el gorro.¶
+botas: 1s
+|Pero si ya estoy sobre las botas.¶
+botas: 1p
+|Pero si ya estamos sobre las botas.¶
+botas: 2s
+|Pero si ya estás sobre las botas.¶
+botas: 2p
+|Pero si ya estáis sobre las botas.¶
+! es «está», con tilde
+botas: 3s
+|Pero si ya esta sobre las botas.¶
+botas: 3p
+|Pero si ya están sobre las botas.¶
+! es «está», con tilde
+botas: orco
+|Pero si el orco ya esta sobre las botas.¶
+botas: elfas
+|Pero si las elfas ya están sobre las botas.¶
+ana
+|Pero si ya estás sobre Ana.¶
+perro
+|Pero si ya estás sobre el perro.¶
+agua
+|Pero si ya estás sobre agua.¶
+yo
+|Pero si ya estás sobre ti mismo.¶
+
+* Enter 2 [pendiente]
+! con otro personaje, no dice quién actúa
+todos: 1s 3s orco
+|No es algo donde pueda entrar.¶
+todos: 1p
+|No es algo donde podamos entrar.¶
+todos: 2s
+|No es algo donde puedas entrar.¶
+todos: 2p
+|No es algo donde podáis entrar.¶
+! con otro personaje, no dice quién actúa
+todos: 3p elfas
+|No es algo donde puedan entrar.¶
+
+* Enter 3
+gorro: 1s
+|No puedo entrar en el gorro porque está cerrado.¶
+gorro: 1p
+|No podemos entrar en el gorro porque está cerrado.¶
+gorro: 2s
+|No puedes entrar en el gorro porque está cerrado.¶
+gorro: 2p
+|No podéis entrar en el gorro porque está cerrado.¶
+gorro: 3s
+|No puede entrar en el gorro porque está cerrado.¶
+gorro: 3p
+|No pueden entrar en el gorro porque está cerrado.¶
+gorro: orco
+|El orco no puede entrar en el gorro porque está cerrado.¶
+gorro: elfas
+|Las elfas no pueden entrar en el gorro porque está cerrado.¶
+botas: 1s
+|No puedo entrar en las botas porque están cerradas.¶
+botas: 1p
+|No podemos entrar en las botas porque están cerradas.¶
+botas: 2s
+|No puedes entrar en las botas porque están cerradas.¶
+botas: 2p
+|No podéis entrar en las botas porque están cerradas.¶
+botas: 3s
+|No puede entrar en las botas porque están cerradas.¶
+botas: 3p
+|No pueden entrar en las botas porque están cerradas.¶
+botas: orco
+|El orco no puede entrar en las botas porque están cerradas.¶
+botas: elfas
+|Las elfas no pueden entrar en las botas porque están cerradas.¶
+ana
+|No puedes entrar en Ana porque está cerrada.¶
+perro
+|No puedes entrar en el perro porque está cerrado.¶
+agua
+|No puedes entrar en agua porque está cerrada.¶
+yo
+|No puedes entrar en ti mismo porque estás cerrado.¶
+
+* Enter 4 [pendiente]
+! «lo» no concuerda con el objeto
+todos: 1s
+|No puedo entrar ahí mientras no lo suelte.¶
+! «lo» no concuerda con el objeto
+todos: 1p
+|No podemos entrar ahí mientras no lo soltemos.¶
+! «lo» no concuerda con el objeto
+todos: 2s
+|No puedes entrar ahí mientras no lo sueltes.¶
+! «lo» no concuerda con el objeto
+todos: 2p
+|No podéis entrar ahí mientras no lo soltéis.¶
+! «lo» no concuerda con el objeto
+todos: 3s
+|No puede entrar ahí mientras no lo suelte.¶
+! «lo» no concuerda con el objeto
+todos: 3p
+|No pueden entrar ahí mientras no lo suelten.¶
+! «lo» no concuerda con el objeto
+todos: orco
+|El orco no puede entrar ahí mientras no lo suelte.¶
+! «lo» no concuerda con el objeto
+todos: elfas
+|Las elfas no pueden entrar ahí mientras no lo suelten.¶
+
+* Enter 5 (recipiente)
+gorro: 1s
+|Entro en el gorro.¶
+gorro: 1p
+|Entramos en el gorro.¶
+gorro: 2s
+|Entras en el gorro.¶
+gorro: 2p
+|Entráis en el gorro.¶
+gorro: 3s
+|Entra en el gorro.¶
+gorro: 3p
+|Entran en el gorro.¶
+gorro: orco
+|El orco entra en el gorro.¶
+gorro: elfas
+|Las elfas entran en el gorro.¶
+botas: 1s
+|Entro en las botas.¶
+botas: 1p
+|Entramos en las botas.¶
+botas: 2s
+|Entras en las botas.¶
+botas: 2p
+|Entráis en las botas.¶
+botas: 3s
+|Entra en las botas.¶
+botas: 3p
+|Entran en las botas.¶
+botas: orco
+|El orco entra en las botas.¶
+botas: elfas
+|Las elfas entran en las botas.¶
+ana
+|Entras en Ana.¶
+perro
+|Entras en el perro.¶
+agua
+|Entras en agua.¶
+yo
+|Entras en ti mismo.¶
+
+* Enter 5 (soporte)
+gorro: 1s
+|Subo al gorro.¶
+gorro: 1p
+|Subimos al gorro.¶
+gorro: 2s
+|Subes al gorro.¶
+gorro: 2p
+|Subís al gorro.¶
+gorro: 3s
+|Sube al gorro.¶
+gorro: 3p
+|Suben al gorro.¶
+gorro: orco
+|El orco sube al gorro.¶
+gorro: elfas
+|Las elfas suben al gorro.¶
+botas: 1s
+|Subo a las botas.¶
+botas: 1p
+|Subimos a las botas.¶
+botas: 2s
+|Subes a las botas.¶
+botas: 2p
+|Subís a las botas.¶
+botas: 3s
+|Sube a las botas.¶
+botas: 3p
+|Suben a las botas.¶
+botas: orco
+|El orco sube a las botas.¶
+botas: elfas
+|Las elfas suben a las botas.¶
+ana
+|Subes a Ana.¶
+perro
+|Subes al perro.¶
+agua
+|Subes a agua.¶
+yo
+|Subes a ti mismo.¶
+
+* Enter 6 (recipiente) [pendiente]
+gorro: 1s
+|(salgo del gorro)¶
+gorro: 1p
+|(salimos del gorro)¶
+gorro: 2s
+|(sales del gorro)¶
+gorro: 2p
+|(salís del gorro)¶
+gorro: 3s orco
+|(sale del gorro)¶
+gorro: 3p elfas
+|(salen del gorro)¶
+botas: 1s
+|(salgo de las botas)¶
+botas: 1p
+|(salimos de las botas)¶
+botas: 2s
+|(sales de las botas)¶
+botas: 2p
+|(salís de las botas)¶
+botas: 3s orco
+|(sale de las botas)¶
+botas: 3p elfas
+|(salen de las botas)¶
+ana
+|(sales de Ana)¶
+perro
+|(sales del perro)¶
+agua
+|(sales de agua)¶
+yo
+|(sales de ti mismo)¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|(sales dagua)¶
+
+* Enter 6 (soporte) [pendiente]
+gorro: 1s
+|(me bajo del gorro)¶
+gorro: 1p
+|(nos bajamos del gorro)¶
+gorro: 2s
+|(te bajas del gorro)¶
+gorro: 2p
+|(os bajáis del gorro)¶
+gorro: 3s orco
+|(se baja del gorro)¶
+gorro: 3p elfas
+|(se bajan del gorro)¶
+botas: 1s
+|(me bajo de las botas)¶
+botas: 1p
+|(nos bajamos de las botas)¶
+botas: 2s
+|(te bajas de las botas)¶
+botas: 2p
+|(os bajáis de las botas)¶
+botas: 3s orco
+|(se baja de las botas)¶
+botas: 3p elfas
+|(se bajan de las botas)¶
+ana
+|(te bajas de Ana)¶
+perro
+|(te bajas del perro)¶
+agua
+|(te bajas de agua)¶
+yo
+|(te bajas de ti mismo)¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|(te bajas dagua)¶
+
+* Enter 7 (recipiente) [pendiente]
+! sobra un salto de línea al final
+gorro: 1s
+|(me meto en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 1p
+|(nos metemos en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 2s
+|(te metes en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 2p
+|(os metéis en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 3s orco
+|(se mete en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 3p elfas
+|(se meten en el gorro)¶
+|¶
+! sobra un salto de línea al final
+botas: 1s
+|(me meto en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 1p
+|(nos metemos en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 2s
+|(te metes en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 2p
+|(os metéis en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 3s orco
+|(se mete en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 3p elfas
+|(se meten en las botas)¶
+|¶
+! sobra un salto de línea al final
+ana
+|(te metes en Ana)¶
+|¶
+! sobra un salto de línea al final
+perro
+|(te metes en el perro)¶
+|¶
+! sobra un salto de línea al final
+agua
+|(te metes en agua)¶
+|¶
+! sobra un salto de línea al final
+yo
+|(te metes en ti mismo)¶
+|¶
+
+* Enter 7 (soporte) [pendiente]
+! sobra un salto de línea al final
+gorro: 1s
+|(me subo al gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 1p
+|(nos subimos al gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 2s
+|(te subes al gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 2p
+|(os subís al gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 3s orco
+|(se sube al gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 3p elfas
+|(se suben al gorro)¶
+|¶
+! sobra un salto de línea al final
+botas: 1s
+|(me subo a las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 1p
+|(nos subimos a las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 2s
+|(te subes a las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 2p
+|(os subís a las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 3s orco
+|(se sube a las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 3p elfas
+|(se suben a las botas)¶
+|¶
+! sobra un salto de línea al final
+ana
+|(te subes a Ana)¶
+|¶
+! sobra un salto de línea al final
+perro
+|(te subes al perro)¶
+|¶
+! sobra un salto de línea al final
+agua
+|(te subes a agua)¶
+|¶
+! sobra un salto de línea al final
+yo
+|(te subes a ti mismo)¶
+|¶
+
+* Enter 7 (otro) [pendiente]
+! sobra un salto de línea al final
+gorro: 1s
+|(entro en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 1p
+|(entramos en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 2s
+|(entras en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 2p
+|(entráis en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 3s orco
+|(entra en el gorro)¶
+|¶
+! sobra un salto de línea al final
+gorro: 3p elfas
+|(entran en el gorro)¶
+|¶
+! sobra un salto de línea al final
+botas: 1s
+|(entro en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 1p
+|(entramos en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 2s
+|(entras en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 2p
+|(entráis en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 3s orco
+|(entra en las botas)¶
+|¶
+! sobra un salto de línea al final
+botas: 3p elfas
+|(entran en las botas)¶
+|¶
+! sobra un salto de línea al final
+ana
+|(entras en Ana)¶
+|¶
+! sobra un salto de línea al final
+perro
+|(entras en el perro)¶
+|¶
+! sobra un salto de línea al final
+agua
+|(entras en agua)¶
+|¶
+! sobra un salto de línea al final
+yo
+|(entras en ti mismo)¶
+|¶
+
+* Examine 1
+todos: 1s
+|Está demasiado oscuro, no puedo ver nada.¶
+todos: 1p
+|Está demasiado oscuro, no podemos ver nada.¶
+todos: 2s
+|Está demasiado oscuro, no puedes ver nada.¶
+todos: 2p
+|Está demasiado oscuro, no podéis ver nada.¶
+todos: 3s orco
+|Está demasiado oscuro, no puede ver nada.¶
+todos: 3p elfas
+|Está demasiado oscuro, no pueden ver nada.¶
+
+* Examine 2
+gorro: 1s
+|No observo nada especial en el gorro.¶
+gorro: 1p
+|No observamos nada especial en el gorro.¶
+gorro: 2s
+|No observas nada especial en el gorro.¶
+gorro: 2p
+|No observáis nada especial en el gorro.¶
+gorro: 3s
+|No observa nada especial en el gorro.¶
+gorro: 3p
+|No observan nada especial en el gorro.¶
+gorro: orco
+|El orco no observa nada especial en el gorro.¶
+gorro: elfas
+|Las elfas no observan nada especial en el gorro.¶
+botas: 1s
+|No observo nada especial en las botas.¶
+botas: 1p
+|No observamos nada especial en las botas.¶
+botas: 2s
+|No observas nada especial en las botas.¶
+botas: 2p
+|No observáis nada especial en las botas.¶
+botas: 3s
+|No observa nada especial en las botas.¶
+botas: 3p
+|No observan nada especial en las botas.¶
+botas: orco
+|El orco no observa nada especial en las botas.¶
+botas: elfas
+|Las elfas no observan nada especial en las botas.¶
+ana
+|No observas nada especial en Ana.¶
+perro
+|No observas nada especial en el perro.¶
+agua
+|No observas nada especial en agua.¶
+yo
+|No observas nada especial en ti mismo.¶
+
+* Examine 3 (apagado) [pendiente]
+gorro
+|El gorro está apagado.¶
+botas
+|Las botas están apagadas.¶
+ana
+|Ana está apagada.¶
+perro
+|El perro está apagado.¶
+! empieza en minúscula
+agua
+|agua está apagada.¶
+yo
+|Tú estás apagado.¶
+
+* Examine 3 (encendido) [pendiente]
+gorro
+|El gorro está encendido.¶
+botas
+|Las botas están encendidas.¶
+ana
+|Ana está encendida.¶
+perro
+|El perro está encendido.¶
+! empieza en minúscula
+agua
+|agua está encendida.¶
+yo
+|Tú estás encendido.¶
+
+* Exit 1 [pendiente]
+todos: 1s
+|No estoy en ningún sitio del que deba salir.¶
+todos: 1p
+|No estamos en ningún sitio del que debamos salir.¶
+todos: 2s
+|No estás en ningún sitio del que debas salir.¶
+todos: 2p
+|No estáis en ningún sitio del que debáis salir.¶
+! es «está», con tilde
+todos: 3s
+|No esta en ningún sitio del que deba salir.¶
+todos: 3p
+|No están en ningún sitio del que deban salir.¶
+! es «está», con tilde
+todos: orco
+|El orco no esta en ningún sitio del que deba salir.¶
+todos: elfas
+|Las elfas no están en ningún sitio del que deban salir.¶
+
+* Exit 2 [pendiente]
+gorro: 1s
+|No puedo salir del gorro porque está cerrado.¶
+gorro: 1p
+|No podemos salir del gorro porque está cerrado.¶
+gorro: 2s
+|No puedes salir del gorro porque está cerrado.¶
+gorro: 2p
+|No podéis salir del gorro porque está cerrado.¶
+gorro: 3s
+|No puede salir del gorro porque está cerrado.¶
+gorro: 3p
+|No pueden salir del gorro porque está cerrado.¶
+gorro: orco
+|El orco no puede salir del gorro porque está cerrado.¶
+gorro: elfas
+|Las elfas no pueden salir del gorro porque está cerrado.¶
+! el verbo no concuerda con el plural
+botas: 1s
+|No puedo salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: 1p
+|No podemos salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: 2s
+|No puedes salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: 2p
+|No podéis salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: 3s
+|No puede salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: 3p
+|No pueden salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: orco
+|El orco no puede salir de las botas porque está cerradas.¶
+! el verbo no concuerda con el plural
+botas: elfas
+|Las elfas no pueden salir de las botas porque está cerradas.¶
+ana
+|No puedes salir de Ana porque está cerrada.¶
+perro
+|No puedes salir del perro porque está cerrado.¶
+agua
+|No puedes salir de agua porque está cerrada.¶
+! el verbo no concuerda con «tú»
+yo
+|No puedes salir de ti mismo porque está cerrado.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|No puedes salir dagua porque está cerrada.¶
+
+* Exit 3 (recipiente) [pendiente]
+gorro: 1s
+|Salgo del gorro.¶
+gorro: 1p
+|Salimos del gorro.¶
+gorro: 2s
+|Sales del gorro.¶
+gorro: 2p
+|Salís del gorro.¶
+gorro: 3s
+|Sale del gorro.¶
+gorro: 3p
+|Salen del gorro.¶
+gorro: orco
+|El orco sale del gorro.¶
+gorro: elfas
+|Las elfas salen del gorro.¶
+botas: 1s
+|Salgo de las botas.¶
+botas: 1p
+|Salimos de las botas.¶
+botas: 2s
+|Sales de las botas.¶
+botas: 2p
+|Salís de las botas.¶
+botas: 3s
+|Sale de las botas.¶
+botas: 3p
+|Salen de las botas.¶
+botas: orco
+|El orco sale de las botas.¶
+botas: elfas
+|Las elfas salen de las botas.¶
+ana
+|Sales de Ana.¶
+perro
+|Sales del perro.¶
+agua
+|Sales de agua.¶
+yo
+|Sales de ti mismo.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|Sales dagua.¶
+
+* Exit 3 (soporte) [pendiente]
+gorro: 1s
+|Bajo del gorro.¶
+gorro: 1p
+|Bajamos del gorro.¶
+gorro: 2s
+|Bajas del gorro.¶
+gorro: 2p
+|Bajáis del gorro.¶
+gorro: 3s
+|Baja del gorro.¶
+gorro: 3p
+|Bajan del gorro.¶
+gorro: orco
+|El orco baja del gorro.¶
+gorro: elfas
+|Las elfas bajan del gorro.¶
+botas: 1s
+|Bajo de las botas.¶
+botas: 1p
+|Bajamos de las botas.¶
+botas: 2s
+|Bajas de las botas.¶
+botas: 2p
+|Bajáis de las botas.¶
+botas: 3s
+|Baja de las botas.¶
+botas: 3p
+|Bajan de las botas.¶
+botas: orco
+|El orco baja de las botas.¶
+botas: elfas
+|Las elfas bajan de las botas.¶
+ana
+|Bajas de Ana.¶
+perro
+|Bajas del perro.¶
+agua
+|Bajas de agua.¶
+yo
+|Bajas de ti mismo.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|Bajas dagua.¶
+
+* Exit 4 (recipiente) [pendiente]
+! «de el» se contrae en «del»
+gorro: 1s
+|Pero es que no estoy dentro de el gorro.¶
+! «de el» se contrae en «del»
+gorro: 1p
+|Pero es que no estamos dentro de el gorro.¶
+! «de el» se contrae en «del»
+gorro: 2s
+|Pero es que no estás dentro de el gorro.¶
+! «de el» se contrae en «del»
+gorro: 2p
+|Pero es que no estáis dentro de el gorro.¶
+! «de el» se contrae en «del»
+! es «está», con tilde
+gorro: 3s
+|Pero es que no esta dentro de el gorro.¶
+! «de el» se contrae en «del»
+gorro: 3p
+|Pero es que no están dentro de el gorro.¶
+! «de el» se contrae en «del»
+! es «está», con tilde
+gorro: orco
+|Pero es que el orco no esta dentro de el gorro.¶
+! «de el» se contrae en «del»
+gorro: elfas
+|Pero es que las elfas no están dentro de el gorro.¶
+botas: 1s
+|Pero es que no estoy dentro de las botas.¶
+botas: 1p
+|Pero es que no estamos dentro de las botas.¶
+botas: 2s
+|Pero es que no estás dentro de las botas.¶
+botas: 2p
+|Pero es que no estáis dentro de las botas.¶
+! es «está», con tilde
+botas: 3s
+|Pero es que no esta dentro de las botas.¶
+botas: 3p
+|Pero es que no están dentro de las botas.¶
+! es «está», con tilde
+botas: orco
+|Pero es que el orco no esta dentro de las botas.¶
+botas: elfas
+|Pero es que las elfas no están dentro de las botas.¶
+ana
+|Pero es que no estás dentro de Ana.¶
+! «de el» se contrae en «del»
+perro
+|Pero es que no estás dentro de el perro.¶
+agua
+|Pero es que no estás dentro de agua.¶
+yo
+|Pero es que no estás dentro de ti mismo.¶
+
+* Exit 4 (soporte) [pendiente]
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+gorro: 1s
+|Pero es que no estoy encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+gorro: 1p
+|Pero es que no estamos encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+gorro: 2s
+|Pero es que no estás encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+gorro: 2p
+|Pero es que no estáis encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+! es «está», con tilde
+gorro: 3s
+|Pero es que no esta encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+gorro: 3p
+|Pero es que no están encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+! es «está», con tilde
+gorro: orco
+|Pero es que el orco no esta encima de  el gorro.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+gorro: elfas
+|Pero es que las elfas no están encima de  el gorro.¶
+! sobra un espacio tras «de»
+botas: 1s
+|Pero es que no estoy encima de  las botas.¶
+! sobra un espacio tras «de»
+botas: 1p
+|Pero es que no estamos encima de  las botas.¶
+! sobra un espacio tras «de»
+botas: 2s
+|Pero es que no estás encima de  las botas.¶
+! sobra un espacio tras «de»
+botas: 2p
+|Pero es que no estáis encima de  las botas.¶
+! sobra un espacio tras «de»
+! es «está», con tilde
+botas: 3s
+|Pero es que no esta encima de  las botas.¶
+! sobra un espacio tras «de»
+botas: 3p
+|Pero es que no están encima de  las botas.¶
+! sobra un espacio tras «de»
+! es «está», con tilde
+botas: orco
+|Pero es que el orco no esta encima de  las botas.¶
+! sobra un espacio tras «de»
+botas: elfas
+|Pero es que las elfas no están encima de  las botas.¶
+! sobra un espacio tras «de»
+ana
+|Pero es que no estás encima de  Ana.¶
+! «de el» se contrae en «del»
+! sobra un espacio tras «de»
+perro
+|Pero es que no estás encima de  el perro.¶
+! sobra un espacio tras «de»
+agua
+|Pero es que no estás encima de  agua.¶
+! sobra un espacio tras «de»
+! «ti mismo» solo va detrás de una preposición
+yo
+|Pero es que no estás encima de  ti mismo.¶
+
+* Exit 5 (recipiente) [pendiente]
+! no termina la línea
+gorro: 1s
+|(primero salgo del gorro)|
+! no termina la línea
+gorro: 1p
+|(primero salimos del gorro)|
+! no termina la línea
+gorro: 2s
+|(primero sales del gorro)|
+! no termina la línea
+gorro: 2p
+|(primero salís del gorro)|
+! no termina la línea
+gorro: 3s orco
+|(primero sale del gorro)|
+! no termina la línea
+gorro: 3p elfas
+|(primero salen del gorro)|
+! no termina la línea
+botas: 1s
+|(primero salgo de las botas)|
+! no termina la línea
+botas: 1p
+|(primero salimos de las botas)|
+! no termina la línea
+botas: 2s
+|(primero sales de las botas)|
+! no termina la línea
+botas: 2p
+|(primero salís de las botas)|
+! no termina la línea
+botas: 3s orco
+|(primero sale de las botas)|
+! no termina la línea
+botas: 3p elfas
+|(primero salen de las botas)|
+! no termina la línea
+ana
+|(primero sales de Ana)|
+! no termina la línea
+perro
+|(primero sales del perro)|
+! no termina la línea
+agua
+|(primero sales de agua)|
+! no termina la línea
+yo
+|(primero sales de ti mismo)|
+@ Glulx: (del) falla con un objeto sin artículo
+! no termina la línea
+! se pierde «de» ante un objeto sin artículo
+agua
+|(primero sales dagua)|
+
+* Exit 5 (soporte) [pendiente]
+! no termina la línea
+gorro: 1s
+|(primero bajo del gorro)|
+! no termina la línea
+gorro: 1p
+|(primero bajamos del gorro)|
+! no termina la línea
+gorro: 2s
+|(primero bajas del gorro)|
+! no termina la línea
+gorro: 2p
+|(primero bajáis del gorro)|
+! no termina la línea
+gorro: 3s orco
+|(primero baja del gorro)|
+! no termina la línea
+gorro: 3p elfas
+|(primero bajan del gorro)|
+! no termina la línea
+botas: 1s
+|(primero bajo de las botas)|
+! no termina la línea
+botas: 1p
+|(primero bajamos de las botas)|
+! no termina la línea
+botas: 2s
+|(primero bajas de las botas)|
+! no termina la línea
+botas: 2p
+|(primero bajáis de las botas)|
+! no termina la línea
+botas: 3s orco
+|(primero baja de las botas)|
+! no termina la línea
+botas: 3p elfas
+|(primero bajan de las botas)|
+! no termina la línea
+ana
+|(primero bajas de Ana)|
+! no termina la línea
+perro
+|(primero bajas del perro)|
+! no termina la línea
+agua
+|(primero bajas de agua)|
+! no termina la línea
+yo
+|(primero bajas de ti mismo)|
+@ Glulx: (del) falla con un objeto sin artículo
+! no termina la línea
+! se pierde «de» ante un objeto sin artículo
+agua
+|(primero bajas dagua)|
+
+* Exit 6 [pendiente]
+! empieza en minúscula
+todos: 1s
+|me levanto.¶
+! empieza en minúscula
+todos: 1p
+|nos levantamos.¶
+! empieza en minúscula
+todos: 2s
+|te levantas.¶
+! empieza en minúscula
+todos: 2p
+|os levantáis.¶
+! empieza en minúscula
+todos: 3s
+|se levanta.¶
+! empieza en minúscula
+todos: 3p
+|se levantan.¶
+todos: orco
+|El orco se levanta.¶
+todos: elfas
+|Las elfas se levantan.¶
+
+* Fill 1
+gorro: 1s
+|No puedo llenarlo.¶
+gorro: 1p
+|No podemos llenarlo.¶
+gorro perro yo: 2s
+|No puedes llenarlo.¶
+gorro: 2p
+|No podéis llenarlo.¶
+gorro: 3s orco
+|No puede llenarlo.¶
+gorro: 3p elfas
+|No pueden llenarlo.¶
+botas: 1s
+|No puedo llenarlas.¶
+botas: 1p
+|No podemos llenarlas.¶
+botas: 2s
+|No puedes llenarlas.¶
+botas: 2p
+|No podéis llenarlas.¶
+botas: 3s orco
+|No puede llenarlas.¶
+botas: 3p elfas
+|No pueden llenarlas.¶
+ana agua
+|No puedes llenarla.¶
+
+* Fill 2 [pendiente]
+! no nombra el segundo objeto
+gorro: 1s
+|No puedo llenarlo.¶
+! no nombra el segundo objeto
+gorro: 1p
+|No podemos llenarlo.¶
+! no nombra el segundo objeto
+gorro perro yo: 2s
+|No puedes llenarlo.¶
+! no nombra el segundo objeto
+gorro: 2p
+|No podéis llenarlo.¶
+! no nombra el segundo objeto
+gorro: 3s orco
+|No puede llenarlo.¶
+! no nombra el segundo objeto
+gorro: 3p elfas
+|No pueden llenarlo.¶
+! no nombra el segundo objeto
+botas: 1s
+|No puedo llenarlas.¶
+! no nombra el segundo objeto
+botas: 1p
+|No podemos llenarlas.¶
+! no nombra el segundo objeto
+botas: 2s
+|No puedes llenarlas.¶
+! no nombra el segundo objeto
+botas: 2p
+|No podéis llenarlas.¶
+! no nombra el segundo objeto
+botas: 3s orco
+|No puede llenarlas.¶
+! no nombra el segundo objeto
+botas: 3p elfas
+|No pueden llenarlas.¶
+! no nombra el segundo objeto
+ana agua
+|No puedes llenarla.¶
+
+* FullScore 1 (durante la partida)
+siempre
+|La puntuación se desglosa de la siguiente manera:¶
+|¶
+
+* FullScore 1 (al terminar)
+siempre
+|La puntuación se desglosó de la siguiente manera:¶
+|¶
+
+* FullScore 2
+siempre
+|por encontrar objetos importantes¶
+
+* FullScore 3
+siempre
+|por visitar lugares importantes¶
+
+* FullScore 4
+siempre
+|total (de 10)¶
+
+* GetOff 1 [pendiente]
+gorro: 1s
+|Pero si no estoy en el gorro.¶
+gorro: 1p
+|Pero si no estamos en el gorro.¶
+gorro: 2s
+|Pero si no estás en el gorro.¶
+gorro: 2p
+|Pero si no estáis en el gorro.¶
+! es «está», con tilde
+gorro: 3s
+|Pero si no esta en el gorro.¶
+gorro: 3p
+|Pero si no están en el gorro.¶
+! es «está», con tilde
+gorro: orco
+|Pero si el orco no esta en el gorro.¶
+gorro: elfas
+|Pero si las elfas no están en el gorro.¶
+botas: 1s
+|Pero si no estoy en las botas.¶
+botas: 1p
+|Pero si no estamos en las botas.¶
+botas: 2s
+|Pero si no estás en las botas.¶
+botas: 2p
+|Pero si no estáis en las botas.¶
+! es «está», con tilde
+botas: 3s
+|Pero si no esta en las botas.¶
+botas: 3p
+|Pero si no están en las botas.¶
+! es «está», con tilde
+botas: orco
+|Pero si el orco no esta en las botas.¶
+botas: elfas
+|Pero si las elfas no están en las botas.¶
+ana
+|Pero si no estás en Ana.¶
+perro
+|Pero si no estás en el perro.¶
+agua
+|Pero si no estás en agua.¶
+yo
+|Pero si no estás en ti mismo.¶
+
+* Give 1 [pendiente]
+gorro: 1s
+|No tengo el gorro.¶
+! es «tenemos»
+gorro: 1p
+|No teneemos el gorro.¶
+gorro: 2s
+|No tienes el gorro.¶
+gorro: 2p
+|No tenéis el gorro.¶
+gorro: 3s
+|No tiene el gorro.¶
+gorro: 3p
+|No tienen el gorro.¶
+gorro: orco
+|El orco no tiene el gorro.¶
+gorro: elfas
+|Las elfas no tienen el gorro.¶
+botas: 1s
+|No tengo las botas.¶
+! es «tenemos»
+botas: 1p
+|No teneemos las botas.¶
+botas: 2s
+|No tienes las botas.¶
+botas: 2p
+|No tenéis las botas.¶
+botas: 3s
+|No tiene las botas.¶
+botas: 3p
+|No tienen las botas.¶
+botas: orco
+|El orco no tiene las botas.¶
+botas: elfas
+|Las elfas no tienen las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|No tienes Ana.¶
+perro
+|No tienes el perro.¶
+agua
+|No tienes agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|No tienes ti mismo.¶
+
+* Give 2 [pendiente]
+! es «consigo»
+gorro: 1s
+|Manoseo el gorro un ratito, pero no consiguo gran cosa.¶
+! es «conseguimos»
+gorro: 1p
+|Manoseamos el gorro un ratito, pero no consiguimos gran cosa.¶
+gorro: 2s
+|Manoseas el gorro un ratito, pero no consigues gran cosa.¶
+! es «conseguís»
+gorro: 2p
+|Manoseáis el gorro un ratito, pero no consiguís gran cosa.¶
+gorro: 3s
+|Manosea el gorro un ratito, pero no consigue gran cosa.¶
+gorro: 3p
+|Manosean el gorro un ratito, pero no consiguen gran cosa.¶
+gorro: orco
+|El orco manosea el gorro un ratito, pero no consigue gran cosa.¶
+gorro: elfas
+|Las elfas manosean el gorro un ratito, pero no consiguen gran cosa.¶
+! es «consigo»
+botas: 1s
+|Manoseo las botas un ratito, pero no consiguo gran cosa.¶
+! es «conseguimos»
+botas: 1p
+|Manoseamos las botas un ratito, pero no consiguimos gran cosa.¶
+botas: 2s
+|Manoseas las botas un ratito, pero no consigues gran cosa.¶
+! es «conseguís»
+botas: 2p
+|Manoseáis las botas un ratito, pero no consiguís gran cosa.¶
+botas: 3s
+|Manosea las botas un ratito, pero no consigue gran cosa.¶
+botas: 3p
+|Manosean las botas un ratito, pero no consiguen gran cosa.¶
+botas: orco
+|El orco manosea las botas un ratito, pero no consigue gran cosa.¶
+botas: elfas
+|Las elfas manosean las botas un ratito, pero no consiguen gran cosa.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Manoseas Ana un ratito, pero no consigues gran cosa.¶
+perro
+|Manoseas el perro un ratito, pero no consigues gran cosa.¶
+agua
+|Manoseas agua un ratito, pero no consigues gran cosa.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Manoseas ti mismo un ratito, pero no consigues gran cosa.¶
+
+* Give 3 [pendiente]
+gorro
+|El gorro no parece interesado.¶
+botas
+|Las botas no parecen interesadas.¶
+ana
+|Ana no parece interesada.¶
+perro
+|El perro no parece interesado.¶
+! empieza en minúscula
+agua
+|agua no parece interesada.¶
+yo
+|Tú no pareces interesado.¶
+
+* Give 4 [pendiente]
+todos: 1 2 3
+- solo se usa cuando otro actor entrega algo al protagonista
+gorro: orco
+|El orco te entrega el gorro.¶
+! el verbo no concuerda con el plural
+gorro: elfas
+|Las elfas te entrega el gorro.¶
+botas: orco
+|El orco te entrega las botas.¶
+! el verbo no concuerda con el plural
+botas: elfas
+|Las elfas te entrega las botas.¶
+
+* Go 1 (recipiente) [pendiente]
+gorro: 1s
+|Tengo que salir del gorro antes.¶
+! es «tenemos»
+gorro: 1p
+|Teneemos que salir del gorro antes.¶
+gorro: 2s
+|Tienes que salir del gorro antes.¶
+gorro: 2p
+|Tenéis que salir del gorro antes.¶
+gorro: 3s
+|Tiene que salir del gorro antes.¶
+gorro: 3p
+|Tienen que salir del gorro antes.¶
+gorro: orco
+|El orco tiene que salir del gorro antes.¶
+gorro: elfas
+|Las elfas tienen que salir del gorro antes.¶
+botas: 1s
+|Tengo que salir de las botas antes.¶
+! es «tenemos»
+botas: 1p
+|Teneemos que salir de las botas antes.¶
+botas: 2s
+|Tienes que salir de las botas antes.¶
+botas: 2p
+|Tenéis que salir de las botas antes.¶
+botas: 3s
+|Tiene que salir de las botas antes.¶
+botas: 3p
+|Tienen que salir de las botas antes.¶
+botas: orco
+|El orco tiene que salir de las botas antes.¶
+botas: elfas
+|Las elfas tienen que salir de las botas antes.¶
+ana
+|Tienes que salir de Ana antes.¶
+perro
+|Tienes que salir del perro antes.¶
+agua
+|Tienes que salir de agua antes.¶
+yo
+|Tienes que salir de ti mismo antes.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|Tienes que salir dagua antes.¶
+
+* Go 1 (soporte) [pendiente]
+gorro: 1s
+|Tengo que bajarme del gorro antes.¶
+! es «tenemos»
+gorro: 1p
+|Teneemos que bajarnos del gorro antes.¶
+gorro: 2s
+|Tienes que bajarte del gorro antes.¶
+gorro: 2p
+|Tenéis que bajaros del gorro antes.¶
+gorro: 3s
+|Tiene que bajarse del gorro antes.¶
+gorro: 3p
+|Tienen que bajarse del gorro antes.¶
+gorro: orco
+|El orco tiene que bajarse del gorro antes.¶
+gorro: elfas
+|Las elfas tienen que bajarse del gorro antes.¶
+botas: 1s
+|Tengo que bajarme de las botas antes.¶
+! es «tenemos»
+botas: 1p
+|Teneemos que bajarnos de las botas antes.¶
+botas: 2s
+|Tienes que bajarte de las botas antes.¶
+botas: 2p
+|Tenéis que bajaros de las botas antes.¶
+botas: 3s
+|Tiene que bajarse de las botas antes.¶
+botas: 3p
+|Tienen que bajarse de las botas antes.¶
+botas: orco
+|El orco tiene que bajarse de las botas antes.¶
+botas: elfas
+|Las elfas tienen que bajarse de las botas antes.¶
+ana
+|Tienes que bajarte de Ana antes.¶
+perro
+|Tienes que bajarte del perro antes.¶
+agua
+|Tienes que bajarte de agua antes.¶
+yo
+|Tienes que bajarte de ti mismo antes.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|Tienes que bajarte dagua antes.¶
+
+* Go 2
+todos: 1s
+|No puedo ir por ahí.¶
+todos: 1p
+|No podemos ir por ahí.¶
+todos: 2s
+|No puedes ir por ahí.¶
+todos: 2p
+|No podéis ir por ahí.¶
+todos: 3s
+|No puede ir por ahí.¶
+todos: 3p
+|No pueden ir por ahí.¶
+todos: orco
+|El orco no puede ir por ahí.¶
+todos: elfas
+|Las elfas no pueden ir por ahí.¶
+
+* Go 3 [pendiente]
+gorro: 1s
+|Soy incapaz de trepar por el gorro.¶
+! es «incapaces»
+gorro: 1p
+|Somos incapaz de trepar por el gorro.¶
+gorro: 2s
+|Eres incapaz de trepar por el gorro.¶
+! es «incapaces»
+gorro: 2p
+|Sois incapaz de trepar por el gorro.¶
+gorro: 3s
+|Es incapaz de trepar por el gorro.¶
+! es «incapaces»
+gorro: 3p
+|Son incapaz de trepar por el gorro.¶
+gorro: orco
+|El orco es incapaz de trepar por el gorro.¶
+! es «incapaces»
+gorro: elfas
+|Las elfas son incapaz de trepar por el gorro.¶
+botas: 1s
+|Soy incapaz de trepar por las botas.¶
+! es «incapaces»
+botas: 1p
+|Somos incapaz de trepar por las botas.¶
+botas: 2s
+|Eres incapaz de trepar por las botas.¶
+! es «incapaces»
+botas: 2p
+|Sois incapaz de trepar por las botas.¶
+botas: 3s
+|Es incapaz de trepar por las botas.¶
+! es «incapaces»
+botas: 3p
+|Son incapaz de trepar por las botas.¶
+botas: orco
+|El orco es incapaz de trepar por las botas.¶
+! es «incapaces»
+botas: elfas
+|Las elfas son incapaz de trepar por las botas.¶
+ana
+|Eres incapaz de trepar por Ana.¶
+perro
+|Eres incapaz de trepar por el perro.¶
+agua
+|Eres incapaz de trepar por agua.¶
+yo
+|Eres incapaz de trepar por ti mismo.¶
+
+* Go 4 [pendiente]
+gorro: 1s
+|Soy incapaz de bajar por el gorro.¶
+! es «incapaces»
+gorro: 1p
+|Somos incapaz de bajar por el gorro.¶
+gorro: 2s
+|Eres incapaz de bajar por el gorro.¶
+! es «incapaces»
+gorro: 2p
+|Sois incapaz de bajar por el gorro.¶
+gorro: 3s
+|Es incapaz de bajar por el gorro.¶
+! es «incapaces»
+gorro: 3p
+|Son incapaz de bajar por el gorro.¶
+gorro: orco
+|El orco es incapaz de bajar por el gorro.¶
+! es «incapaces»
+gorro: elfas
+|Las elfas son incapaz de bajar por el gorro.¶
+botas: 1s
+|Soy incapaz de bajar por las botas.¶
+! es «incapaces»
+botas: 1p
+|Somos incapaz de bajar por las botas.¶
+botas: 2s
+|Eres incapaz de bajar por las botas.¶
+! es «incapaces»
+botas: 2p
+|Sois incapaz de bajar por las botas.¶
+botas: 3s
+|Es incapaz de bajar por las botas.¶
+! es «incapaces»
+botas: 3p
+|Son incapaz de bajar por las botas.¶
+botas: orco
+|El orco es incapaz de bajar por las botas.¶
+! es «incapaces»
+botas: elfas
+|Las elfas son incapaz de bajar por las botas.¶
+ana
+|Eres incapaz de bajar por Ana.¶
+perro
+|Eres incapaz de bajar por el perro.¶
+agua
+|Eres incapaz de bajar por agua.¶
+yo
+|Eres incapaz de bajar por ti mismo.¶
+
+* Go 5 [pendiente]
+gorro: 1s
+|No puedo pasar a través del gorro.¶
+gorro: 1p
+|No podemos pasar a través del gorro.¶
+gorro: 2s
+|No puedes pasar a través del gorro.¶
+gorro: 2p
+|No podéis pasar a través del gorro.¶
+gorro: 3s
+|No puede pasar a través del gorro.¶
+gorro: 3p
+|No pueden pasar a través del gorro.¶
+gorro: orco
+|El orco no puede pasar a través del gorro.¶
+gorro: elfas
+|Las elfas no pueden pasar a través del gorro.¶
+botas: 1s
+|No puedo pasar a través de las botas.¶
+botas: 1p
+|No podemos pasar a través de las botas.¶
+botas: 2s
+|No puedes pasar a través de las botas.¶
+botas: 2p
+|No podéis pasar a través de las botas.¶
+botas: 3s
+|No puede pasar a través de las botas.¶
+botas: 3p
+|No pueden pasar a través de las botas.¶
+botas: orco
+|El orco no puede pasar a través de las botas.¶
+botas: elfas
+|Las elfas no pueden pasar a través de las botas.¶
+ana
+|No puedes pasar a través de Ana.¶
+perro
+|No puedes pasar a través del perro.¶
+agua
+|No puedes pasar a través de agua.¶
+yo
+|No puedes pasar a través de ti mismo.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|No puedes pasar a través dagua.¶
+
+* Go 6 [pendiente]
+gorro: 1s
+|No puedo ir porque el gorro no lleva a ningún sitio.¶
+gorro: 1p
+|No podemos ir porque el gorro no lleva a ningún sitio.¶
+gorro: 2s
+|No puedes ir porque el gorro no lleva a ningún sitio.¶
+gorro: 2p
+|No podéis ir porque el gorro no lleva a ningún sitio.¶
+gorro: 3s
+|No puede ir porque el gorro no lleva a ningún sitio.¶
+gorro: 3p
+|No pueden ir porque el gorro no lleva a ningún sitio.¶
+gorro: orco
+|El orco no puede ir porque el gorro no lleva a ningún sitio.¶
+gorro: elfas
+|Las elfas no pueden ir porque el gorro no lleva a ningún sitio.¶
+botas: 1s
+|No puedo ir porque las botas no llevan a ningún sitio.¶
+botas: 1p
+|No podemos ir porque las botas no llevan a ningún sitio.¶
+botas: 2s
+|No puedes ir porque las botas no llevan a ningún sitio.¶
+botas: 2p
+|No podéis ir porque las botas no llevan a ningún sitio.¶
+botas: 3s
+|No puede ir porque las botas no llevan a ningún sitio.¶
+botas: 3p
+|No pueden ir porque las botas no llevan a ningún sitio.¶
+botas: orco
+|El orco no puede ir porque las botas no llevan a ningún sitio.¶
+botas: elfas
+|Las elfas no pueden ir porque las botas no llevan a ningún sitio.¶
+ana
+|No puedes ir porque Ana no lleva a ningún sitio.¶
+perro
+|No puedes ir porque el perro no lleva a ningún sitio.¶
+agua
+|No puedes ir porque agua no lleva a ningún sitio.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|No puedes ir porque ti mismo no llevas a ningún sitio.¶
+
+* Go 7 [pendiente]
+todos: 1 2 3
+- solo se usa cuando se marcha otro actor
+todos: orco
+|El orco se marcha.¶
+! el verbo no concuerda con el plural
+todos: elfas
+|Las elfas se marcha.¶
+
+* Insert 1 (objeto) [pendiente]
+gorro: 1s
+|Necesito tener el gorro para poder meterlo donde sea.¶
+gorro: 1p
+|Necesitamos tener el gorro para poder meterlo donde sea.¶
+gorro: 2s
+|Necesitas tener el gorro para poder meterlo donde sea.¶
+gorro: 2p
+|Necesitáis tener el gorro para poder meterlo donde sea.¶
+gorro: 3s
+|Necesita tener el gorro para poder meterlo donde sea.¶
+gorro: 3p
+|Necesitan tener el gorro para poder meterlo donde sea.¶
+gorro: orco
+|El orco necesita tener el gorro para poder meterlo donde sea.¶
+gorro: elfas
+|Las elfas necesitan tener el gorro para poder meterlo donde sea.¶
+botas: 1s
+|Necesito tener las botas para poder meterlas donde sea.¶
+botas: 1p
+|Necesitamos tener las botas para poder meterlas donde sea.¶
+botas: 2s
+|Necesitas tener las botas para poder meterlas donde sea.¶
+botas: 2p
+|Necesitáis tener las botas para poder meterlas donde sea.¶
+botas: 3s
+|Necesita tener las botas para poder meterlas donde sea.¶
+botas: 3p
+|Necesitan tener las botas para poder meterlas donde sea.¶
+botas: orco
+|El orco necesita tener las botas para poder meterlas donde sea.¶
+botas: elfas
+|Las elfas necesitan tener las botas para poder meterlas donde sea.¶
+ana
+|Antes tendrías que cogerla y no sé si se dejará.¶
+perro
+|Antes tendrías que cogerlo y no sé si se dejará.¶
+agua
+|Necesitas tener agua para poder meterla donde sea.¶
+! «dejarás» tendría que ser «dejará» o no usarse con el protagonista
+yo
+|Antes tendrías que cogerlo y no sé si se dejarás.¶
+
+* Insert 1 (objeto animado) [pendiente]
+gorro: 1s 3s
+|Antes tendría que cogerlo y no sé si se dejará.¶
+gorro: 1p
+|Antes tendríamos que cogerlo y no sé si se dejará.¶
+gorro: 2s
+|Antes tendrías que cogerlo y no sé si se dejará.¶
+! es «tendríais»
+gorro: 2p
+|Antes tendríáis que cogerlo y no sé si se dejará.¶
+gorro: 3p
+|Antes tendrían que cogerlo y no sé si se dejará.¶
+gorro: orco
+|El orco antes tendría que cogerlo y no sé si se dejará.¶
+gorro: elfas
+|Las elfas antes tendrían que cogerlo y no sé si se dejará.¶
+botas: 1s 3s
+|Antes tendría que cogerlas y no sé si se dejarán.¶
+botas: 1p
+|Antes tendríamos que cogerlas y no sé si se dejarán.¶
+botas: 2s
+|Antes tendrías que cogerlas y no sé si se dejarán.¶
+! es «tendríais»
+botas: 2p
+|Antes tendríáis que cogerlas y no sé si se dejarán.¶
+botas: 3p
+|Antes tendrían que cogerlas y no sé si se dejarán.¶
+botas: orco
+|El orco antes tendría que cogerlas y no sé si se dejarán.¶
+botas: elfas
+|Las elfas antes tendrían que cogerlas y no sé si se dejarán.¶
+ana perro yo
+- ya es un ser animado: se prueba en la otra situación
+agua
+|Antes tendrías que cogerla y no sé si se dejará.¶
+
+* Insert 2 [pendiente]
+gorro
+|No se pueden meter cosas dentro del gorro.¶
+botas
+|No se pueden meter cosas dentro de las botas.¶
+ana
+|No se pueden meter cosas dentro de Ana.¶
+perro
+|No se pueden meter cosas dentro del perro.¶
+agua
+|No se pueden meter cosas dentro de agua.¶
+yo
+|No se pueden meter cosas dentro de ti mismo.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|No se pueden meter cosas dentro dagua.¶
+
+* Insert 3 [pendiente]
+gorro
+|El gorro está cerrado.¶
+botas
+|Las botas están cerradas.¶
+ana
+|Ana está cerrada.¶
+perro
+|El perro está cerrado.¶
+! empieza en minúscula
+agua
+|agua está cerrada.¶
+yo
+|Tú estás cerrado.¶
+
+* Insert 5
+todos: 1s
+|No puedo poner un objeto dentro de sí mismo.¶
+todos: 1p
+|No podemos poner un objeto dentro de sí mismo.¶
+todos: 2s
+|No puedes poner un objeto dentro de sí mismo.¶
+todos: 2p
+|No podéis poner un objeto dentro de sí mismo.¶
+todos: 3s
+|No puede poner un objeto dentro de sí mismo.¶
+todos: 3p
+|No pueden poner un objeto dentro de sí mismo.¶
+todos: orco
+|El orco no puede poner un objeto dentro de sí mismo.¶
+todos: elfas
+|Las elfas no pueden poner un objeto dentro de sí mismo.¶
+
+* Insert 7
+gorro
+|No queda sitio en el gorro.¶
+botas
+|No queda sitio en las botas.¶
+ana
+|No queda sitio en Ana.¶
+perro
+|No queda sitio en el perro.¶
+agua
+|No queda sitio en agua.¶
+yo
+|No queda sitio en ti mismo.¶
+
+* Insert 8
+siempre
+|Hecho.¶
+
+* Insert 9 [pendiente]
+gorro: 1s
+|Meto el gorro dentro del cofre.¶
+gorro: 1p
+|Metemos el gorro dentro del cofre.¶
+gorro: 2s
+|Metes el gorro dentro del cofre.¶
+gorro: 2p
+|Metéis el gorro dentro del cofre.¶
+gorro: 3s
+|Mete el gorro dentro del cofre.¶
+gorro: 3p
+|Meten el gorro dentro del cofre.¶
+gorro: orco
+|El orco mete el gorro dentro del cofre.¶
+gorro: elfas
+|Las elfas meten el gorro dentro del cofre.¶
+botas: 1s
+|Meto las botas dentro del cofre.¶
+botas: 1p
+|Metemos las botas dentro del cofre.¶
+botas: 2s
+|Metes las botas dentro del cofre.¶
+botas: 2p
+|Metéis las botas dentro del cofre.¶
+botas: 3s
+|Mete las botas dentro del cofre.¶
+botas: 3p
+|Meten las botas dentro del cofre.¶
+botas: orco
+|El orco mete las botas dentro del cofre.¶
+botas: elfas
+|Las elfas meten las botas dentro del cofre.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Metes Ana dentro del cofre.¶
+perro
+|Metes el perro dentro del cofre.¶
+agua
+|Metes agua dentro del cofre.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Metes ti mismo dentro del cofre.¶
+
+* Inv 1
+todos: 1s
+|No llevo nada.¶
+todos: 1p
+|No llevamos nada.¶
+todos: 2s
+|No llevas nada.¶
+todos: 2p
+|No lleváis nada.¶
+todos: 3s
+|No lleva nada.¶
+todos: 3p
+|No llevan nada.¶
+todos: orco
+|El orco no lleva nada.¶
+todos: elfas
+|Las elfas no llevan nada.¶
+
+* Inv 2
+todos: 1s
+|Llevo|
+todos: 1p
+|Llevamos|
+todos: 2s
+|Llevas|
+todos: 2p
+|Lleváis|
+todos: 3s
+|Lleva|
+todos: 3p
+|Llevan|
+todos: orco
+|El orco lleva|
+todos: elfas
+|Las elfas llevan|
+
+* Inv 3
+siempre
+|:¶
+
+* Inv 4
+siempre
+|.¶
+
+* Jump 1
+todos: 1s
+|Salto en el sitio, sin ningún resultado.¶
+todos: 1p
+|Saltamos en el sitio, sin ningún resultado.¶
+todos: 2s
+|Saltas en el sitio, sin ningún resultado.¶
+todos: 2p
+|Saltáis en el sitio, sin ningún resultado.¶
+todos: 3s
+|Salta en el sitio, sin ningún resultado.¶
+todos: 3p
+|Saltan en el sitio, sin ningún resultado.¶
+todos: orco
+|El orco salta en el sitio, sin ningún resultado.¶
+todos: elfas
+|Las elfas saltan en el sitio, sin ningún resultado.¶
+
+* JumpIn 1 [pendiente]
+! «de el» se contrae en «del»
+gorro
+|Saltar dentro de el gorro no lograría nada aquí.¶
+botas
+|Saltar dentro de las botas no lograría nada aquí.¶
+ana
+|Saltar dentro de Ana no lograría nada aquí.¶
+! «de el» se contrae en «del»
+perro
+|Saltar dentro de el perro no lograría nada aquí.¶
+agua
+|Saltar dentro de agua no lograría nada aquí.¶
+yo
+|Saltar dentro de ti mismo no lograría nada aquí.¶
+
+* JumpIn 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* JumpOn 1 [pendiente]
+! «de el» se contrae en «del»
+gorro
+|Saltar encima de el gorro no lograría nada aquí.¶
+botas
+|Saltar encima de las botas no lograría nada aquí.¶
+ana
+|Saltar encima de Ana no lograría nada aquí.¶
+! «de el» se contrae en «del»
+perro
+|Saltar encima de el perro no lograría nada aquí.¶
+agua
+|Saltar encima de agua no lograría nada aquí.¶
+yo
+|Saltar encima de ti mismo no lograría nada aquí.¶
+
+* JumpOn 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* JumpOver 1 [pendiente]
+! «de el» se contrae en «del»
+gorro
+|Saltar por encima de el gorro no lograría nada aquí.¶
+botas
+|Saltar por encima de las botas no lograría nada aquí.¶
+ana
+|Saltar por encima de Ana no lograría nada aquí.¶
+! «de el» se contrae en «del»
+perro
+|Saltar por encima de el perro no lograría nada aquí.¶
+agua
+|Saltar por encima de agua no lograría nada aquí.¶
+yo
+|Saltar por encima de ti mismo no lograría nada aquí.¶
+
+* JumpOver 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Kiss 1
+todos: 1s 3s orco
+|No creo que deba.¶
+todos: 1p
+|No creo que debamos.¶
+todos: 2s
+|No creo que debas.¶
+todos: 2p
+|No creo que debáis.¶
+todos: 3p elfas
+|No creo que deban.¶
+
+* LMode1 1 [pendiente]
+! «visitadas» no concuerda con «lugares»
+! «solo» se escribe sin tilde
+siempre
+|Mensajes está ahora en su modo normal "breve", que da sólo descripciones largas de los lugares la primera vez que son visitadas, y descripciones cortas en otro caso.¶
+
+* LMode2 1
+siempre
+|Mensajes está ahora en su modo "largo", que siempre da descripciones largas de los lugares (incluso si ya habías estado antes).¶
+
+* LMode3 1
+siempre
+|Mensajes está ahora en su modo "superbreve", que siempre da descripciones cortas de los lugares (incluso si nunca habías estado antes).¶
+
+* ListMiscellany 1
+siempre
+| (alumbrando)|
+
+* ListMiscellany 2
+gorro perro
+| (que está cerrado)|
+botas
+| (que están cerradas)|
+ana agua
+| (que está cerrada)|
+yo
+| (que estás cerrado)|
+
+* ListMiscellany 3
+gorro perro yo
+| (cerrado y alumbrando)|
+botas
+| (cerradas y alumbrando)|
+ana agua
+| (cerrada y alumbrando)|
+
+* ListMiscellany 4
+gorro perro
+| (que está vacío)|
+botas
+| (que están vacías)|
+ana agua
+| (que está vacía)|
+yo
+| (que estás vacío)|
+
+* ListMiscellany 5
+gorro perro yo
+| (vacío y alumbrando)|
+botas
+| (vacías y alumbrando)|
+ana agua
+| (vacía y alumbrando)|
+
+* ListMiscellany 6
+gorro perro
+| (que está cerrado y vacío)|
+botas
+| (que están cerradas y vacías)|
+ana agua
+| (que está cerrada y vacía)|
+yo
+| (que estás cerrado y vacío)|
+
+* ListMiscellany 7
+gorro perro yo
+| (cerrado, vacío y alumbrando)|
+botas
+| (cerradas, vacías y alumbrando)|
+ana agua
+| (cerrada, vacía y alumbrando)|
+
+* ListMiscellany 8 [pendiente]
+! «llevas» está fijo en segunda persona del singular
+gorro perro yo
+| (alumbrando y que llevas puesto|
+! «llevas» está fijo en segunda persona del singular
+botas
+| (alumbrando y que llevas puestas|
+! «llevas» está fijo en segunda persona del singular
+ana agua
+| (alumbrando y que llevas puesta|
+
+* ListMiscellany 9
+siempre
+| (alumbrando|
+
+* ListMiscellany 10 [pendiente]
+! «llevas» está fijo en segunda persona del singular
+gorro perro yo
+| (que llevas puesto|
+! «llevas» está fijo en segunda persona del singular
+botas
+| (que llevas puestas|
+! «llevas» está fijo en segunda persona del singular
+ana agua
+| (que llevas puesta|
+
+* ListMiscellany 11
+gorro ana perro agua
+| (que está |
+botas
+| (que están |
+yo
+| (que estás |
+
+* ListMiscellany 12
+gorro perro yo
+|abierto|
+botas
+|abiertas|
+ana agua
+|abierta|
+
+* ListMiscellany 13
+gorro perro yo
+|abierto, pero vacío|
+botas
+|abiertas, pero vacías|
+ana agua
+|abierta, pero vacía|
+
+* ListMiscellany 14
+gorro perro yo
+|cerrado|
+botas
+|cerradas|
+ana agua
+|cerrada|
+
+* ListMiscellany 15
+gorro perro yo
+|cerrado con llave|
+botas
+|cerradas con llave|
+ana agua
+|cerrada con llave|
+
+* ListMiscellany 16 [pendiente]
+! va detrás de «(alumbrando» y falta «y»
+gorro perro yo
+| vacío|
+! va detrás de «(alumbrando» y falta «y»
+botas
+| vacías|
+! va detrás de «(alumbrando» y falta «y»
+ana agua
+| vacía|
+
+* ListMiscellany 17
+gorro perro
+| (que está vacío)|
+botas
+| (que están vacías)|
+ana agua
+| (que está vacía)|
+yo
+| (que estás vacío)|
+
+* ListMiscellany 18 [pendiente]
+! «contiene» no concuerda con un objeto en plural
+siempre
+| que contiene |
+
+* ListMiscellany 19
+gorro perro
+| (sobre el |
+botas
+| (sobre las |
+ana agua yo
+| (sobre |
+
+* ListMiscellany 20 [pendiente]
+gorro perro
+|, encima del |
+botas
+|, encima de las |
+ana agua yo
+|, encima de |
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|, encima d|
+
+* ListMiscellany 21
+gorro perro
+| (en el |
+botas
+| (en las |
+ana agua yo
+| (en |
+
+* ListMiscellany 22 [pendiente]
+gorro perro
+|, dentro del |
+botas
+|, dentro de las |
+ana agua yo
+|, dentro de |
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|, dentro d|
+
+* Listen 1
+todos: 1s
+|No escucho nada fuera de lo común.¶
+todos: 1p
+|No escuchamos nada fuera de lo común.¶
+todos: 2s
+|No escuchas nada fuera de lo común.¶
+todos: 2p
+|No escucháis nada fuera de lo común.¶
+todos: 3s
+|No escucha nada fuera de lo común.¶
+todos: 3p
+|No escuchan nada fuera de lo común.¶
+todos: orco
+|El orco no escucha nada fuera de lo común.¶
+todos: elfas
+|Las elfas no escuchan nada fuera de lo común.¶
+
+* Lock 1
+gorro ana perro agua
+|No parece tener ningún tipo de cerrojo.¶
+botas
+|No parecen tener ningún tipo de cerrojo.¶
+yo
+|No pareces tener ningún tipo de cerrojo.¶
+
+* Lock 2 (sin llave) [pendiente]
+gorro
+|El gorro ya tiene echado el cerrojo.¶
+botas
+|Las botas ya tienen echado el cerrojo.¶
+ana
+|Ana ya tiene echado el cerrojo.¶
+perro
+|El perro ya tiene echado el cerrojo.¶
+! empieza en minúscula
+agua
+|agua ya tiene echado el cerrojo.¶
+yo
+|Tú ya tienes echado el cerrojo.¶
+
+* Lock 2 (con llave)
+gorro
+|El gorro ya estaba cerrado con llave.¶
+botas
+|Las botas ya estaban cerradas con llave.¶
+ana perro agua yo
+- esta situación solo se prueba con el gorro y las botas
+
+* Lock 3 [pendiente]
+gorro: 1s
+|Primero tendré que cerrar el gorro.¶
+gorro: 1p
+|Primero tendremos que cerrar el gorro.¶
+gorro: 2s
+|Primero tendrás que cerrar el gorro.¶
+gorro: 2p
+|Primero tendréis que cerrar el gorro.¶
+gorro: 3s
+|Primero tendrá que cerrar el gorro.¶
+gorro: 3p
+|Primero tendrán que cerrar el gorro.¶
+gorro: orco
+|El orco primero tendrá que cerrar el gorro.¶
+gorro: elfas
+|Las elfas primero tendrán que cerrar el gorro.¶
+botas: 1s
+|Primero tendré que cerrar las botas.¶
+botas: 1p
+|Primero tendremos que cerrar las botas.¶
+botas: 2s
+|Primero tendrás que cerrar las botas.¶
+botas: 2p
+|Primero tendréis que cerrar las botas.¶
+botas: 3s
+|Primero tendrá que cerrar las botas.¶
+botas: 3p
+|Primero tendrán que cerrar las botas.¶
+botas: orco
+|El orco primero tendrá que cerrar las botas.¶
+botas: elfas
+|Las elfas primero tendrán que cerrar las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Primero tendrás que cerrar Ana.¶
+perro
+|Primero tendrás que cerrar el perro.¶
+agua
+|Primero tendrás que cerrar agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Primero tendrás que cerrar ti mismo.¶
+
+* Lock 4 (con llave)
+gorro ana perro agua
+|No parece encajar en la cerradura.¶
+botas
+|No parecen encajar en la cerradura.¶
+yo
+|No pareces encajar en la cerradura.¶
+
+* Lock 4 (sin llave)
+todos: 1s
+|Necesito algún tipo de llave.¶
+todos: 1p
+|Necesitamos algún tipo de llave.¶
+todos: 2s
+|Necesitas algún tipo de llave.¶
+todos: 2p
+|Necesitáis algún tipo de llave.¶
+todos: 3s orco
+|Necesita algún tipo de llave.¶
+todos: 3p elfas
+|Necesitan algún tipo de llave.¶
+
+* Lock 5 (con llave) [pendiente]
+gorro: 1s
+|Cierro el gorro con la llave.¶
+gorro: 1p
+|Cerramos el gorro con la llave.¶
+gorro: 2s
+|Cierras el gorro con la llave.¶
+gorro: 2p
+|Cerráis el gorro con la llave.¶
+gorro: 3s
+|Cierra el gorro con la llave.¶
+gorro: 3p
+|Cierran el gorro con la llave.¶
+gorro: orco
+|El orco cierra el gorro con la llave.¶
+gorro: elfas
+|Las elfas cierran el gorro con la llave.¶
+botas: 1s
+|Cierro las botas con la llave.¶
+botas: 1p
+|Cerramos las botas con la llave.¶
+botas: 2s
+|Cierras las botas con la llave.¶
+botas: 2p
+|Cerráis las botas con la llave.¶
+botas: 3s
+|Cierra las botas con la llave.¶
+botas: 3p
+|Cierran las botas con la llave.¶
+botas: orco
+|El orco cierra las botas con la llave.¶
+botas: elfas
+|Las elfas cierran las botas con la llave.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Cierras Ana con la llave.¶
+perro
+|Cierras el perro con la llave.¶
+agua
+|Cierras agua con la llave.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Cierras ti mismo con la llave.¶
+
+* Lock 5 (sin llave) [pendiente]
+gorro: 1s
+|Echo el cerrojo al gorro.¶
+gorro: 1p
+|Echamos el cerrojo al gorro.¶
+gorro: 2s
+|Echas el cerrojo al gorro.¶
+gorro: 2p
+|Echáis el cerrojo al gorro.¶
+gorro: 3s
+|Echa el cerrojo al gorro.¶
+gorro: 3p
+|Echan el cerrojo al gorro.¶
+gorro: orco
+|El orco echa el cerrojo al gorro.¶
+gorro: elfas
+|Las elfas echan el cerrojo al gorro.¶
+botas: 1s
+|Echo el cerrojo a las botas.¶
+botas: 1p
+|Echamos el cerrojo a las botas.¶
+botas: 2s
+|Echas el cerrojo a las botas.¶
+botas: 2p
+|Echáis el cerrojo a las botas.¶
+botas: 3s
+|Echa el cerrojo a las botas.¶
+botas: 3p
+|Echan el cerrojo a las botas.¶
+botas: orco
+|El orco echa el cerrojo a las botas.¶
+botas: elfas
+|Las elfas echan el cerrojo a las botas.¶
+ana
+|Echas el cerrojo a Ana.¶
+perro
+|Echas el cerrojo al perro.¶
+agua
+|Echas el cerrojo a agua.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
+yo
+|Echas el cerrojo a ti mismo.¶
+
+* Look 1 [pendiente]
+gorro
+| (sobre el gorro)|
+botas
+| (sobre las botas)|
+ana
+| (sobre Ana)|
+perro
+| (sobre el perro)|
+agua
+| (sobre agua)|
+! «ti mismo» solo va detrás de una preposición
+yo
+| (sobre ti mismo)|
+
+* Look 2 [pendiente]
+gorro
+| (en el gorro)|
+botas
+| (en las botas)|
+ana
+| (en Ana)|
+perro
+| (en el perro)|
+agua
+| (en agua)|
+! «ti mismo» solo va detrás de una preposición
+yo
+| (en ti mismo)|
+
+* Look 3
+siempre
+| (como (self object))|
+
+* Look 4 (un objeto) [pendiente]
+gorro: 1s
+|¶
+|Sobre el gorro veo un dado.¶
+gorro: 1p
+|¶
+|Sobre el gorro vemos un dado.¶
+gorro: 2s orco elfas
+|¶
+|Sobre el gorro ves un dado.¶
+gorro: 2p
+|¶
+|Sobre el gorro veis un dado.¶
+gorro: 3s
+|¶
+|Sobre el gorro ve un dado.¶
+gorro: 3p
+|¶
+|Sobre el gorro ven un dado.¶
+botas: 1s
+|¶
+|Sobre las botas veo un dado.¶
+botas: 1p
+|¶
+|Sobre las botas vemos un dado.¶
+botas: 2s orco elfas
+|¶
+|Sobre las botas ves un dado.¶
+botas: 2p
+|¶
+|Sobre las botas veis un dado.¶
+botas: 3s
+|¶
+|Sobre las botas ve un dado.¶
+botas: 3p
+|¶
+|Sobre las botas ven un dado.¶
+ana
+|¶
+|Sobre Ana ves un dado.¶
+perro
+|¶
+|Sobre el perro ves un dado.¶
+agua
+|¶
+|Sobre agua ves un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|¶
+|Sobre ti mismo ves un dado.¶
+
+* Look 4 (varios objetos) [pendiente]
+gorro: 1s
+|¶
+|Sobre el gorro veo unas cartas y un dado.¶
+gorro: 1p
+|¶
+|Sobre el gorro vemos unas cartas y un dado.¶
+gorro: 2s orco elfas
+|¶
+|Sobre el gorro ves unas cartas y un dado.¶
+gorro: 2p
+|¶
+|Sobre el gorro veis unas cartas y un dado.¶
+gorro: 3s
+|¶
+|Sobre el gorro ve unas cartas y un dado.¶
+gorro: 3p
+|¶
+|Sobre el gorro ven unas cartas y un dado.¶
+botas: 1s
+|¶
+|Sobre las botas veo unas cartas y un dado.¶
+botas: 1p
+|¶
+|Sobre las botas vemos unas cartas y un dado.¶
+botas: 2s orco elfas
+|¶
+|Sobre las botas ves unas cartas y un dado.¶
+botas: 2p
+|¶
+|Sobre las botas veis unas cartas y un dado.¶
+botas: 3s
+|¶
+|Sobre las botas ve unas cartas y un dado.¶
+botas: 3p
+|¶
+|Sobre las botas ven unas cartas y un dado.¶
+ana
+|¶
+|Sobre Ana ves unas cartas y un dado.¶
+perro
+|¶
+|Sobre el perro ves unas cartas y un dado.¶
+agua
+|¶
+|Sobre agua ves unas cartas y un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|¶
+|Sobre ti mismo ves unas cartas y un dado.¶
+
+* Look 5 (recipiente) [pendiente]
+gorro: 1s
+|¶
+|En el gorro puedo ver también un dado.¶
+gorro: 1p
+|¶
+|En el gorro podemos ver también un dado.¶
+gorro: 2s
+|¶
+|En el gorro puedes ver también un dado.¶
+gorro: 2p
+|¶
+|En el gorro podéis ver también un dado.¶
+gorro: 3s orco
+|¶
+|En el gorro puede ver también un dado.¶
+gorro: 3p elfas
+|¶
+|En el gorro pueden ver también un dado.¶
+botas: 1s
+|¶
+|En las botas puedo ver también un dado.¶
+botas: 1p
+|¶
+|En las botas podemos ver también un dado.¶
+botas: 2s
+|¶
+|En las botas puedes ver también un dado.¶
+botas: 2p
+|¶
+|En las botas podéis ver también un dado.¶
+botas: 3s orco
+|¶
+|En las botas puede ver también un dado.¶
+botas: 3p elfas
+|¶
+|En las botas pueden ver también un dado.¶
+ana
+|¶
+|En Ana puedes ver también un dado.¶
+perro
+|¶
+|En el perro puedes ver también un dado.¶
+agua
+|¶
+|En agua puedes ver también un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|¶
+|En ti mismo puedes ver también un dado.¶
+
+* Look 5 (soporte) [pendiente]
+gorro: 1s
+|¶
+|Sobre el gorro puedo ver también un dado.¶
+gorro: 1p
+|¶
+|Sobre el gorro podemos ver también un dado.¶
+gorro: 2s
+|¶
+|Sobre el gorro puedes ver también un dado.¶
+gorro: 2p
+|¶
+|Sobre el gorro podéis ver también un dado.¶
+gorro: 3s orco
+|¶
+|Sobre el gorro puede ver también un dado.¶
+gorro: 3p elfas
+|¶
+|Sobre el gorro pueden ver también un dado.¶
+botas: 1s
+|¶
+|Sobre las botas puedo ver también un dado.¶
+botas: 1p
+|¶
+|Sobre las botas podemos ver también un dado.¶
+botas: 2s
+|¶
+|Sobre las botas puedes ver también un dado.¶
+botas: 2p
+|¶
+|Sobre las botas podéis ver también un dado.¶
+botas: 3s orco
+|¶
+|Sobre las botas puede ver también un dado.¶
+botas: 3p elfas
+|¶
+|Sobre las botas pueden ver también un dado.¶
+ana
+|¶
+|Sobre Ana puedes ver también un dado.¶
+perro
+|¶
+|Sobre el perro puedes ver también un dado.¶
+agua
+|¶
+|Sobre agua puedes ver también un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|¶
+|Sobre ti mismo puedes ver también un dado.¶
+
+* Look 5 (lugar)
+todos: 1s
+|¶
+|Puedo ver también unas cartas y un dado.¶
+todos: 1p
+|¶
+|Podemos ver también unas cartas y un dado.¶
+todos: 2s
+|¶
+|Puedes ver también unas cartas y un dado.¶
+todos: 2p
+|¶
+|Podéis ver también unas cartas y un dado.¶
+todos: 3s
+|¶
+|Puede ver también unas cartas y un dado.¶
+todos: 3p
+|¶
+|Pueden ver también unas cartas y un dado.¶
+todos: orco
+|¶
+|El orco puede ver también unas cartas y un dado.¶
+todos: elfas
+|¶
+|Las elfas pueden ver también unas cartas y un dado.¶
+
+* Look 6 (recipiente) [pendiente]
+gorro: 1s
+|¶
+|En el gorro puedo ver un dado.¶
+gorro: 1p
+|¶
+|En el gorro podemos ver un dado.¶
+gorro: 2s
+|¶
+|En el gorro puedes ver un dado.¶
+gorro: 2p
+|¶
+|En el gorro podéis ver un dado.¶
+gorro: 3s orco
+|¶
+|En el gorro puede ver un dado.¶
+gorro: 3p elfas
+|¶
+|En el gorro pueden ver un dado.¶
+botas: 1s
+|¶
+|En las botas puedo ver un dado.¶
+botas: 1p
+|¶
+|En las botas podemos ver un dado.¶
+botas: 2s
+|¶
+|En las botas puedes ver un dado.¶
+botas: 2p
+|¶
+|En las botas podéis ver un dado.¶
+botas: 3s orco
+|¶
+|En las botas puede ver un dado.¶
+botas: 3p elfas
+|¶
+|En las botas pueden ver un dado.¶
+ana
+|¶
+|En Ana puedes ver un dado.¶
+perro
+|¶
+|En el perro puedes ver un dado.¶
+agua
+|¶
+|En agua puedes ver un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|¶
+|En ti mismo puedes ver un dado.¶
+
+* Look 6 (soporte) [pendiente]
+gorro: 1s
+|¶
+|Sobre el gorro puedo ver un dado.¶
+gorro: 1p
+|¶
+|Sobre el gorro podemos ver un dado.¶
+gorro: 2s
+|¶
+|Sobre el gorro puedes ver un dado.¶
+gorro: 2p
+|¶
+|Sobre el gorro podéis ver un dado.¶
+gorro: 3s orco
+|¶
+|Sobre el gorro puede ver un dado.¶
+gorro: 3p elfas
+|¶
+|Sobre el gorro pueden ver un dado.¶
+botas: 1s
+|¶
+|Sobre las botas puedo ver un dado.¶
+botas: 1p
+|¶
+|Sobre las botas podemos ver un dado.¶
+botas: 2s
+|¶
+|Sobre las botas puedes ver un dado.¶
+botas: 2p
+|¶
+|Sobre las botas podéis ver un dado.¶
+botas: 3s orco
+|¶
+|Sobre las botas puede ver un dado.¶
+botas: 3p elfas
+|¶
+|Sobre las botas pueden ver un dado.¶
+ana
+|¶
+|Sobre Ana puedes ver un dado.¶
+perro
+|¶
+|Sobre el perro puedes ver un dado.¶
+agua
+|¶
+|Sobre agua puedes ver un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|¶
+|Sobre ti mismo puedes ver un dado.¶
+
+* Look 6 (lugar)
+todos: 1s
+|¶
+|Puedo ver unas cartas y un dado.¶
+todos: 1p
+|¶
+|Podemos ver unas cartas y un dado.¶
+todos: 2s
+|¶
+|Puedes ver unas cartas y un dado.¶
+todos: 2p
+|¶
+|Podéis ver unas cartas y un dado.¶
+todos: 3s
+|¶
+|Puede ver unas cartas y un dado.¶
+todos: 3p
+|¶
+|Pueden ver unas cartas y un dado.¶
+todos: orco
+|¶
+|El orco puede ver unas cartas y un dado.¶
+todos: elfas
+|¶
+|Las elfas pueden ver unas cartas y un dado.¶
+
+* Look 7
+todos: 1s
+|No observo nada digno de mención al mirar hacia el norte.¶
+todos: 1p
+|No observamos nada digno de mención al mirar hacia el norte.¶
+todos: 2s
+|No observas nada digno de mención al mirar hacia el norte.¶
+todos: 2p
+|No observáis nada digno de mención al mirar hacia el norte.¶
+todos: 3s
+|No observa nada digno de mención al mirar hacia el norte.¶
+todos: 3p
+|No observan nada digno de mención al mirar hacia el norte.¶
+todos: orco
+|El orco no observa nada digno de mención al mirar hacia el norte.¶
+todos: elfas
+|Las elfas no observan nada digno de mención al mirar hacia el norte.¶
+
+* LookUnder 1
+siempre
+|Está muy oscuro.¶
+
+* LookUnder 2 [pendiente]
+todos: 1s
+|No veo nada interesante.¶
+todos: 1p
+|No vemos nada interesante.¶
+todos: 2s
+|No ves nada interesante.¶
+! es «veis», sin tilde
+todos: 2p
+|No véis nada interesante.¶
+todos: 3s
+|No ve nada interesante.¶
+todos: 3p
+|No ven nada interesante.¶
+todos: orco
+|El orco no ve nada interesante.¶
+todos: elfas
+|Las elfas no ven nada interesante.¶
+
+* Mild 1
+siempre
+|Bastante.¶
+
+* Miscellany 1 [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|(Sólo considero los dieciséis primeros objetos)¶
+|¶
+
+* Miscellany 2
+siempre
+|¡No sé a qué objetos te refieres!¶
+
+* Miscellany 3 [pendiente]
+! «has muerto» está fijo en segunda persona del singular
+siempre
+| Has muerto |
+
+* Miscellany 4 [pendiente]
+! «has ganado» está fijo en segunda persona del singular
+siempre
+| Has ganado |
+
+* Miscellany 5 (derrota)
+siempre
+|¶
+|¿Quieres REINICIAR, RECUPERAR un juego guardado, ANULAR tu último movimiento, ver la PUNTUACIÓN de este juego o TERMINAR?¶
+
+* Miscellany 5 (victoria)
+siempre
+|¶
+|¿Quieres REINICIAR, RECUPERAR un juego guardado, ANULAR tu último movimiento, ver la PUNTUACIÓN de este juego, ver algunas CURIOSIDADES o TERMINAR?¶
+
+* Miscellany 5 (sin deshacer) [pendiente]
+! ofrece ANULAR aunque el intérprete no lo admite
+siempre
+|¶
+|¿Quieres REINICIAR, RECUPERAR un juego guardado, ANULAR tu último movimiento, ver la PUNTUACIÓN de este juego o TERMINAR?¶
+
+* Miscellany 6
+siempre
+|[Tu intérprete no puede "deshacer" acciones, ¡lo siento!]¶
+
+* Miscellany 7 [pendiente]
+! empieza en minúscula
+siempre
+|"deshacer" falló. [No todos los intérpretes lo tienen.]¶
+@ Glulx: la biblioteca inglesa también da un texto propio en Glulx
+siempre
+|[No puedes "deshacer" más.]¶
+
+* Miscellany 8
+siempre
+|Por favor, da una de las respuestas anteriores.¶
+
+* Miscellany 9
+todos: 1s
+|¶
+|¡Me he quedado a oscuras!¶
+todos: 1p
+|¶
+|¡Nos hemos quedado a oscuras!¶
+todos: 2s
+|¶
+|¡Te has quedado a oscuras!¶
+todos: 2p
+|¶
+|¡Os habéis quedado a oscuras!¶
+todos: 3s orco
+|¶
+|¡Se ha quedado a oscuras!¶
+todos: 3p elfas
+|¶
+|¡Se han quedado a oscuras!¶
+
+* Miscellany 10
+siempre
+|¿Perdón?¶
+
+* Miscellany 11
+todos: 1s
+|[No puedo "deshacer" lo que no he hecho.]¶
+todos: 1p
+|[No podemos "deshacer" lo que no hemos hecho.]¶
+todos: 2s
+|[No puedes "deshacer" lo que no has hecho.]¶
+todos: 2p
+|[No podéis "deshacer" lo que no habéis hecho.]¶
+todos: 3s orco
+|[No puede "deshacer" lo que no ha hecho.]¶
+todos: 3p elfas
+|[No pueden "deshacer" lo que no han hecho.]¶
+
+* Miscellany 13
+siempre
+|[Retrocediendo al turno anterior.]¶
+
+* Miscellany 14
+siempre
+|Lo siento, eso no puede corregirse.¶
+
+* Miscellany 15
+siempre
+|No te preocupes.¶
+
+* Miscellany 16 [pendiente]
+! «solo» se escribe sin tilde
+! empieza en minúscula
+siempre
+|"eepa" sólo puede corregir una palabra.¶
+
+* Miscellany 17
+todos: 1s
+|Está muy oscuro y no puedo ver nada.¶
+todos: 1p
+|Está muy oscuro y no podemos ver nada.¶
+todos: 2s
+|Está muy oscuro y no puedes ver nada.¶
+todos: 2p
+|Está muy oscuro y no podéis ver nada.¶
+todos: 3s orco
+|Está muy oscuro y no puede ver nada.¶
+todos: 3p elfas
+|Está muy oscuro y no pueden ver nada.¶
+
+* Miscellany 19
+siempre
+|Tan buen aspecto como siempre.¶
+
+* Miscellany 20
+siempre
+|Para repetir un comando como "rana, salta", escribe "repite", en lugar de "rana, repite".¶
+
+* Miscellany 21
+siempre
+|No hay comando que repetir.¶
+
+* Miscellany 22
+siempre
+|No puedes empezar la frase con una coma.¶
+
+* Miscellany 23
+siempre
+|Parece que quieres hablar con alguien, pero no veo con quién.¶
+
+* Miscellany 24 [pendiente]
+gorro: 1s
+|No puedo hablar con el gorro.¶
+gorro: 1p
+|No podemos hablar con el gorro.¶
+gorro: 2s
+|No puedes hablar con el gorro.¶
+gorro: 2p
+|No podéis hablar con el gorro.¶
+gorro: 3s orco
+|No puede hablar con el gorro.¶
+gorro: 3p elfas
+|No pueden hablar con el gorro.¶
+botas: 1s
+|No puedo hablar con las botas.¶
+botas: 1p
+|No podemos hablar con las botas.¶
+botas: 2s
+|No puedes hablar con las botas.¶
+botas: 2p
+|No podéis hablar con las botas.¶
+botas: 3s orco
+|No puede hablar con las botas.¶
+botas: 3p elfas
+|No pueden hablar con las botas.¶
+ana
+|No puedes hablar con Ana.¶
+perro
+|No puedes hablar con el perro.¶
+agua
+|No puedes hablar con agua.¶
+! es «contigo mismo»
+yo
+|No puedes hablar con ti mismo.¶
+
+* Miscellany 25
+siempre
+|Para hablar con alguien intenta "alguien, hola" o algo así.¶
+
+* Miscellany 26 [pendiente]
+gorro: 1s
+|(primero trato de coger el gorro)¶
+gorro: 1p
+|(primero tratamos de coger el gorro)¶
+gorro: 2s
+|(primero tratas de coger el gorro)¶
+gorro: 2p
+|(primero tratáis de coger el gorro)¶
+gorro: 3s orco
+|(primero trata de coger el gorro)¶
+gorro: 3p elfas
+|(primero tratan de coger el gorro)¶
+botas: 1s
+|(primero trato de coger las botas)¶
+botas: 1p
+|(primero tratamos de coger las botas)¶
+botas: 2s
+|(primero tratas de coger las botas)¶
+botas: 2p
+|(primero tratáis de coger las botas)¶
+botas: 3s orco
+|(primero trata de coger las botas)¶
+botas: 3p elfas
+|(primero tratan de coger las botas)¶
+ana
+|(primero tratas de coger a Ana)¶
+perro
+|(primero tratas de coger al perro)¶
+agua
+|(primero tratas de coger agua)¶
+! falta «te» junto al verbo, que «a ti mismo» exige
+yo
+|(primero tratas de coger a ti mismo)¶
+
+* Miscellany 27
+siempre
+|No entendí esa frase.¶
+
+* Miscellany 28 [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Intenta de nuevo, porque sólo te pude entender: |
+
+* Miscellany 29
+siempre
+|No comprendí ese número.¶
+
+* Miscellany 30 [pendiente]
+todos: 1s
+|No veo eso que dices.¶
+todos: 1p
+|No vemos eso que dices.¶
+todos: 2s
+|No ves eso que dices.¶
+! es «veis», sin tilde
+todos: 2p
+|No véis eso que dices.¶
+todos: 3s orco
+|No ve eso que dices.¶
+todos: 3p elfas
+|No ven eso que dices.¶
+
+* Miscellany 31
+siempre
+|¡Pareces haber dicho muy poca cosa!¶
+
+* Miscellany 32 [pendiente]
+todos: 1s
+|¡No tengo eso!¶
+! es «tenemos»
+todos: 1p
+|¡No teneemos eso!¶
+todos: 2s
+|¡No tienes eso!¶
+todos: 2p
+|¡No tenéis eso!¶
+todos: 3s orco
+|¡No tiene eso!¶
+todos: 3p elfas
+|¡No tienen eso!¶
+
+* Miscellany 33
+siempre
+|No puedes especificar objetos múltiples con ese verbo.¶
+
+* Miscellany 34 [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Sólo puedes especificar objetos múltiples una vez en cada línea.¶
+
+* Miscellany 35
+gorro perro yo
+|No estoy seguro de a qué se refiere "-lo".¶
+botas
+|No estoy seguro de a qué se refiere "-las".¶
+ana agua
+|No estoy seguro de a qué se refiere "-la".¶
+
+* Miscellany 36
+siempre
+|Has exceptuado algo que no estaba incluido.¶
+
+* Miscellany 37 [pendiente]
+! «solo» se escribe sin tilde
+todos: 1s
+|Sólo puedo hacer eso con seres animados.¶
+! «solo» se escribe sin tilde
+todos: 1p
+|Sólo podemos hacer eso con seres animados.¶
+! «solo» se escribe sin tilde
+todos: 2s
+|Sólo puedes hacer eso con seres animados.¶
+! «solo» se escribe sin tilde
+todos: 2p
+|Sólo podéis hacer eso con seres animados.¶
+! «solo» se escribe sin tilde
+todos: 3s orco
+|Sólo puede hacer eso con seres animados.¶
+! «solo» se escribe sin tilde
+todos: 3p elfas
+|Sólo pueden hacer eso con seres animados.¶
+
+* Miscellany 38
+siempre
+|No conozco ese verbo.¶
+
+* Miscellany 39
+siempre
+|Eso no es importante.¶
+
+* Miscellany 40 [pendiente]
+gorro: 1s
+|Ahora mismo no puedo ver lo que representa el pronombre "-lo" (el gorro).¶
+gorro: 1p
+|Ahora mismo no podemos ver lo que representa el pronombre "-lo" (el gorro).¶
+gorro: 2s
+|Ahora mismo no puedes ver lo que representa el pronombre "-lo" (el gorro).¶
+gorro: 2p
+|Ahora mismo no podéis ver lo que representa el pronombre "-lo" (el gorro).¶
+gorro: 3s orco
+|Ahora mismo no puede ver lo que representa el pronombre "-lo" (el gorro).¶
+gorro: 3p elfas
+|Ahora mismo no pueden ver lo que representa el pronombre "-lo" (el gorro).¶
+botas: 1s
+|Ahora mismo no puedo ver lo que representa el pronombre "-las" (las botas).¶
+botas: 1p
+|Ahora mismo no podemos ver lo que representa el pronombre "-las" (las botas).¶
+botas: 2s
+|Ahora mismo no puedes ver lo que representa el pronombre "-las" (las botas).¶
+botas: 2p
+|Ahora mismo no podéis ver lo que representa el pronombre "-las" (las botas).¶
+botas: 3s orco
+|Ahora mismo no puede ver lo que representa el pronombre "-las" (las botas).¶
+botas: 3p elfas
+|Ahora mismo no pueden ver lo que representa el pronombre "-las" (las botas).¶
+ana
+|Ahora mismo no puedes ver lo que representa el pronombre "-la" (Ana).¶
+perro
+|Ahora mismo no puedes ver lo que representa el pronombre "-lo" (el perro).¶
+agua
+|Ahora mismo no puedes ver lo que representa el pronombre "-la" (agua).¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Ahora mismo no puedes ver lo que representa el pronombre "-lo" (ti mismo).¶
+
+* Miscellany 41
+siempre
+|No entendí la última parte de la orden.¶
+
+* Miscellany 42 (ninguno)
+siempre
+|No hay suficientes.¶
+
+* Miscellany 42 (uno) [pendiente]
+! «solo» se escribe sin tilde
+gorro perro yo
+|Aquí sólo hay uno disponible.¶
+! «solo» se escribe sin tilde
+! «disponible» no concuerda, y tampoco hay uno solo
+botas
+|Aquí sólo hay unas disponible.¶
+! «solo» se escribe sin tilde
+ana agua
+|Aquí sólo hay una disponible.¶
+
+* Miscellany 42 (uno, sin saber cuál) [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Aquí sólo hay uno disponible.¶
+
+* Miscellany 42 (tres) [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Sólo hay tres disponibles para esa acción.¶
+
+* Miscellany 43
+todos: 1s
+|¡No encuentro nada para hacer eso!¶
+todos: 1p
+|¡No encontramos nada para hacer eso!¶
+todos: 2s
+|¡No encuentras nada para hacer eso!¶
+todos: 2p
+|¡No encontráis nada para hacer eso!¶
+todos: 3s orco
+|¡No encuentra nada para hacer eso!¶
+todos: 3p elfas
+|¡No encuentran nada para hacer eso!¶
+
+* Miscellany 44 (coger)
+siempre
+|No hay nada para coger.¶
+
+* Miscellany 44 (dejar, sin nada)
+todos: 1s
+|¡Pero si no llevo nada!¶
+todos: 1p
+|¡Pero si no llevamos nada!¶
+todos: 2s
+|¡Pero si no llevas nada!¶
+todos: 2p
+|¡Pero si no lleváis nada!¶
+todos: 3s orco
+|¡Pero si no lleva nada!¶
+todos: 3p elfas
+|¡Pero si no llevan nada!¶
+
+* Miscellany 44 (dejar, con algo)
+todos: 1s
+|¡Pero si no llevo nada de eso!¶
+todos: 1p
+|¡Pero si no llevamos nada de eso!¶
+todos: 2s
+|¡Pero si no llevas nada de eso!¶
+todos: 2p
+|¡Pero si no lleváis nada de eso!¶
+todos: 3s orco
+|¡Pero si no lleva nada de eso!¶
+todos: 3p elfas
+|¡Pero si no llevan nada de eso!¶
+
+* Miscellany 45 (dos candidatos)
+siempre
+|¿Quién concretamente, el orco o las elfas|
+
+* Miscellany 45 (tres candidatos)
+siempre
+|¿Quién concretamente, el orco, las elfas o Ana|
+
+* Miscellany 46 (dos candidatos)
+siempre
+|¿Cuál concretamente, el gorro o las botas|
+
+* Miscellany 46 (tres candidatos)
+siempre
+|¿Cuál concretamente, el gorro, las botas o agua|
+
+* Miscellany 47 [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Lo siento, sólo puedes referirte a un objeto aquí. ¿Cuál exactamente?¶
+
+* Miscellany 48 (sin objeto) [pendiente]
+! «quieres» está fijo en segunda persona del singular
+todos: 1 2 3
+|¿A quién quieres besar?¶
+todos: orco
+|¿A quién tiene que besar el orco?¶
+! el verbo no concuerda con el plural
+todos: elfas
+|¿A quién tiene que besar las elfas?¶
+
+* Miscellany 48 (con objeto y preposición) [pendiente]
+! «quieres» está fijo en segunda persona del singular
+gorro: 1 2 3
+|¿A quién quieres dar el gorro?¶
+gorro: orco
+|¿A quién tiene que dar el gorro el orco?¶
+! el verbo no concuerda con el plural
+gorro: elfas
+|¿A quién tiene que dar el gorro las elfas?¶
+! «quieres» está fijo en segunda persona del singular
+botas: 1 2 3
+|¿A quién quieres dar las botas?¶
+botas: orco
+|¿A quién tiene que dar las botas el orco?¶
+! el verbo no concuerda con el plural
+botas: elfas
+|¿A quién tiene que dar las botas las elfas?¶
+! falta la «a» ante el nombre de una persona
+ana
+|¿A quién quieres dar Ana?¶
+perro
+|¿A quién quieres dar el perro?¶
+agua
+|¿A quién quieres dar agua?¶
+yo
+|¿A quién quieres darte?¶
+
+* Miscellany 49 (sin objeto) [pendiente]
+! «quieres» está fijo en segunda persona del singular
+todos: 1 2 3
+|¿Qué quieres coger?¶
+todos: orco
+|¿Qué tiene que coger el orco?¶
+! el verbo no concuerda con el plural
+todos: elfas
+|¿Qué tiene que coger las elfas?¶
+
+* Miscellany 49 (con objeto y preposición) [pendiente]
+! «quieres» está fijo en segunda persona del singular
+gorro: 1 2 3
+|¿Dónde quieres meter el gorro?¶
+gorro: orco
+|¿Dónde tiene que meter el gorro el orco?¶
+! el verbo no concuerda con el plural
+gorro: elfas
+|¿Dónde tiene que meter el gorro las elfas?¶
+! «quieres» está fijo en segunda persona del singular
+botas: 1 2 3
+|¿Dónde quieres meter las botas?¶
+botas: orco
+|¿Dónde tiene que meter las botas el orco?¶
+! el verbo no concuerda con el plural
+botas: elfas
+|¿Dónde tiene que meter las botas las elfas?¶
+! falta la «a» ante el nombre de una persona
+ana
+|¿Dónde quieres meter Ana?¶
+perro
+|¿Dónde quieres meter el perro?¶
+agua
+|¿Dónde quieres meter agua?¶
+yo
+|¿Dónde quieres meterte?¶
+
+* Miscellany 50 (sube uno) [pendiente]
+! «tu puntuación» está fijo en segunda persona del singular
+siempre
+|Tu puntuación ha aumentado en un punto|
+
+* Miscellany 50 (sube tres) [pendiente]
+! «tu puntuación» está fijo en segunda persona del singular
+siempre
+|Tu puntuación ha aumentado en tres puntos|
+
+* Miscellany 50 (baja tres) [pendiente]
+! «tu puntuación» está fijo en segunda persona del singular
+siempre
+|Tu puntuación ha disminuido en tres puntos|
+
+* Miscellany 51 [pendiente]
+! falta el punto final
+siempre
+|(Ya que ha ocurrido algo dramático, se ha recortado la lista de objetos sobre los que actuabas)¶
+
+* Miscellany 52
+siempre
+|¶
+|Escribe un número del 1 al 5, 0 para volver a mostrarlo, o pulsa Intro.¶
+
+* Miscellany 53
+siempre
+|¶
+|[Por favor, pulsa ESPACIO]¶
+
+* Miscellany 54
+siempre
+|[Comentario guardado]¶
+
+* Miscellany 55
+siempre
+|[Comentario NO guardado]¶
+
+* Miscellany 56
+siempre
+|.¶
+
+* Miscellany 57
+siempre
+|?¶
+
+* Miscellany 58 (en un recipiente) [pendiente]
+! «de el» se contrae en «del»
+gorro: 1s
+|(primero trato de coger el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 1p
+|(primero tratamos de coger el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 2s
+|(primero tratas de coger el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 2p
+|(primero tratáis de coger el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 3s orco
+|(primero trata de coger el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 3p elfas
+|(primero tratan de coger el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 1s
+|(primero trato de coger las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 1p
+|(primero tratamos de coger las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 2s
+|(primero tratas de coger las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 2p
+|(primero tratáis de coger las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 3s orco
+|(primero trata de coger las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 3p elfas
+|(primero tratan de coger las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+ana
+|(primero tratas de coger a Ana de dentro de el cofre)¶
+! «de el» se contrae en «del»
+perro
+|(primero tratas de coger al perro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+agua
+|(primero tratas de coger agua de dentro de el cofre)¶
+! «de el» se contrae en «del»
+yo
+|(primero tratas de coger a ti mismo de dentro de el cofre)¶
+
+* Miscellany 58 (en un soporte) [pendiente]
+! «de el» se contrae en «del»
+gorro: 1s
+|(primero trato de coger el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 1p
+|(primero tratamos de coger el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 2s
+|(primero tratas de coger el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 2p
+|(primero tratáis de coger el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 3s orco
+|(primero trata de coger el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 3p elfas
+|(primero tratan de coger el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 1s
+|(primero trato de coger las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 1p
+|(primero tratamos de coger las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 2s
+|(primero tratas de coger las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 2p
+|(primero tratáis de coger las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 3s orco
+|(primero trata de coger las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 3p elfas
+|(primero tratan de coger las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+ana
+|(primero tratas de coger a Ana de encima de el estante)¶
+! «de el» se contrae en «del»
+perro
+|(primero tratas de coger al perro de encima de el estante)¶
+! «de el» se contrae en «del»
+agua
+|(primero tratas de coger agua de encima de el estante)¶
+! «de el» se contrae en «del»
+yo
+|(primero tratas de coger a ti mismo de encima de el estante)¶
+
+* Miscellany 59 [pendiente]
+todos: 1sm
+|Tengo que ser más específico.¶
+todos: 1sf
+|Tengo que ser más específica.¶
+! es «tenemos»
+! «específico» no concuerda con el plural
+todos: 1pm
+|Teneemos que ser más específico.¶
+! es «tenemos»
+! «específico» no concuerda con el plural
+todos: 1pf
+|Teneemos que ser más específica.¶
+todos: 2sm
+|Tienes que ser más específico.¶
+todos: 2sf
+|Tienes que ser más específica.¶
+! «específico» no concuerda con el plural
+todos: 2pm
+|Tenéis que ser más específico.¶
+! «específico» no concuerda con el plural
+todos: 2pf
+|Tenéis que ser más específica.¶
+todos: 3sm orco
+|Tiene que ser más específico.¶
+todos: 3sf
+|Tiene que ser más específica.¶
+! «específico» no concuerda con el plural
+todos: 3pm elfas
+|Tienen que ser más específico.¶
+! «específico» no concuerda con el plural
+todos: 3pf
+|Tienen que ser más específica.¶
+
+* Miscellany 60
+siempre
+- INFSP6 no lo tiene; en inglés solo lo usa una rutina de english.h
+
+* No 1 [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Sólo era una pregunta retórica.¶
+
+* NotifyOff 1
+siempre
+|Notificación de puntuación desactivada.¶
+
+* NotifyOn 1
+siempre
+|Notificación de puntuación activada.¶
+
+* Objects 1 [pendiente]
+! sobra un salto de línea al final
+! «has manejado» está fijo en segunda persona del singular
+siempre
+|Objetos que has manejado:¶
+|¶
+
+* Objects 2
+siempre
+|Ninguno.¶
+
+* Objects 3
+gorro perro yo
+|   (puesto)|
+botas
+|   (puestas)|
+ana agua
+|   (puesta)|
+
+* Objects 4 [pendiente]
+! «contigo» está fijo en segunda persona del singular
+siempre
+|   (contigo)|
+
+* Objects 5 [pendiente]
+! «dejado» no concuerda con el objeto
+siempre
+|   (dejado con alguien)|
+
+* Objects 6
+siempre
+|   (ahora en Cocina)|
+
+* Objects 7
+gorro
+|   (ahora en el gorro)|
+botas
+|   (ahora en las botas)|
+ana
+|   (ahora en Ana)|
+perro
+|   (ahora en el perro)|
+agua
+|   (ahora en agua)|
+yo
+|   (ahora en ti mismo)|
+
+* Objects 8 [pendiente]
+gorro
+|   (ahora dentro del gorro)|
+botas
+|   (ahora dentro de las botas)|
+ana
+|   (ahora dentro de Ana)|
+perro
+|   (ahora dentro del perro)|
+agua
+|   (ahora dentro de agua)|
+yo
+|   (ahora dentro de ti mismo)|
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|   (ahora dentro dagua)|
+
+* Objects 9
+gorro
+|   (ahora en el gorro)|
+botas
+|   (ahora en las botas)|
+ana
+|   (ahora en Ana)|
+perro
+|   (ahora en el perro)|
+agua
+|   (ahora en agua)|
+yo
+|   (ahora en ti mismo)|
+
+* Objects 10
+gorro perro yo
+|   (perdido)|
+botas
+|   (perdidas)|
+ana agua
+|   (perdida)|
+
+* Open 1
+siempre
+|No es algo que pueda abrirse.¶
+
+* Open 2
+gorro perro
+|Está cerrado con llave.¶
+botas
+|Están cerradas con llave.¶
+ana agua
+|Está cerrada con llave.¶
+yo
+|Estás cerrado con llave.¶
+
+* Open 3
+gorro perro
+|Ya estaba abierto.¶
+botas
+|Ya estaban abiertas.¶
+ana agua
+|Ya estaba abierta.¶
+yo
+|Ya estabas abierto.¶
+
+* Open 4 (vacío) [pendiente]
+! falta la negación: «sin descubrir nada»
+gorro: 1s
+|Abro el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: 1p
+|Abrimos el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: 2s
+|Abres el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: 2p
+|Abrís el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: 3s
+|Abre el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: 3p
+|Abren el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: orco
+|El orco abre el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+gorro: elfas
+|Las elfas abren el gorro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: 1s
+|Abro las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: 1p
+|Abrimos las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: 2s
+|Abres las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: 2p
+|Abrís las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: 3s
+|Abre las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: 3p
+|Abren las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: orco
+|El orco abre las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+botas: elfas
+|Las elfas abren las botas, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+! falta la «a» ante el nombre de una persona
+ana
+|Abres Ana, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+perro
+|Abres el perro, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+agua
+|Abres agua, descubriendo nada.¶
+! falta la negación: «sin descubrir nada»
+! «ti mismo» solo va detrás de una preposición
+yo
+|Abres ti mismo, descubriendo nada.¶
+
+* Open 4 (un objeto) [pendiente]
+gorro: 1s
+|Abro el gorro, descubriendo un dado.¶
+gorro: 1p
+|Abrimos el gorro, descubriendo un dado.¶
+gorro: 2s
+|Abres el gorro, descubriendo un dado.¶
+gorro: 2p
+|Abrís el gorro, descubriendo un dado.¶
+gorro: 3s
+|Abre el gorro, descubriendo un dado.¶
+gorro: 3p
+|Abren el gorro, descubriendo un dado.¶
+gorro: orco
+|El orco abre el gorro, descubriendo un dado.¶
+gorro: elfas
+|Las elfas abren el gorro, descubriendo un dado.¶
+botas: 1s
+|Abro las botas, descubriendo un dado.¶
+botas: 1p
+|Abrimos las botas, descubriendo un dado.¶
+botas: 2s
+|Abres las botas, descubriendo un dado.¶
+botas: 2p
+|Abrís las botas, descubriendo un dado.¶
+botas: 3s
+|Abre las botas, descubriendo un dado.¶
+botas: 3p
+|Abren las botas, descubriendo un dado.¶
+botas: orco
+|El orco abre las botas, descubriendo un dado.¶
+botas: elfas
+|Las elfas abren las botas, descubriendo un dado.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Abres Ana, descubriendo un dado.¶
+perro
+|Abres el perro, descubriendo un dado.¶
+agua
+|Abres agua, descubriendo un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Abres ti mismo, descubriendo un dado.¶
+
+* Open 4 (varios objetos) [pendiente]
+gorro: 1s
+|Abro el gorro, descubriendo unas cartas y un dado.¶
+gorro: 1p
+|Abrimos el gorro, descubriendo unas cartas y un dado.¶
+gorro: 2s
+|Abres el gorro, descubriendo unas cartas y un dado.¶
+gorro: 2p
+|Abrís el gorro, descubriendo unas cartas y un dado.¶
+gorro: 3s
+|Abre el gorro, descubriendo unas cartas y un dado.¶
+gorro: 3p
+|Abren el gorro, descubriendo unas cartas y un dado.¶
+gorro: orco
+|El orco abre el gorro, descubriendo unas cartas y un dado.¶
+gorro: elfas
+|Las elfas abren el gorro, descubriendo unas cartas y un dado.¶
+botas: 1s
+|Abro las botas, descubriendo unas cartas y un dado.¶
+botas: 1p
+|Abrimos las botas, descubriendo unas cartas y un dado.¶
+botas: 2s
+|Abres las botas, descubriendo unas cartas y un dado.¶
+botas: 2p
+|Abrís las botas, descubriendo unas cartas y un dado.¶
+botas: 3s
+|Abre las botas, descubriendo unas cartas y un dado.¶
+botas: 3p
+|Abren las botas, descubriendo unas cartas y un dado.¶
+botas: orco
+|El orco abre las botas, descubriendo unas cartas y un dado.¶
+botas: elfas
+|Las elfas abren las botas, descubriendo unas cartas y un dado.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Abres Ana, descubriendo unas cartas y un dado.¶
+perro
+|Abres el perro, descubriendo unas cartas y un dado.¶
+agua
+|Abres agua, descubriendo unas cartas y un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Abres ti mismo, descubriendo unas cartas y un dado.¶
+
+* Open 5 [pendiente]
+gorro: 1s
+|Abro el gorro.¶
+gorro: 1p
+|Abrimos el gorro.¶
+gorro: 2s
+|Abres el gorro.¶
+gorro: 2p
+|Abrís el gorro.¶
+gorro: 3s
+|Abre el gorro.¶
+gorro: 3p
+|Abren el gorro.¶
+gorro: orco
+|El orco abre el gorro.¶
+gorro: elfas
+|Las elfas abren el gorro.¶
+botas: 1s
+|Abro las botas.¶
+botas: 1p
+|Abrimos las botas.¶
+botas: 2s
+|Abres las botas.¶
+botas: 2p
+|Abrís las botas.¶
+botas: 3s
+|Abre las botas.¶
+botas: 3p
+|Abren las botas.¶
+botas: orco
+|El orco abre las botas.¶
+botas: elfas
+|Las elfas abren las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Abres Ana.¶
+perro
+|Abres el perro.¶
+agua
+|Abres agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Abres ti mismo.¶
+
+* Open 6 [pendiente]
+gorro: 1s
+|(primero abro el gorro)¶
+gorro: 1p
+|(primero abrimos el gorro)¶
+gorro: 2s
+|(primero abres el gorro)¶
+gorro: 2p
+|(primero abrís el gorro)¶
+gorro: 3s orco
+|(primero abre el gorro)¶
+gorro: 3p elfas
+|(primero abren el gorro)¶
+botas: 1s
+|(primero abro las botas)¶
+botas: 1p
+|(primero abrimos las botas)¶
+botas: 2s
+|(primero abres las botas)¶
+botas: 2p
+|(primero abrís las botas)¶
+botas: 3s orco
+|(primero abre las botas)¶
+botas: 3p elfas
+|(primero abren las botas)¶
+! falta la «a» ante el nombre de una persona
+ana
+|(primero abres Ana)¶
+perro
+|(primero abres el perro)¶
+agua
+|(primero abres agua)¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|(primero abres ti mismo)¶
+
+* Order 1 [pendiente]
+gorro
+|El gorro tiene mejores cosas que hacer.¶
+botas
+|Las botas tienen mejores cosas que hacer.¶
+ana
+|Ana tiene mejores cosas que hacer.¶
+perro
+|El perro tiene mejores cosas que hacer.¶
+! empieza en minúscula
+agua
+|agua tiene mejores cosas que hacer.¶
+yo
+|Tú tienes mejores cosas que hacer.¶
+
+* Places 1 [pendiente]
+! «has visitado» está fijo en segunda persona del singular
+! sobra un espacio al final
+siempre
+|Has visitado: |
+
+* Places 2
+siempre
+|.¶
+
+* Places 3 [pendiente]
+! no termina la línea
+! «has visitado» está fijo en segunda persona del singular
+siempre
+|No has visitado nada.|
+
+* Pray 1 [pendiente]
+! sobra un salto de línea al final
+todos: 1s
+|No obtengo nada práctico de mis oraciones.¶
+|¶
+! es «tenemos»
+! es «obtenemos»
+! sobra un salto de línea al final
+todos: 1p
+|No obteneemos nada práctico de nuestras oraciones.¶
+|¶
+! sobra un salto de línea al final
+todos: 2s
+|No obtienes nada práctico de tus oraciones.¶
+|¶
+! sobra un salto de línea al final
+todos: 2p
+|No obtenéis nada práctico de vuestras oraciones.¶
+|¶
+! sobra un salto de línea al final
+todos: 3s orco
+|No obtiene nada práctico de sus oraciones.¶
+|¶
+! sobra un salto de línea al final
+todos: 3p elfas
+|No obtienen nada práctico de sus oraciones.¶
+|¶
+
+* Prompt 1
+siempre
+|¶
+|>|
+
+* Pronouns 1
+siempre
+|En este momento, |
+
+* Pronouns 2
+siempre
+|es |
+
+* Pronouns 3
+siempre
+|no está definido|
+
+* Pronouns 4
+siempre
+|el juego no conoce ningún pronombre.¶
+
+* Pronouns 5
+siempre
+|.¶
+
+* Pull 1
+todos: 1s
+|Castigarme así no sirve de nada.¶
+todos: 1p
+|Castigarnos así no sirve de nada.¶
+todos: 2s
+|Castigarte así no sirve de nada.¶
+todos: 2p
+|Castigaros así no sirve de nada.¶
+todos: 3 orco elfas
+|Castigarse así no sirve de nada.¶
+
+* Pull 2
+gorro perro
+|Está firmemente sujeto.¶
+botas
+|Están firmemente sujetas.¶
+ana agua
+|Está firmemente sujeta.¶
+yo
+|Estás firmemente sujeto.¶
+
+* Pull 3
+todos: 1s
+|No soy capaz.¶
+todos: 1p
+|No somos capaces.¶
+todos: 2s
+|No eres capaz.¶
+todos: 2p
+|No sois capaces.¶
+todos: 3s
+|No es capaz.¶
+todos: 3p
+|No son capaces.¶
+todos: orco
+|El orco no es capaz.¶
+todos: elfas
+|Las elfas no son capaces.¶
+
+* Pull 4
+siempre
+|No ocurre nada, aparentemente.¶
+
+* Pull 5
+siempre
+|Eso sería, como poco, maleducado.¶
+
+* Pull 6
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Push 1
+todos: 1s
+|Castigarme así no sirve de nada.¶
+todos: 1p
+|Castigarnos así no sirve de nada.¶
+todos: 2s
+|Castigarte así no sirve de nada.¶
+todos: 2p
+|Castigaros así no sirve de nada.¶
+todos: 3 orco elfas
+|Castigarse así no sirve de nada.¶
+
+* Push 2
+gorro perro
+|Está firmemente sujeto.¶
+botas
+|Están firmemente sujetas.¶
+ana agua
+|Está firmemente sujeta.¶
+yo
+|Estás firmemente sujeto.¶
+
+* Push 3
+todos: 1s
+|No soy capaz.¶
+todos: 1p
+|No somos capaces.¶
+todos: 2s
+|No eres capaz.¶
+todos: 2p
+|No sois capaces.¶
+todos: 3s
+|No es capaz.¶
+todos: 3p
+|No son capaces.¶
+todos: orco
+|El orco no es capaz.¶
+todos: elfas
+|Las elfas no son capaces.¶
+
+* Push 4
+siempre
+|No ocurre nada, aparentemente.¶
+
+* Push 5
+siempre
+|Eso sería, como poco, maleducado.¶
+
+* PushDir 1 [pendiente]
+gorro
+|No creo que empujar el gorro sirva para nada.¶
+botas
+|No creo que empujar las botas sirva para nada.¶
+ana
+|No creo que empujar a Ana sirva para nada.¶
+perro
+|No creo que empujar al perro sirva para nada.¶
+agua
+|No creo que empujar agua sirva para nada.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
+yo
+|No creo que empujar a ti mismo sirva para nada.¶
+
+* PushDir 2
+siempre
+|Eso no es una dirección.¶
+
+* PushDir 3 [pendiente]
+todos: 1s
+|No, no puedo en esa dirección.¶
+todos: 1p
+|No, no podemos en esa dirección.¶
+todos: 2s
+|No, no puedes en esa dirección.¶
+todos: 2p
+|No, no podéis en esa dirección.¶
+! con otro personaje, no dice quién actúa
+todos: 3s orco
+|No, no puede en esa dirección.¶
+! con otro personaje, no dice quién actúa
+todos: 3p elfas
+|No, no pueden en esa dirección.¶
+
+* PutOn 1 (objeto) [pendiente]
+gorro: 1s
+|Necesito tener el gorro para poder ponerlo donde sea.¶
+gorro: 1p
+|Necesitamos tener el gorro para poder ponerlo donde sea.¶
+gorro: 2s
+|Necesitas tener el gorro para poder ponerlo donde sea.¶
+gorro: 2p
+|Necesitáis tener el gorro para poder ponerlo donde sea.¶
+gorro: 3s
+|Necesita tener el gorro para poder ponerlo donde sea.¶
+gorro: 3p
+|Necesitan tener el gorro para poder ponerlo donde sea.¶
+gorro: orco
+|El orco necesita tener el gorro para poder ponerlo donde sea.¶
+gorro: elfas
+|Las elfas necesitan tener el gorro para poder ponerlo donde sea.¶
+botas: 1s
+|Necesito tener las botas para poder ponerlas donde sea.¶
+botas: 1p
+|Necesitamos tener las botas para poder ponerlas donde sea.¶
+botas: 2s
+|Necesitas tener las botas para poder ponerlas donde sea.¶
+botas: 2p
+|Necesitáis tener las botas para poder ponerlas donde sea.¶
+botas: 3s
+|Necesita tener las botas para poder ponerlas donde sea.¶
+botas: 3p
+|Necesitan tener las botas para poder ponerlas donde sea.¶
+botas: orco
+|El orco necesita tener las botas para poder ponerlas donde sea.¶
+botas: elfas
+|Las elfas necesitan tener las botas para poder ponerlas donde sea.¶
+! falta un espacio en «que coger»
+ana
+|Antes tendrías quecogerla, y no sabes si se dejará.¶
+! falta un espacio en «que coger»
+perro
+|Antes tendrías quecogerlo, y no sabes si se dejará.¶
+agua
+|Necesitas tener agua para poder ponerla donde sea.¶
+! falta un espacio en «que coger»
+! «dejarás» tendría que ser «dejará» o no usarse con el protagonista
+yo
+|Antes tendrías quecogerlo, y no sabes si se dejarás.¶
+
+* PutOn 1 (objeto animado) [pendiente]
+! falta un espacio en «que coger»
+gorro: 1s
+|Antes tendría quecogerlo, y no sé si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 1p
+|Antes tendríamos quecogerlo, y no sabemos si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 2s
+|Antes tendrías quecogerlo, y no sabes si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 2p
+|Antes tendríais quecogerlo, y no sabéis si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 3s
+|Antes tendría quecogerlo, y no sabe si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 3p
+|Antes tendrían quecogerlo, y no saben si se dejará.¶
+! falta un espacio en «que coger»
+gorro: orco
+|El orco antes tendría quecogerlo, y no sabe si se dejará.¶
+! falta un espacio en «que coger»
+gorro: elfas
+|Las elfas antes tendrían quecogerlo, y no saben si se dejará.¶
+! falta un espacio en «que coger»
+botas: 1s
+|Antes tendría quecogerlas, y no sé si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 1p
+|Antes tendríamos quecogerlas, y no sabemos si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 2s
+|Antes tendrías quecogerlas, y no sabes si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 2p
+|Antes tendríais quecogerlas, y no sabéis si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 3s
+|Antes tendría quecogerlas, y no sabe si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 3p
+|Antes tendrían quecogerlas, y no saben si se dejarán.¶
+! falta un espacio en «que coger»
+botas: orco
+|El orco antes tendría quecogerlas, y no sabe si se dejarán.¶
+! falta un espacio en «que coger»
+botas: elfas
+|Las elfas antes tendrían quecogerlas, y no saben si se dejarán.¶
+ana perro yo
+- ya es un ser animado: se prueba en la otra situación
+! falta un espacio en «que coger»
+agua
+|Antes tendrías quecogerla, y no sabes si se dejará.¶
+
+* PutOn 2
+todos: 1s
+|No puedo poner un objeto sobre sí mismo.¶
+todos: 1p
+|No podemos poner un objeto sobre sí mismo.¶
+todos: 2s
+|No puedes poner un objeto sobre sí mismo.¶
+todos: 2p
+|No podéis poner un objeto sobre sí mismo.¶
+todos: 3s
+|No puede poner un objeto sobre sí mismo.¶
+todos: 3p
+|No pueden poner un objeto sobre sí mismo.¶
+todos: orco
+|El orco no puede poner un objeto sobre sí mismo.¶
+todos: elfas
+|Las elfas no pueden poner un objeto sobre sí mismo.¶
+
+* PutOn 3
+gorro
+|Poner cosas sobre el gorro no servirá de nada.¶
+botas
+|Poner cosas sobre las botas no servirá de nada.¶
+ana
+|Poner cosas sobre Ana no servirá de nada.¶
+perro
+|Poner cosas sobre el perro no servirá de nada.¶
+agua
+|Poner cosas sobre agua no servirá de nada.¶
+yo
+|Poner cosas sobre ti mismo no servirá de nada.¶
+
+* PutOn 4 [pendiente]
+todos: 1s
+|Me falta destreza.¶
+todos: 1p
+|Nos falta destreza.¶
+todos: 2s
+|Te falta destreza.¶
+todos: 2p
+|Os falta destreza.¶
+todos: 3s
+|Le falta destreza.¶
+todos: 3p
+|Les falta destreza.¶
+! falta la preposición «a»
+todos: orco
+|El orco le falta destreza.¶
+! falta la preposición «a»
+todos: elfas
+|Las elfas les falta destreza.¶
+
+* PutOn 6
+gorro
+|No queda sitio en el gorro para poner nada más.¶
+botas
+|No queda sitio en las botas para poner nada más.¶
+ana
+|No queda sitio en Ana para poner nada más.¶
+perro
+|No queda sitio en el perro para poner nada más.¶
+agua
+|No queda sitio en agua para poner nada más.¶
+yo
+|No queda sitio en ti mismo para poner nada más.¶
+
+* PutOn 7
+siempre
+|Hecho.¶
+
+* PutOn 8 [pendiente]
+gorro: 1s
+|Coloco el gorro sobre el estante.¶
+gorro: 1p
+|Colocamos el gorro sobre el estante.¶
+gorro: 2s
+|Colocas el gorro sobre el estante.¶
+gorro: 2p
+|Colocáis el gorro sobre el estante.¶
+gorro: 3s
+|Coloca el gorro sobre el estante.¶
+gorro: 3p
+|Colocan el gorro sobre el estante.¶
+gorro: orco
+|El orco coloca el gorro sobre el estante.¶
+gorro: elfas
+|Las elfas colocan el gorro sobre el estante.¶
+botas: 1s
+|Coloco las botas sobre el estante.¶
+botas: 1p
+|Colocamos las botas sobre el estante.¶
+botas: 2s
+|Colocas las botas sobre el estante.¶
+botas: 2p
+|Colocáis las botas sobre el estante.¶
+botas: 3s
+|Coloca las botas sobre el estante.¶
+botas: 3p
+|Colocan las botas sobre el estante.¶
+botas: orco
+|El orco coloca las botas sobre el estante.¶
+botas: elfas
+|Las elfas colocan las botas sobre el estante.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Colocas Ana sobre el estante.¶
+perro
+|Colocas el perro sobre el estante.¶
+agua
+|Colocas agua sobre el estante.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Colocas ti mismo sobre el estante.¶
+
+* Quit 1
+siempre
+|Por favor, responde sí o no.|
+
+* Quit 2
+siempre
+|¿Realmente quieres abandonar el juego? |
+
+* Remove 1 [pendiente]
+gorro
+|Por desgracia el gorro está cerrado.¶
+botas
+|Por desgracia las botas están cerradas.¶
+ana
+|Por desgracia Ana está cerrada.¶
+perro
+|Por desgracia el perro está cerrado.¶
+agua
+|Por desgracia agua está cerrada.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Por desgracia ti mismo estás cerrado.¶
+
+* Remove 2 (de una cosa)
+gorro ana perro agua
+|¡Pero si no está ahí ahora!¶
+botas
+|¡Pero si no están ahí ahora!¶
+yo
+|¡Pero si no estás ahí ahora!¶
+
+* Remove 2 (de alguien)
+gorro perro yo
+|¡Pero si no lo tiene!¶
+botas
+|¡Pero si no las tiene!¶
+ana agua
+|¡Pero si no la tiene!¶
+
+* Remove 2 (de varios)
+gorro perro yo
+|¡Pero si no lo tienen!¶
+botas
+|¡Pero si no las tienen!¶
+ana agua
+|¡Pero si no la tienen!¶
+
+* Remove 3 (sacar)
+gorro perro yo
+|Sacado.¶
+botas
+|Sacadas.¶
+ana agua
+|Sacada.¶
+
+* Remove 3 (quitar)
+gorro perro yo
+|Quitado.¶
+botas
+|Quitadas.¶
+ana agua
+|Quitada.¶
+
+* Remove 4
+gorro ana perro agua
+|¡Pero si no está dentro ni encima de nada!¶
+botas
+|¡Pero si no están dentro ni encima de nada!¶
+yo
+|¡Pero si no estás dentro ni encima de nada!¶
+
+* Restart 1
+siempre
+|¿Realmente quieres reiniciar el juego? |
+
+* Restart 2
+siempre
+|Error.¶
+
+* Restore 1
+siempre
+|Error. No se pudo recuperar la partida.¶
+
+* Restore 2
+siempre
+|Ok.¶
+
+* Rub 1
+todos: 1s
+|No lograré nada frotando eso.¶
+todos: 1p
+|No lograremos nada frotando eso.¶
+todos: 2s
+|No lograrás nada frotando eso.¶
+todos: 2p
+|No lograréis nada frotando eso.¶
+todos: 3s
+|No logrará nada frotando eso.¶
+todos: 3p
+|No lograrán nada frotando eso.¶
+todos: orco
+|El orco no logrará nada frotando eso.¶
+todos: elfas
+|Las elfas no lograrán nada frotando eso.¶
+
+* Rub 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* RunTimeError 1 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 2 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 3 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 4 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 5 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 7 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 8 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 9 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 10 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 11 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 12 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 13 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 14 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 15 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* RunTimeError 16 [pendiente]
+! falta: el error de ejecución sale sin explicación
+siempre
+- INFSP6 no tiene este mensaje
+
+* Save 1
+siempre
+|Error. No se pudo guardar.¶
+
+* Save 2
+siempre
+|Ok.¶
+
+* Score 1 (varios turnos)
+todos: 1s
+|Hasta el momento mi puntuación es 3 de un total de 10, en 5 turnos|
+todos: 1p
+|Hasta el momento nuestra puntuación es 3 de un total de 10, en 5 turnos|
+todos: 2s
+|Hasta el momento tu puntuación es 3 de un total de 10, en 5 turnos|
+todos: 2p
+|Hasta el momento vuestra puntuación es 3 de un total de 10, en 5 turnos|
+todos: 3 orco elfas
+|Hasta el momento su puntuación es 3 de un total de 10, en 5 turnos|
+
+* Score 1 (un turno)
+todos: 1s
+|Hasta el momento mi puntuación es 3 de un total de 10, en 1 turno|
+todos: 1p
+|Hasta el momento nuestra puntuación es 3 de un total de 10, en 1 turno|
+todos: 2s
+|Hasta el momento tu puntuación es 3 de un total de 10, en 1 turno|
+todos: 2p
+|Hasta el momento vuestra puntuación es 3 de un total de 10, en 1 turno|
+todos: 3 orco elfas
+|Hasta el momento su puntuación es 3 de un total de 10, en 1 turno|
+
+* Score 1 (ningún turno) [pendiente]
+! es «0 turnos»
+todos: 1s
+|Hasta el momento mi puntuación es 3 de un total de 10, en 0 turno|
+! es «0 turnos»
+todos: 1p
+|Hasta el momento nuestra puntuación es 3 de un total de 10, en 0 turno|
+! es «0 turnos»
+todos: 2s
+|Hasta el momento tu puntuación es 3 de un total de 10, en 0 turno|
+! es «0 turnos»
+todos: 2p
+|Hasta el momento vuestra puntuación es 3 de un total de 10, en 0 turno|
+! es «0 turnos»
+todos: 3 orco elfas
+|Hasta el momento su puntuación es 3 de un total de 10, en 0 turno|
+
+* Score 1 (al terminar)
+todos: 1s
+|En este juego, mi puntuación ha sido 3 de un total de 10, en 5 turnos|
+todos: 1p
+|En este juego, nuestra puntuación ha sido 3 de un total de 10, en 5 turnos|
+todos: 2s
+|En este juego, tu puntuación ha sido 3 de un total de 10, en 5 turnos|
+todos: 2p
+|En este juego, vuestra puntuación ha sido 3 de un total de 10, en 5 turnos|
+todos: 3 orco elfas
+|En este juego, su puntuación ha sido 3 de un total de 10, en 5 turnos|
+
+* Score 2
+siempre
+|Este juego no tiene conteo de puntuación.¶
+
+* ScriptOff 1
+siempre
+|La transcripción ya estaba desactivada.¶
+
+* ScriptOff 2
+siempre
+|¶
+|Fin de la transcripción.¶
+
+* ScriptOff 3
+siempre
+|Intento fallido de finalización de transcripción.¶
+
+* ScriptOn 1
+siempre
+|La transcripción ya estaba activada.¶
+
+* ScriptOn 2
+siempre
+|Iniciando la transcripción de¶
+|(datos de la versión)¶
+
+* ScriptOn 3
+siempre
+|Intento fallido de comienzo de transcripción.¶
+
+* Search 1
+siempre
+|Está muy oscuro.¶
+
+* Search 2
+gorro
+|No hay nada sobre el gorro.¶
+botas
+|No hay nada sobre las botas.¶
+ana
+|No hay nada sobre Ana.¶
+perro
+|No hay nada sobre el perro.¶
+agua
+|No hay nada sobre agua.¶
+yo
+|No hay nada sobre ti mismo.¶
+
+* Search 3 (un objeto) [pendiente]
+gorro: 1s
+|Sobre el gorro veo un dado.¶
+gorro: 1p
+|Sobre el gorro vemos un dado.¶
+gorro: 2s orco elfas
+|Sobre el gorro ves un dado.¶
+gorro: 2p
+|Sobre el gorro veis un dado.¶
+gorro: 3s
+|Sobre el gorro ve un dado.¶
+gorro: 3p
+|Sobre el gorro ven un dado.¶
+botas: 1s
+|Sobre las botas veo un dado.¶
+botas: 1p
+|Sobre las botas vemos un dado.¶
+botas: 2s orco elfas
+|Sobre las botas ves un dado.¶
+botas: 2p
+|Sobre las botas veis un dado.¶
+botas: 3s
+|Sobre las botas ve un dado.¶
+botas: 3p
+|Sobre las botas ven un dado.¶
+ana
+|Sobre Ana ves un dado.¶
+perro
+|Sobre el perro ves un dado.¶
+agua
+|Sobre agua ves un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Sobre ti mismo ves un dado.¶
+
+* Search 3 (varios objetos) [pendiente]
+gorro: 1s
+|Sobre el gorro veo unas cartas y un dado.¶
+gorro: 1p
+|Sobre el gorro vemos unas cartas y un dado.¶
+gorro: 2s orco elfas
+|Sobre el gorro ves unas cartas y un dado.¶
+gorro: 2p
+|Sobre el gorro veis unas cartas y un dado.¶
+gorro: 3s
+|Sobre el gorro ve unas cartas y un dado.¶
+gorro: 3p
+|Sobre el gorro ven unas cartas y un dado.¶
+botas: 1s
+|Sobre las botas veo unas cartas y un dado.¶
+botas: 1p
+|Sobre las botas vemos unas cartas y un dado.¶
+botas: 2s orco elfas
+|Sobre las botas ves unas cartas y un dado.¶
+botas: 2p
+|Sobre las botas veis unas cartas y un dado.¶
+botas: 3s
+|Sobre las botas ve unas cartas y un dado.¶
+botas: 3p
+|Sobre las botas ven unas cartas y un dado.¶
+ana
+|Sobre Ana ves unas cartas y un dado.¶
+perro
+|Sobre el perro ves unas cartas y un dado.¶
+agua
+|Sobre agua ves unas cartas y un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Sobre ti mismo ves unas cartas y un dado.¶
+
+* Search 4
+todos: 1s
+|No encuentro nada interesante.¶
+todos: 1p
+|No encontramos nada interesante.¶
+todos: 2s
+|No encuentras nada interesante.¶
+todos: 2p
+|No encontráis nada interesante.¶
+todos: 3s
+|No encuentra nada interesante.¶
+todos: 3p
+|No encuentran nada interesante.¶
+todos: orco
+|El orco no encuentra nada interesante.¶
+todos: elfas
+|Las elfas no encuentran nada interesante.¶
+
+* Search 5 [pendiente]
+gorro: 1s
+|No puedo ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: 1p
+|No podemos ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: 2s
+|No puedes ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: 2p
+|No podéis ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: 3s
+|No puede ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: 3p
+|No pueden ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: orco
+|El orco no puede ver lo que hay dentro del gorro porque está cerrado.¶
+gorro: elfas
+|Las elfas no pueden ver lo que hay dentro del gorro porque está cerrado.¶
+botas: 1s
+|No puedo ver lo que hay dentro de las botas porque están cerradas.¶
+botas: 1p
+|No podemos ver lo que hay dentro de las botas porque están cerradas.¶
+botas: 2s
+|No puedes ver lo que hay dentro de las botas porque están cerradas.¶
+botas: 2p
+|No podéis ver lo que hay dentro de las botas porque están cerradas.¶
+botas: 3s
+|No puede ver lo que hay dentro de las botas porque están cerradas.¶
+botas: 3p
+|No pueden ver lo que hay dentro de las botas porque están cerradas.¶
+botas: orco
+|El orco no puede ver lo que hay dentro de las botas porque están cerradas.¶
+botas: elfas
+|Las elfas no pueden ver lo que hay dentro de las botas porque están cerradas.¶
+ana
+|No puedes ver lo que hay dentro de Ana porque está cerrada.¶
+perro
+|No puedes ver lo que hay dentro del perro porque está cerrado.¶
+agua
+|No puedes ver lo que hay dentro de agua porque está cerrada.¶
+yo
+|No puedes ver lo que hay dentro de ti mismo porque estás cerrado.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|No puedes ver lo que hay dentro dagua porque está cerrada.¶
+
+* Search 6 [pendiente]
+gorro
+|El gorro está vacío.¶
+botas
+|Las botas están vacías.¶
+ana
+|Ana está vacía.¶
+perro
+|El perro está vacío.¶
+! empieza en minúscula
+agua
+|agua está vacía.¶
+yo
+|Tú estás vacío.¶
+
+* Search 7 (un objeto) [pendiente]
+gorro: 1s
+|En el gorro veo un dado.¶
+gorro: 1p
+|En el gorro vemos un dado.¶
+gorro: 2s orco elfas
+|En el gorro ves un dado.¶
+gorro: 2p
+|En el gorro veis un dado.¶
+gorro: 3s
+|En el gorro ve un dado.¶
+gorro: 3p
+|En el gorro ven un dado.¶
+botas: 1s
+|En las botas veo un dado.¶
+botas: 1p
+|En las botas vemos un dado.¶
+botas: 2s orco elfas
+|En las botas ves un dado.¶
+botas: 2p
+|En las botas veis un dado.¶
+botas: 3s
+|En las botas ve un dado.¶
+botas: 3p
+|En las botas ven un dado.¶
+ana
+|En Ana ves un dado.¶
+perro
+|En el perro ves un dado.¶
+agua
+|En agua ves un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|En ti mismo ves un dado.¶
+
+* Search 7 (varios objetos) [pendiente]
+gorro: 1s
+|En el gorro veo unas cartas y un dado.¶
+gorro: 1p
+|En el gorro vemos unas cartas y un dado.¶
+gorro: 2s orco elfas
+|En el gorro ves unas cartas y un dado.¶
+gorro: 2p
+|En el gorro veis unas cartas y un dado.¶
+gorro: 3s
+|En el gorro ve unas cartas y un dado.¶
+gorro: 3p
+|En el gorro ven unas cartas y un dado.¶
+botas: 1s
+|En las botas veo unas cartas y un dado.¶
+botas: 1p
+|En las botas vemos unas cartas y un dado.¶
+botas: 2s orco elfas
+|En las botas ves unas cartas y un dado.¶
+botas: 2p
+|En las botas veis unas cartas y un dado.¶
+botas: 3s
+|En las botas ve unas cartas y un dado.¶
+botas: 3p
+|En las botas ven unas cartas y un dado.¶
+ana
+|En Ana ves unas cartas y un dado.¶
+perro
+|En el perro ves unas cartas y un dado.¶
+agua
+|En agua ves unas cartas y un dado.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|En ti mismo ves unas cartas y un dado.¶
+
+* Set 1
+todos: 1s
+|No, no puedo.¶
+todos: 1p
+|No, no podemos.¶
+todos: 2s
+|No, no puedes.¶
+todos: 2p
+|No, no podéis.¶
+todos: 3s
+|No, no puede.¶
+todos: 3p
+|No, no pueden.¶
+todos: orco
+|No, el orco no puede.¶
+todos: elfas
+|No, las elfas no pueden.¶
+
+* SetTo 1
+siempre
+|Eso no puede regularse a ningún valor.¶
+
+* Show 1 [pendiente]
+gorro: 1s
+|No tengo el gorro.¶
+! es «tenemos»
+gorro: 1p
+|No teneemos el gorro.¶
+gorro: 2s
+|No tienes el gorro.¶
+gorro: 2p
+|No tenéis el gorro.¶
+gorro: 3s
+|No tiene el gorro.¶
+gorro: 3p
+|No tienen el gorro.¶
+gorro: orco
+|El orco no tiene el gorro.¶
+gorro: elfas
+|Las elfas no tienen el gorro.¶
+botas: 1s
+|No tengo las botas.¶
+! es «tenemos»
+botas: 1p
+|No teneemos las botas.¶
+botas: 2s
+|No tienes las botas.¶
+botas: 2p
+|No tenéis las botas.¶
+botas: 3s
+|No tiene las botas.¶
+botas: 3p
+|No tienen las botas.¶
+botas: orco
+|El orco no tiene las botas.¶
+botas: elfas
+|Las elfas no tienen las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|No tienes Ana.¶
+perro
+|No tienes el perro.¶
+agua
+|No tienes agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|No tienes ti mismo.¶
+
+* Show 2 [pendiente]
+gorro
+|El gorro no muestra interés.¶
+botas
+|Las botas no muestran interés.¶
+ana
+|Ana no muestra interés.¶
+perro
+|El perro no muestra interés.¶
+! empieza en minúscula
+agua
+|agua no muestra interés.¶
+yo
+|Tú no muestras interés.¶
+
+* Sing 1 [pendiente]
+todos: 1s
+|Canto fatal.¶
+todos: 1p
+|Cantamos fatal.¶
+todos: 2s
+|Cantas fatal.¶
+todos: 2p
+|Cantáis fatal.¶
+! con otro personaje, no dice quién actúa
+todos: 3s orco
+|Canta fatal.¶
+! con otro personaje, no dice quién actúa
+todos: 3p elfas
+|Cantan fatal.¶
+
+* Sleep 1 [pendiente]
+todos: 1sm
+|No estoy especialmente somnoliento.¶
+todos: 1sf
+|No estoy especialmente somnolienta.¶
+! «somnoliento» no concuerda con el plural
+todos: 1pm
+|No estamos especialmente somnoliento.¶
+! «somnoliento» no concuerda con el plural
+todos: 1pf
+|No estamos especialmente somnolienta.¶
+todos: 2sm
+|No estás especialmente somnoliento.¶
+todos: 2sf
+|No estás especialmente somnolienta.¶
+! «somnoliento» no concuerda con el plural
+todos: 2pm
+|No estáis especialmente somnoliento.¶
+! «somnoliento» no concuerda con el plural
+todos: 2pf
+|No estáis especialmente somnolienta.¶
+! es «está», con tilde
+todos: 3sm
+|No esta especialmente somnoliento.¶
+! es «está», con tilde
+todos: 3sf
+|No esta especialmente somnolienta.¶
+! «somnoliento» no concuerda con el plural
+todos: 3pm
+|No están especialmente somnoliento.¶
+! «somnoliento» no concuerda con el plural
+todos: 3pf
+|No están especialmente somnolienta.¶
+! es «está», con tilde
+todos: orco
+|El orco no esta especialmente somnoliento.¶
+todos: elfas
+|Las elfas no están especialmente somnolientas.¶
+
+* Smell 1
+todos: 1s
+|No huelo nada extraño.¶
+todos: 1p
+|No olemos nada extraño.¶
+todos: 2s
+|No hueles nada extraño.¶
+todos: 2p
+|No oléis nada extraño.¶
+todos: 3s
+|No huele nada extraño.¶
+todos: 3p
+|No huelen nada extraño.¶
+todos: orco
+|El orco no huele nada extraño.¶
+todos: elfas
+|Las elfas no huelen nada extraño.¶
+
+* Smell 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Sorry 1
+siempre
+|Oh, no es necesario que te disculpes.¶
+
+* Squeeze 1
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Squeeze 2 [pendiente]
+todos: 1s
+|No consigo nada haciendo eso.¶
+! es «conseguimos»
+todos: 1p
+|No consiguimos nada haciendo eso.¶
+todos: 2s
+|No consigues nada haciendo eso.¶
+! es «conseguís»
+todos: 2p
+|No consiguís nada haciendo eso.¶
+todos: 3s
+|No consigue nada haciendo eso.¶
+todos: 3p
+|No consiguen nada haciendo eso.¶
+todos: orco
+|El orco no consigue nada haciendo eso.¶
+todos: elfas
+|Las elfas no consiguen nada haciendo eso.¶
+
+* Strong 1
+siempre
+|Los verdaderos aventureros no usan ese vocabulario.¶
+
+* Swim 1
+siempre
+|No hay agua suficiente en la que nadar.¶
+
+* Swing 1 [pendiente]
+gorro perro yo
+|No es adecuado para columpiarse.¶
+! el verbo no concuerda con el plural
+botas
+|No es adecuadas para columpiarse.¶
+ana agua
+|No es adecuada para columpiarse.¶
+
+* SwitchOff 1
+siempre
+|No es algo que pueda apagarse.¶
+
+* SwitchOff 2
+gorro perro
+|Ya estaba apagado.¶
+botas
+|Ya estaban apagadas.¶
+ana agua
+|Ya estaba apagada.¶
+yo
+|Ya estabas apagado.¶
+
+* SwitchOff 3 [pendiente]
+gorro: 1s
+|Apago el gorro.¶
+gorro: 1p
+|Apagamos el gorro.¶
+gorro: 2s
+|Apagas el gorro.¶
+gorro: 2p
+|Apagáis el gorro.¶
+gorro: 3s
+|Apaga el gorro.¶
+gorro: 3p
+|Apagan el gorro.¶
+gorro: orco
+|El orco apaga el gorro.¶
+gorro: elfas
+|Las elfas apagan el gorro.¶
+botas: 1s
+|Apago las botas.¶
+botas: 1p
+|Apagamos las botas.¶
+botas: 2s
+|Apagas las botas.¶
+botas: 2p
+|Apagáis las botas.¶
+botas: 3s
+|Apaga las botas.¶
+botas: 3p
+|Apagan las botas.¶
+botas: orco
+|El orco apaga las botas.¶
+botas: elfas
+|Las elfas apagan las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Apagas Ana.¶
+perro
+|Apagas el perro.¶
+agua
+|Apagas agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Apagas ti mismo.¶
+
+* SwitchOn 1
+siempre
+|No es algo que pueda encenderse.¶
+
+* SwitchOn 2
+gorro perro
+|Ya estaba encendido.¶
+botas
+|Ya estaban encendidas.¶
+ana agua
+|Ya estaba encendida.¶
+yo
+|Ya estabas encendido.¶
+
+* SwitchOn 3 [pendiente]
+gorro: 1s
+|Enciendo el gorro.¶
+! es «encendemos»
+gorro: 1p
+|Enciendemos el gorro.¶
+gorro: 2s
+|Enciendes el gorro.¶
+! es «encendéis»
+gorro: 2p
+|Enciendéis el gorro.¶
+gorro: 3s
+|Enciende el gorro.¶
+gorro: 3p
+|Encienden el gorro.¶
+gorro: orco
+|El orco enciende el gorro.¶
+gorro: elfas
+|Las elfas encienden el gorro.¶
+botas: 1s
+|Enciendo las botas.¶
+! es «encendemos»
+botas: 1p
+|Enciendemos las botas.¶
+botas: 2s
+|Enciendes las botas.¶
+! es «encendéis»
+botas: 2p
+|Enciendéis las botas.¶
+botas: 3s
+|Enciende las botas.¶
+botas: 3p
+|Encienden las botas.¶
+botas: orco
+|El orco enciende las botas.¶
+botas: elfas
+|Las elfas encienden las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Enciendes Ana.¶
+perro
+|Enciendes el perro.¶
+agua
+|Enciendes agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Enciendes ti mismo.¶
+
+* Take 1
+gorro perro yo
+|Cogido.¶
+botas
+|Cogidas.¶
+ana agua
+|Cogida.¶
+
+* Take 2 [pendiente]
+todos: 1sm
+|Siempre me tengo a mí mismo.¶
+todos: 1sf
+|Siempre me tengo a mí misma.¶
+! es «tenemos»
+! «mismo» no concuerda con el plural
+todos: 1pm
+|Siempre nos teneemos a nosotros mismo.¶
+! es «tenemos»
+! «mismo» no concuerda con el plural
+todos: 1pf
+|Siempre nos teneemos a nosotras misma.¶
+todos: 2sm
+|Siempre te tienes a ti mismo.¶
+todos: 2sf
+|Siempre te tienes a ti misma.¶
+! «mismo» no concuerda con el plural
+todos: 2pm
+|Siempre os tenéis a vosotros mismo.¶
+! «mismo» no concuerda con el plural
+todos: 2pf
+|Siempre os tenéis a vosotras misma.¶
+todos: 3sm
+|Siempre se tiene a sí mismo.¶
+todos: 3sf
+|Siempre se tiene a sí misma.¶
+! «mismo» no concuerda con el plural
+todos: 3pm
+|Siempre se tienen a ellos mismo.¶
+! «mismo» no concuerda con el plural
+todos: 3pf
+|Siempre se tienen a ellas misma.¶
+todos: orco
+|El orco siempre se tiene a sí mismo.¶
+! «ellos» no concuerda con las elfas
+todos: elfas
+|Las elfas siempre se tienen a ellos mismas.¶
+
+* Take 3 [pendiente]
+gorro
+|No creo que al gorro le gustara.¶
+botas
+|No creo que a las botas les gustara.¶
+ana
+|No creo que a Ana le gustara.¶
+perro
+|No creo que al perro le gustara.¶
+agua
+|No creo que a agua le gustara.¶
+! es «te gustara»
+yo
+|No creo que a ti mismo le gustara.¶
+
+* Take 4 (recipiente) [pendiente]
+gorro: 1s
+|Tengo que salirme del gorro antes.¶
+! es «tenemos»
+gorro: 1p
+|Teneemos que salirnos del gorro antes.¶
+gorro: 2s
+|Tienes que salirte del gorro antes.¶
+gorro: 2p
+|Tenéis que saliros del gorro antes.¶
+gorro: 3s
+|Tiene que salirse del gorro antes.¶
+gorro: 3p
+|Tienen que salirse del gorro antes.¶
+gorro: orco
+|El orco tiene que salirse del gorro antes.¶
+gorro: elfas
+|Las elfas tienen que salirse del gorro antes.¶
+botas: 1s
+|Tengo que salirme de las botas antes.¶
+! es «tenemos»
+botas: 1p
+|Teneemos que salirnos de las botas antes.¶
+botas: 2s
+|Tienes que salirte de las botas antes.¶
+botas: 2p
+|Tenéis que saliros de las botas antes.¶
+botas: 3s
+|Tiene que salirse de las botas antes.¶
+botas: 3p
+|Tienen que salirse de las botas antes.¶
+botas: orco
+|El orco tiene que salirse de las botas antes.¶
+botas: elfas
+|Las elfas tienen que salirse de las botas antes.¶
+ana
+|Tienes que salirte de Ana antes.¶
+perro
+|Tienes que salirte del perro antes.¶
+agua
+|Tienes que salirte de agua antes.¶
+yo
+|Tienes que salirte de ti mismo antes.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|Tienes que salirte dagua antes.¶
+
+* Take 4 (soporte) [pendiente]
+gorro: 1s
+|Tengo que bajarme del gorro antes.¶
+! es «tenemos»
+gorro: 1p
+|Teneemos que bajarnos del gorro antes.¶
+gorro: 2s
+|Tienes que bajarte del gorro antes.¶
+gorro: 2p
+|Tenéis que bajaros del gorro antes.¶
+gorro: 3s
+|Tiene que bajarse del gorro antes.¶
+gorro: 3p
+|Tienen que bajarse del gorro antes.¶
+gorro: orco
+|El orco tiene que bajarse del gorro antes.¶
+gorro: elfas
+|Las elfas tienen que bajarse del gorro antes.¶
+botas: 1s
+|Tengo que bajarme de las botas antes.¶
+! es «tenemos»
+botas: 1p
+|Teneemos que bajarnos de las botas antes.¶
+botas: 2s
+|Tienes que bajarte de las botas antes.¶
+botas: 2p
+|Tenéis que bajaros de las botas antes.¶
+botas: 3s
+|Tiene que bajarse de las botas antes.¶
+botas: 3p
+|Tienen que bajarse de las botas antes.¶
+botas: orco
+|El orco tiene que bajarse de las botas antes.¶
+botas: elfas
+|Las elfas tienen que bajarse de las botas antes.¶
+ana
+|Tienes que bajarte de Ana antes.¶
+perro
+|Tienes que bajarte del perro antes.¶
+agua
+|Tienes que bajarte de agua antes.¶
+yo
+|Tienes que bajarte de ti mismo antes.¶
+@ Glulx: (del) falla con un objeto sin artículo
+! se pierde «de» ante un objeto sin artículo
+agua
+|Tienes que bajarte dagua antes.¶
+
+* Take 5 [pendiente]
+gorro: 1s
+|Ya tengo el gorro.¶
+! es «tenemos»
+gorro: 1p
+|Ya teneemos el gorro.¶
+gorro: 2s
+|Ya tienes el gorro.¶
+gorro: 2p
+|Ya tenéis el gorro.¶
+gorro: 3s
+|Ya tiene el gorro.¶
+gorro: 3p
+|Ya tienen el gorro.¶
+gorro: orco
+|El orco ya tiene el gorro.¶
+gorro: elfas
+|Las elfas ya tienen el gorro.¶
+botas: 1s
+|Ya tengo las botas.¶
+! es «tenemos»
+botas: 1p
+|Ya teneemos las botas.¶
+botas: 2s
+|Ya tienes las botas.¶
+botas: 2p
+|Ya tenéis las botas.¶
+botas: 3s
+|Ya tiene las botas.¶
+botas: 3p
+|Ya tienen las botas.¶
+botas: orco
+|El orco ya tiene las botas.¶
+botas: elfas
+|Las elfas ya tienen las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Ya tienes Ana.¶
+perro
+|Ya tienes el perro.¶
+agua
+|Ya tienes agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Ya tienes ti mismo.¶
+
+* Take 6
+gorro ana perro agua
+|Parece que pertenece al orco.¶
+botas
+|Parece que pertenecen al orco.¶
+yo
+|Parece que perteneces al orco.¶
+
+* Take 7
+gorro ana perro agua
+|Parece formar parte del cofre.¶
+botas
+|Parecen formar parte del cofre.¶
+yo
+|Pareces formar parte del cofre.¶
+
+* Take 8
+gorro ana perro agua
+|No está disponible.¶
+botas
+|No están disponibles.¶
+yo
+|No estás disponible.¶
+
+* Take 9 [pendiente]
+gorro
+|El gorro no está abierto.¶
+botas
+|Las botas no están abiertas.¶
+ana
+|Ana no está abierta.¶
+perro
+|El perro no está abierto.¶
+! empieza en minúscula
+agua
+|agua no está abierta.¶
+yo
+|Tú no estás abierto.¶
+
+* Take 10
+todos: 1s
+|Difícilmente podría llevarme eso.¶
+todos: 1p
+|Difícilmente podríamos llevarnos eso.¶
+todos: 2s
+|Difícilmente podrías llevarte eso.¶
+todos: 2p
+|Difícilmente podríais llevaros eso.¶
+todos: 3s
+|Difícilmente podría llevarse eso.¶
+todos: 3p
+|Difícilmente podrían llevarse eso.¶
+todos: orco
+|El orco difícilmente podría llevarse eso.¶
+todos: elfas
+|Las elfas difícilmente podrían llevarse eso.¶
+
+* Take 11 [pendiente]
+gorro
+|El gorro está fijo en el sitio.¶
+! el verbo no concuerda con el plural
+botas
+|Las botas está fijas en el sitio.¶
+ana
+|Ana está fija en el sitio.¶
+perro
+|El perro está fijo en el sitio.¶
+! empieza en minúscula
+agua
+|agua está fija en el sitio.¶
+! el verbo no concuerda con «tú»
+yo
+|Tú está fijo en el sitio.¶
+
+* Take 12
+todos: 1s
+|Ya llevo demasiadas cosas.¶
+todos: 1p
+|Ya llevamos demasiadas cosas.¶
+todos: 2s
+|Ya llevas demasiadas cosas.¶
+todos: 2p
+|Ya lleváis demasiadas cosas.¶
+todos: 3s
+|Ya lleva demasiadas cosas.¶
+todos: 3p
+|Ya llevan demasiadas cosas.¶
+todos: orco
+|El orco ya lleva demasiadas cosas.¶
+todos: elfas
+|Las elfas ya llevan demasiadas cosas.¶
+
+* Take 13 [pendiente]
+gorro: 1s
+|(coloco el gorro en la mochila para hacer sitio)¶
+gorro: 1p
+|(colocamos el gorro en la mochila para hacer sitio)¶
+gorro: 2s
+|(colocas el gorro en la mochila para hacer sitio)¶
+gorro: 2p
+|(colocáis el gorro en la mochila para hacer sitio)¶
+gorro: 3s orco
+|(coloca el gorro en la mochila para hacer sitio)¶
+gorro: 3p elfas
+|(colocan el gorro en la mochila para hacer sitio)¶
+botas: 1s
+|(coloco las botas en la mochila para hacer sitio)¶
+botas: 1p
+|(colocamos las botas en la mochila para hacer sitio)¶
+botas: 2s
+|(colocas las botas en la mochila para hacer sitio)¶
+botas: 2p
+|(colocáis las botas en la mochila para hacer sitio)¶
+botas: 3s orco
+|(coloca las botas en la mochila para hacer sitio)¶
+botas: 3p elfas
+|(colocan las botas en la mochila para hacer sitio)¶
+! falta la «a» ante el nombre de una persona
+ana
+|(colocas Ana en la mochila para hacer sitio)¶
+perro
+|(colocas el perro en la mochila para hacer sitio)¶
+agua
+|(colocas agua en la mochila para hacer sitio)¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|(colocas ti mismo en la mochila para hacer sitio)¶
+
+* Taste 1
+todos: 1s
+|No saboreo nada inesperado.¶
+todos: 1p
+|No saboreamos nada inesperado.¶
+todos: 2s
+|No saboreas nada inesperado.¶
+todos: 2p
+|No saboreáis nada inesperado.¶
+todos: 3s
+|No saborea nada inesperado.¶
+todos: 3p
+|No saborean nada inesperado.¶
+todos: orco
+|El orco no saborea nada inesperado.¶
+todos: elfas
+|Las elfas no saborean nada inesperado.¶
+
+* Taste 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Tell 1 [pendiente]
+todos: 1sm
+|Hablo solo durante un rato.¶
+todos: 1sf
+|Hablo sola durante un rato.¶
+! «solo» no concuerda con el plural
+todos: 1pm
+|Hablamos solo durante un rato.¶
+! «solo» no concuerda con el plural
+todos: 1pf
+|Hablamos sola durante un rato.¶
+todos: 2sm
+|Hablas solo durante un rato.¶
+todos: 2sf
+|Hablas sola durante un rato.¶
+! «solo» no concuerda con el plural
+todos: 2pm
+|Habláis solo durante un rato.¶
+! «solo» no concuerda con el plural
+todos: 2pf
+|Habláis sola durante un rato.¶
+todos: 3sm
+|Habla solo durante un rato.¶
+todos: 3sf
+|Habla sola durante un rato.¶
+! «solo» no concuerda con el plural
+todos: 3pm
+|Hablan solo durante un rato.¶
+! «solo» no concuerda con el plural
+todos: 3pf
+|Hablan sola durante un rato.¶
+todos: orco
+|El orco habla solo durante un rato.¶
+todos: elfas
+|Las elfas hablan solas durante un rato.¶
+
+* Tell 2
+todos: 1s
+|No he provocado ninguna reacción.¶
+todos: 1p
+|No hemos provocado ninguna reacción.¶
+todos: 2s
+|No has provocado ninguna reacción.¶
+todos: 2p
+|No habéis provocado ninguna reacción.¶
+todos: 3s
+|No ha provocado ninguna reacción.¶
+todos: 3p
+|No han provocado ninguna reacción.¶
+todos: orco
+|El orco no ha provocado ninguna reacción.¶
+todos: elfas
+|Las elfas no han provocado ninguna reacción.¶
+
+* Think 1
+siempre
+|Vaya. Qué buena idea.¶
+
+* ThrowAt 1
+siempre
+|No serviría de nada.¶
+
+* ThrowAt 2
+todos: 1s
+|En el último momento me echo atrás.¶
+todos: 1p
+|En el último momento nos echamos atrás.¶
+todos: 2s
+|En el último momento te echas atrás.¶
+todos: 2p
+|En el último momento os echáis atrás.¶
+todos: 3s
+|En el último momento se echa atrás.¶
+todos: 3p
+|En el último momento se echan atrás.¶
+todos: orco
+|En el último momento el orco se echa atrás.¶
+todos: elfas
+|En el último momento las elfas se echan atrás.¶
+
+* Tie 1
+todos: 1s
+|No lograré nada así.¶
+todos: 1p
+|No lograremos nada así.¶
+todos: 2s
+|No lograrás nada así.¶
+todos: 2p
+|No lograréis nada así.¶
+todos: 3s
+|No logrará nada así.¶
+todos: 3p
+|No lograrán nada así.¶
+todos: orco
+|El orco no logrará nada así.¶
+todos: elfas
+|Las elfas no lograrán nada así.¶
+
+* Tie 2
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Touch 1
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* Touch 2
+todos: 1s
+|No noto nada extraño al tacto.¶
+todos: 1p
+|No notamos nada extraño al tacto.¶
+todos: 2s
+|No notas nada extraño al tacto.¶
+todos: 2p
+|No notáis nada extraño al tacto.¶
+todos: 3s
+|No nota nada extraño al tacto.¶
+todos: 3p
+|No notan nada extraño al tacto.¶
+todos: orco
+|El orco no nota nada extraño al tacto.¶
+todos: elfas
+|Las elfas no notan nada extraño al tacto.¶
+
+* Touch 3 [pendiente]
+! en primera persona no se entiende como rechazo
+todos: 1s
+|Si creo que eso servirá de algo...¶
+! en primera persona no se entiende como rechazo
+todos: 1p
+|Si creemos que eso servirá de algo...¶
+todos: 2s
+|Si crees que eso servirá de algo...¶
+todos: 2p
+|Si creéis que eso servirá de algo...¶
+todos: 3s
+|Si cree que eso servirá de algo...¶
+todos: 3p
+|Si creen que eso servirá de algo...¶
+todos: orco
+|Si el orco cree que eso servirá de algo...¶
+todos: elfas
+|Si las elfas creen que eso servirá de algo...¶
+
+* Transfer 1 [pendiente]
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: 1s
+|Ya lo tengo.¶
+! es «tenemos»
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: 1p
+|Ya lo teneemos.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro perro yo: 2s
+|Ya lo tienes.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: 2p
+|Ya lo tenéis.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: 3s
+|Ya lo tiene.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: 3p
+|Ya lo tienen.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: orco
+|El orco ya lo tiene.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+gorro: elfas
+|Las elfas ya lo tienen.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: 1s
+|Ya las tengo.¶
+! es «tenemos»
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: 1p
+|Ya las teneemos.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: 2s
+|Ya las tienes.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: 2p
+|Ya las tenéis.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: 3s
+|Ya las tiene.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: 3p
+|Ya las tienen.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: orco
+|El orco ya las tiene.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+botas: elfas
+|Las elfas ya las tienen.¶
+! no dice lo que ocurre: el objeto sigue en las manos tras fallar el intento
+ana agua
+|Ya la tienes.¶
+
+* Turn 1
+todos: 1s
+|Castigarme así no sirve de nada.¶
+todos: 1p
+|Castigarnos así no sirve de nada.¶
+todos: 2s
+|Castigarte así no sirve de nada.¶
+todos: 2p
+|Castigaros así no sirve de nada.¶
+todos: 3 orco elfas
+|Castigarse así no sirve de nada.¶
+
+* Turn 2
+gorro perro
+|Está firmemente sujeto.¶
+botas
+|Están firmemente sujetas.¶
+ana agua
+|Está firmemente sujeta.¶
+yo
+|Estás firmemente sujeto.¶
+
+* Turn 3
+todos: 1s
+|No soy capaz.¶
+todos: 1p
+|No somos capaces.¶
+todos: 2s
+|No eres capaz.¶
+todos: 2p
+|No sois capaces.¶
+todos: 3s
+|No es capaz.¶
+todos: 3p
+|No son capaces.¶
+todos: orco
+|El orco no es capaz.¶
+todos: elfas
+|Las elfas no son capaces.¶
+
+* Turn 4
+siempre
+|No ocurre nada, aparentemente.¶
+
+* Turn 5
+siempre
+|Eso sería, como poco, maleducado.¶
+
+* Unlock 1
+gorro ana perro agua
+|No parece tener ningún tipo de cerrojo.¶
+botas
+|No parecen tener ningún tipo de cerrojo.¶
+yo
+|No pareces tener ningún tipo de cerrojo.¶
+
+* Unlock 2 [pendiente]
+gorro
+|El gorro ya tenía abierto el cerrojo.¶
+botas
+|Las botas ya tenían abierto el cerrojo.¶
+ana
+|Ana ya tenía abierto el cerrojo.¶
+perro
+|El perro ya tenía abierto el cerrojo.¶
+! empieza en minúscula
+agua
+|agua ya tenía abierto el cerrojo.¶
+yo
+|Tú ya tenías abierto el cerrojo.¶
+
+* Unlock 3 (con llave)
+gorro ana perro agua
+|No parece encajar en la cerradura.¶
+botas
+|No parecen encajar en la cerradura.¶
+yo
+|No pareces encajar en la cerradura.¶
+
+* Unlock 3 (sin llave)
+todos: 1s
+|Necesito algún tipo de llave.¶
+todos: 1p
+|Necesitamos algún tipo de llave.¶
+todos: 2s
+|Necesitas algún tipo de llave.¶
+todos: 2p
+|Necesitáis algún tipo de llave.¶
+todos: 3s orco
+|Necesita algún tipo de llave.¶
+todos: 3p elfas
+|Necesitan algún tipo de llave.¶
+
+* Unlock 4 (con llave) [pendiente]
+gorro: 1s
+|Quito el cerrojo al gorro con la llave.¶
+gorro: 1p
+|Quitamos el cerrojo al gorro con la llave.¶
+gorro: 2s
+|Quitas el cerrojo al gorro con la llave.¶
+gorro: 2p
+|Quitáis el cerrojo al gorro con la llave.¶
+gorro: 3s
+|Quita el cerrojo al gorro con la llave.¶
+gorro: 3p
+|Quitan el cerrojo al gorro con la llave.¶
+gorro: orco
+|El orco quita el cerrojo al gorro con la llave.¶
+gorro: elfas
+|Las elfas quitan el cerrojo al gorro con la llave.¶
+botas: 1s
+|Quito el cerrojo a las botas con la llave.¶
+botas: 1p
+|Quitamos el cerrojo a las botas con la llave.¶
+botas: 2s
+|Quitas el cerrojo a las botas con la llave.¶
+botas: 2p
+|Quitáis el cerrojo a las botas con la llave.¶
+botas: 3s
+|Quita el cerrojo a las botas con la llave.¶
+botas: 3p
+|Quitan el cerrojo a las botas con la llave.¶
+botas: orco
+|El orco quita el cerrojo a las botas con la llave.¶
+botas: elfas
+|Las elfas quitan el cerrojo a las botas con la llave.¶
+ana
+|Quitas el cerrojo a Ana con la llave.¶
+perro
+|Quitas el cerrojo al perro con la llave.¶
+agua
+|Quitas el cerrojo a agua con la llave.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
+yo
+|Quitas el cerrojo a ti mismo con la llave.¶
+
+* Unlock 4 (sin llave) [pendiente]
+gorro: 1s
+|Quito el cerrojo al gorro.¶
+gorro: 1p
+|Quitamos el cerrojo al gorro.¶
+gorro: 2s
+|Quitas el cerrojo al gorro.¶
+gorro: 2p
+|Quitáis el cerrojo al gorro.¶
+gorro: 3s
+|Quita el cerrojo al gorro.¶
+gorro: 3p
+|Quitan el cerrojo al gorro.¶
+gorro: orco
+|El orco quita el cerrojo al gorro.¶
+gorro: elfas
+|Las elfas quitan el cerrojo al gorro.¶
+botas: 1s
+|Quito el cerrojo a las botas.¶
+botas: 1p
+|Quitamos el cerrojo a las botas.¶
+botas: 2s
+|Quitas el cerrojo a las botas.¶
+botas: 2p
+|Quitáis el cerrojo a las botas.¶
+botas: 3s
+|Quita el cerrojo a las botas.¶
+botas: 3p
+|Quitan el cerrojo a las botas.¶
+botas: orco
+|El orco quita el cerrojo a las botas.¶
+botas: elfas
+|Las elfas quitan el cerrojo a las botas.¶
+ana
+|Quitas el cerrojo a Ana.¶
+perro
+|Quitas el cerrojo al perro.¶
+agua
+|Quitas el cerrojo a agua.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
+yo
+|Quitas el cerrojo a ti mismo.¶
+
+* VagueGo 1 [pendiente]
+todos: 1s
+|Tengo que especificar en qué dirección ir.¶
+! es «tenemos»
+todos: 1p
+|Teneemos que especificar en qué dirección ir.¶
+todos: 2s
+|Tienes que especificar en qué dirección ir.¶
+todos: 2p
+|Tenéis que especificar en qué dirección ir.¶
+todos: 3s
+|Tiene que especificar en qué dirección ir.¶
+todos: 3p
+|Tienen que especificar en qué dirección ir.¶
+todos: orco
+|El orco tiene que especificar en qué dirección ir.¶
+todos: elfas
+|Las elfas tienen que especificar en qué dirección ir.¶
+
+* Verify 1
+siempre
+|Fichero de juego verificado e intacto.¶
+
+* Verify 2
+siempre
+|El fichero de juego no parece intacto, puede estar corrompido (a menos que estés jugando con un intérprete muy primitivo que no sea capaz de realizar la comprobación).¶
+
+* Wait 1
+siempre
+|Pasa el tiempo...¶
+
+* Wake 1
+siempre
+|La cruda realidad es que esto no es un sueño.¶
+
+* WakeOther 1
+siempre
+|No parece necesario hacer eso.¶
+
+* Wave 1 [pendiente]
+gorro: 1s
+|No lo tengo.¶
+! es «tenemos»
+gorro: 1p
+|No lo teneemos.¶
+gorro perro yo: 2s
+|No lo tienes.¶
+gorro: 2p
+|No lo tenéis.¶
+gorro: 3s
+|No lo tiene.¶
+gorro: 3p
+|No lo tienen.¶
+gorro: orco
+|El orco no lo tiene.¶
+gorro: elfas
+|Las elfas no lo tienen.¶
+botas: 1s
+|No las tengo.¶
+! es «tenemos»
+botas: 1p
+|No las teneemos.¶
+botas: 2s
+|No las tienes.¶
+botas: 2p
+|No las tenéis.¶
+botas: 3s
+|No las tiene.¶
+botas: 3p
+|No las tienen.¶
+botas: orco
+|El orco no las tiene.¶
+botas: elfas
+|Las elfas no las tienen.¶
+ana agua
+|No la tienes.¶
+
+* Wave 2 (sin destino) [pendiente]
+gorro: 1sm
+|Me siento ridículo agitando el gorro.¶
+gorro: 1sf
+|Me siento ridícula agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+gorro: 1pm
+|Nos sentimos ridículo agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+gorro: 1pf
+|Nos sentimos ridícula agitando el gorro.¶
+gorro: 2sm
+|Te sientes ridículo agitando el gorro.¶
+gorro: 2sf
+|Te sientes ridícula agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+gorro: 2pm
+|Os sentís ridículo agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+gorro: 2pf
+|Os sentís ridícula agitando el gorro.¶
+gorro: 3sm
+|Se siente ridículo agitando el gorro.¶
+gorro: 3sf
+|Se siente ridícula agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+gorro: 3pm
+|Se sienten ridículo agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+gorro: 3pf
+|Se sienten ridícula agitando el gorro.¶
+gorro: orco
+|El orco se siente ridículo agitando el gorro.¶
+gorro: elfas
+|Las elfas se sienten ridículas agitando el gorro.¶
+botas: 1sm
+|Me siento ridículo agitando las botas.¶
+botas: 1sf
+|Me siento ridícula agitando las botas.¶
+! «ridículo» no concuerda con el plural
+botas: 1pm
+|Nos sentimos ridículo agitando las botas.¶
+! «ridículo» no concuerda con el plural
+botas: 1pf
+|Nos sentimos ridícula agitando las botas.¶
+botas: 2sm
+|Te sientes ridículo agitando las botas.¶
+botas: 2sf
+|Te sientes ridícula agitando las botas.¶
+! «ridículo» no concuerda con el plural
+botas: 2pm
+|Os sentís ridículo agitando las botas.¶
+! «ridículo» no concuerda con el plural
+botas: 2pf
+|Os sentís ridícula agitando las botas.¶
+botas: 3sm
+|Se siente ridículo agitando las botas.¶
+botas: 3sf
+|Se siente ridícula agitando las botas.¶
+! «ridículo» no concuerda con el plural
+botas: 3pm
+|Se sienten ridículo agitando las botas.¶
+! «ridículo» no concuerda con el plural
+botas: 3pf
+|Se sienten ridícula agitando las botas.¶
+botas: orco
+|El orco se siente ridículo agitando las botas.¶
+botas: elfas
+|Las elfas se sienten ridículas agitando las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Te sientes ridículo agitando Ana.¶
+perro
+|Te sientes ridículo agitando el perro.¶
+agua
+|Te sientes ridículo agitando agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Te sientes ridículo agitando ti mismo.¶
+
+* Wave 2 (con destino) [pendiente]
+! no nombra el segundo objeto
+gorro: 1sm
+|Me siento ridículo agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: 1sf
+|Me siento ridícula agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+gorro: 1pm
+|Nos sentimos ridículo agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+gorro: 1pf
+|Nos sentimos ridícula agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: 2sm
+|Te sientes ridículo agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: 2sf
+|Te sientes ridícula agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+gorro: 2pm
+|Os sentís ridículo agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+gorro: 2pf
+|Os sentís ridícula agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: 3sm
+|Se siente ridículo agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: 3sf
+|Se siente ridícula agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+gorro: 3pm
+|Se sienten ridículo agitando el gorro.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+gorro: 3pf
+|Se sienten ridícula agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: orco
+|El orco se siente ridículo agitando el gorro.¶
+! no nombra el segundo objeto
+gorro: elfas
+|Las elfas se sienten ridículas agitando el gorro.¶
+! no nombra el segundo objeto
+botas: 1sm
+|Me siento ridículo agitando las botas.¶
+! no nombra el segundo objeto
+botas: 1sf
+|Me siento ridícula agitando las botas.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+botas: 1pm
+|Nos sentimos ridículo agitando las botas.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+botas: 1pf
+|Nos sentimos ridícula agitando las botas.¶
+! no nombra el segundo objeto
+botas: 2sm
+|Te sientes ridículo agitando las botas.¶
+! no nombra el segundo objeto
+botas: 2sf
+|Te sientes ridícula agitando las botas.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+botas: 2pm
+|Os sentís ridículo agitando las botas.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+botas: 2pf
+|Os sentís ridícula agitando las botas.¶
+! no nombra el segundo objeto
+botas: 3sm
+|Se siente ridículo agitando las botas.¶
+! no nombra el segundo objeto
+botas: 3sf
+|Se siente ridícula agitando las botas.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+botas: 3pm
+|Se sienten ridículo agitando las botas.¶
+! «ridículo» no concuerda con el plural
+! no nombra el segundo objeto
+botas: 3pf
+|Se sienten ridícula agitando las botas.¶
+! no nombra el segundo objeto
+botas: orco
+|El orco se siente ridículo agitando las botas.¶
+! no nombra el segundo objeto
+botas: elfas
+|Las elfas se sienten ridículas agitando las botas.¶
+! falta la «a» ante el nombre de una persona
+! no nombra el segundo objeto
+ana
+|Te sientes ridículo agitando Ana.¶
+! no nombra el segundo objeto
+perro
+|Te sientes ridículo agitando el perro.¶
+! no nombra el segundo objeto
+agua
+|Te sientes ridículo agitando agua.¶
+! «ti mismo» solo va detrás de una preposición
+! no nombra el segundo objeto
+yo
+|Te sientes ridículo agitando ti mismo.¶
+
+* Wave 3
+todos: 1s
+|Decido que no es tan buena idea.¶
+todos: 1p
+|Decidimos que no es tan buena idea.¶
+todos: 2s
+|Decides que no es tan buena idea.¶
+todos: 2p
+|Decidís que no es tan buena idea.¶
+todos: 3s
+|Decide que no es tan buena idea.¶
+todos: 3p
+|Deciden que no es tan buena idea.¶
+todos: orco
+|El orco decide que no es tan buena idea.¶
+todos: elfas
+|Las elfas deciden que no es tan buena idea.¶
+
+* WaveHands 1 [pendiente]
+todos: 1sm
+|Me veo ridículo gesticulando así.¶
+todos: 1sf
+|Me veo ridícula gesticulando así.¶
+! «ridículo» no concuerda con el plural
+todos: 1pm
+|Nos vemos ridículo gesticulando así.¶
+! «ridículo» no concuerda con el plural
+todos: 1pf
+|Nos vemos ridícula gesticulando así.¶
+todos: 2sm
+|Te ves ridículo gesticulando así.¶
+todos: 2sf
+|Te ves ridícula gesticulando así.¶
+! es «veis», sin tilde
+! «ridículo» no concuerda con el plural
+todos: 2pm
+|Os véis ridículo gesticulando así.¶
+! es «veis», sin tilde
+! «ridículo» no concuerda con el plural
+todos: 2pf
+|Os véis ridícula gesticulando así.¶
+todos: 3sm
+|Se ve ridículo gesticulando así.¶
+todos: 3sf
+|Se ve ridícula gesticulando así.¶
+! «ridículo» no concuerda con el plural
+todos: 3pm
+|Se ven ridículo gesticulando así.¶
+! «ridículo» no concuerda con el plural
+todos: 3pf
+|Se ven ridícula gesticulando así.¶
+todos: orco
+|El orco se ve ridículo gesticulando así.¶
+todos: elfas
+|Las elfas se ven ridículas gesticulando así.¶
+
+* WaveHands 2 [pendiente]
+! no nombra a la persona a la que se saluda
+todos: 1sm
+|Me veo ridículo gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: 1sf
+|Me veo ridícula gesticulando así.¶
+! «ridículo» no concuerda con el plural
+! no nombra a la persona a la que se saluda
+todos: 1pm
+|Nos vemos ridículo gesticulando así.¶
+! «ridículo» no concuerda con el plural
+! no nombra a la persona a la que se saluda
+todos: 1pf
+|Nos vemos ridícula gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: 2sm
+|Te ves ridículo gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: 2sf
+|Te ves ridícula gesticulando así.¶
+! es «veis», sin tilde
+! «ridículo» no concuerda con el plural
+! no nombra a la persona a la que se saluda
+todos: 2pm
+|Os véis ridículo gesticulando así.¶
+! es «veis», sin tilde
+! «ridículo» no concuerda con el plural
+! no nombra a la persona a la que se saluda
+todos: 2pf
+|Os véis ridícula gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: 3sm
+|Se ve ridículo gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: 3sf
+|Se ve ridícula gesticulando así.¶
+! «ridículo» no concuerda con el plural
+! no nombra a la persona a la que se saluda
+todos: 3pm
+|Se ven ridículo gesticulando así.¶
+! «ridículo» no concuerda con el plural
+! no nombra a la persona a la que se saluda
+todos: 3pf
+|Se ven ridícula gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: orco
+|El orco se ve ridículo gesticulando así.¶
+! no nombra a la persona a la que se saluda
+todos: elfas
+|Las elfas se ven ridículas gesticulando así.¶
+
+* Wear 1
+todos: 1s
+|¡No puedo ponerme eso!¶
+todos: 1p
+|¡No podemos ponernos eso!¶
+todos: 2s
+|¡No puedes ponerte eso!¶
+todos: 2p
+|¡No podéis poneros eso!¶
+todos: 3s
+|¡No puede ponerse eso!¶
+todos: 3p
+|¡No pueden ponerse eso!¶
+todos: orco
+|¡El orco no puede ponerse eso!¶
+todos: elfas
+|¡Las elfas no pueden ponerse eso!¶
+
+* Wear 2 [pendiente]
+gorro: 1s
+|No lo tengo.¶
+! es «tenemos»
+gorro: 1p
+|No lo teneemos.¶
+gorro perro yo: 2s
+|No lo tienes.¶
+gorro: 2p
+|No lo tenéis.¶
+gorro: 3s
+|No lo tiene.¶
+gorro: 3p
+|No lo tienen.¶
+gorro: orco
+|El orco no lo tiene.¶
+gorro: elfas
+|Las elfas no lo tienen.¶
+botas: 1s
+|No las tengo.¶
+! es «tenemos»
+botas: 1p
+|No las teneemos.¶
+botas: 2s
+|No las tienes.¶
+botas: 2p
+|No las tenéis.¶
+botas: 3s
+|No las tiene.¶
+botas: 3p
+|No las tienen.¶
+botas: orco
+|El orco no las tiene.¶
+botas: elfas
+|Las elfas no las tienen.¶
+ana agua
+|No la tienes.¶
+
+* Wear 3 [pendiente]
+! sobra el punto tras la exclamación
+gorro: 1s
+|¡Ya lo llevo puesto!.¶
+! sobra el punto tras la exclamación
+gorro: 1p
+|¡Ya lo llevamos puesto!.¶
+! sobra el punto tras la exclamación
+gorro perro yo: 2s
+|¡Ya lo llevas puesto!.¶
+! sobra el punto tras la exclamación
+gorro: 2p
+|¡Ya lo lleváis puesto!.¶
+! sobra el punto tras la exclamación
+gorro: 3s
+|¡Ya lo lleva puesto!.¶
+! sobra el punto tras la exclamación
+gorro: 3p
+|¡Ya lo llevan puesto!.¶
+! sobra el punto tras la exclamación
+gorro: orco
+|¡Ya el orco lo lleva puesto!.¶
+! sobra el punto tras la exclamación
+gorro: elfas
+|¡Ya las elfas lo llevan puesto!.¶
+! sobra el punto tras la exclamación
+botas: 1s
+|¡Ya las llevo puestas!.¶
+! sobra el punto tras la exclamación
+botas: 1p
+|¡Ya las llevamos puestas!.¶
+! sobra el punto tras la exclamación
+botas: 2s
+|¡Ya las llevas puestas!.¶
+! sobra el punto tras la exclamación
+botas: 2p
+|¡Ya las lleváis puestas!.¶
+! sobra el punto tras la exclamación
+botas: 3s
+|¡Ya las lleva puestas!.¶
+! sobra el punto tras la exclamación
+botas: 3p
+|¡Ya las llevan puestas!.¶
+! sobra el punto tras la exclamación
+botas: orco
+|¡Ya el orco las lleva puestas!.¶
+! sobra el punto tras la exclamación
+botas: elfas
+|¡Ya las elfas las llevan puestas!.¶
+! sobra el punto tras la exclamación
+ana agua
+|¡Ya la llevas puesta!.¶
+
+* Wear 4 [pendiente]
+gorro: 1s
+|Me pongo el gorro.¶
+gorro: 1p
+|Nos ponemos el gorro.¶
+gorro: 2s
+|Te pones el gorro.¶
+gorro: 2p
+|Os ponéis el gorro.¶
+gorro: 3s
+|Se pone el gorro.¶
+gorro: 3p
+|Se ponen el gorro.¶
+gorro: orco
+|El orco se pone el gorro.¶
+gorro: elfas
+|Las elfas se ponen el gorro.¶
+botas: 1s
+|Me pongo las botas.¶
+botas: 1p
+|Nos ponemos las botas.¶
+botas: 2s
+|Te pones las botas.¶
+botas: 2p
+|Os ponéis las botas.¶
+botas: 3s
+|Se pone las botas.¶
+botas: 3p
+|Se ponen las botas.¶
+botas: orco
+|El orco se pone las botas.¶
+botas: elfas
+|Las elfas se ponen las botas.¶
+! falta la «a» ante el nombre de una persona
+ana
+|Te pones Ana.¶
+perro
+|Te pones el perro.¶
+agua
+|Te pones agua.¶
+! «ti mismo» solo va detrás de una preposición
+yo
+|Te pones ti mismo.¶
+
+* Wear 5 (en un recipiente) [pendiente]
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1s
+|Tengo que coger primero el gorro de dentro de el cofre antes de poder ponerme el gorro.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1p
+|Teneemos que coger primero el gorro de dentro de el cofre antes de poder ponernos el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2s
+|Tienes que coger primero el gorro de dentro de el cofre antes de poder ponerte el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2p
+|Tenéis que coger primero el gorro de dentro de el cofre antes de poder poneros el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3s
+|Tiene que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3p
+|Tienen que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: orco
+|El orco tiene que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: elfas
+|Las elfas tienen que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1s
+|Tengo que coger primero las botas de dentro de el cofre antes de poder ponerme las botas.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1p
+|Teneemos que coger primero las botas de dentro de el cofre antes de poder ponernos las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2s
+|Tienes que coger primero las botas de dentro de el cofre antes de poder ponerte las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2p
+|Tenéis que coger primero las botas de dentro de el cofre antes de poder poneros las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3s
+|Tiene que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3p
+|Tienen que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: orco
+|El orco tiene que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: elfas
+|Las elfas tienen que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+! falta la «a» ante el nombre de una persona
+ana
+|Tienes que coger primero a Ana de dentro de el cofre antes de poder ponerte Ana.|
+! «de el» se contrae en «del»
+! no termina la línea
+perro
+|Tienes que coger primero al perro de dentro de el cofre antes de poder ponerte el perro.|
+! «de el» se contrae en «del»
+! no termina la línea
+agua
+|Tienes que coger primero agua de dentro de el cofre antes de poder ponerte agua.|
+! «de el» se contrae en «del»
+! no termina la línea
+! «ti mismo» solo va detrás de una preposición
+yo
+|Tienes que coger primero a ti mismo de dentro de el cofre antes de poder ponerte ti mismo.|
+
+* Wear 5 (en un soporte) [pendiente]
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1s
+|Tengo que coger primero el gorro de encima de el estante antes de poder ponerme el gorro.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 1p
+|Teneemos que coger primero el gorro de encima de el estante antes de poder ponernos el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2s
+|Tienes que coger primero el gorro de encima de el estante antes de poder ponerte el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 2p
+|Tenéis que coger primero el gorro de encima de el estante antes de poder poneros el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3s
+|Tiene que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: 3p
+|Tienen que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: orco
+|El orco tiene que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+gorro: elfas
+|Las elfas tienen que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1s
+|Tengo que coger primero las botas de encima de el estante antes de poder ponerme las botas.|
+! es «tenemos»
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 1p
+|Teneemos que coger primero las botas de encima de el estante antes de poder ponernos las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2s
+|Tienes que coger primero las botas de encima de el estante antes de poder ponerte las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 2p
+|Tenéis que coger primero las botas de encima de el estante antes de poder poneros las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3s
+|Tiene que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: 3p
+|Tienen que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: orco
+|El orco tiene que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+botas: elfas
+|Las elfas tienen que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
+! «de el» se contrae en «del»
+! no termina la línea
+! falta la «a» ante el nombre de una persona
+ana
+|Tienes que coger primero a Ana de encima de el estante antes de poder ponerte Ana.|
+! «de el» se contrae en «del»
+! no termina la línea
+perro
+|Tienes que coger primero al perro de encima de el estante antes de poder ponerte el perro.|
+! «de el» se contrae en «del»
+! no termina la línea
+agua
+|Tienes que coger primero agua de encima de el estante antes de poder ponerte agua.|
+! «de el» se contrae en «del»
+! no termina la línea
+! «ti mismo» solo va detrás de una preposición
+yo
+|Tienes que coger primero a ti mismo de encima de el estante antes de poder ponerte ti mismo.|
+
+* Yes 1 [pendiente]
+! «solo» se escribe sin tilde
+siempre
+|Sólo era una pregunta retórica.¶
