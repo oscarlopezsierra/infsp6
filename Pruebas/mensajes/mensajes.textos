@@ -41,19 +41,14 @@ todos: 3p elfas
 |Con esa peligrosa acción no lograrían nada.¶
 
 * Burn 2 [pendiente]
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 1s 3s orco
 |Con esa peligrosa acción no lograría nada.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 1p
 |Con esa peligrosa acción no lograríamos nada.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 2s
 |Con esa peligrosa acción no lograrías nada.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 2p
 |Con esa peligrosa acción no lograríais nada.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 3p elfas
 |Con esa peligrosa acción no lograrían nada.¶
 
@@ -74,19 +69,14 @@ todos: 3p elfas
 |No creo que vayan a lograr nada así.¶
 
 * Climb 2 [pendiente]
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 1s 3s orco
 |No creo que vaya a lograr nada así.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 1p
 |No creo que vayamos a lograr nada así.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 2s
 |No creo que vayas a lograr nada así.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 2p
 |No creo que vayáis a lograr nada así.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 todos: 3p elfas
 |No creo que vayan a lograr nada así.¶
 
@@ -137,7 +127,7 @@ botas: orco
 |El orco cierra las botas.¶
 botas: elfas
 |Las elfas cierran las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Cierras Ana.¶
 perro
@@ -173,7 +163,7 @@ botas: 3s orco
 |(primero cierra las botas)¶
 botas: 3p elfas
 |(primero cierran las botas)¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |(primero cierras Ana)¶
 perro
@@ -324,43 +314,30 @@ ana agua
 |Cortándola no lograrás gran cosa.¶
 
 * Cut 2 [pendiente]
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 gorro: 1s
 |Cortándolo no lograré gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 gorro: 1p
 |Cortándolo no lograremos gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 gorro perro yo: 2s
 |Cortándolo no lograrás gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 gorro: 2p
 |Cortándolo no lograréis gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 gorro: 3s orco
 |Cortándolo no logrará gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 gorro: 3p elfas
 |Cortándolo no lograrán gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 botas: 1s
 |Cortándolas no lograré gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 botas: 1p
 |Cortándolas no lograremos gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 botas: 2s
 |Cortándolas no lograrás gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 botas: 2p
 |Cortándolas no lograréis gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 botas: 3s orco
 |Cortándolas no logrará gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 botas: 3p elfas
 |Cortándolas no lograrán gran cosa.¶
-? se usa con seres animados; la biblioteca inglesa no da el mismo texto que con las cosas
 ana agua
 |Cortándola no lograrás gran cosa.¶
 
@@ -419,7 +396,7 @@ botas: orco
 |El orco se quita las botas.¶
 botas: elfas
 |Las elfas se quitan las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Te quitas Ana.¶
 perro
@@ -455,7 +432,7 @@ botas: 3s orco
 |(primero se quita las botas)¶
 botas: 3p elfas
 |(primero se quitan las botas)¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |(primero te quitas Ana)¶
 perro
@@ -501,7 +478,7 @@ botas: orco
 |El orco tiene que quitarse primero las botas.¶
 botas: elfas
 |Las elfas tienen que quitarse primero las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Tienes que quitarte primero Ana.¶
 perro
@@ -530,7 +507,7 @@ ana
 perro
 |El perro ya está ahí.|
 ! no termina la línea
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua ya está ahí.|
 ! no termina la línea
@@ -750,7 +727,7 @@ botas: orco
 |El orco se come las botas.¶
 botas: elfas
 |Las elfas se comen las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Te comes Ana. No está mal.¶
 perro
@@ -770,7 +747,7 @@ ana
 |Ana no puede tener cosas dentro.¶
 perro
 |El perro no puede tener cosas dentro.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua no puede tener cosas dentro.¶
 yo
@@ -785,7 +762,7 @@ ana
 |Ana está cerrada.¶
 perro
 |El perro está cerrado.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua está cerrada.¶
 yo
@@ -800,7 +777,7 @@ ana
 |Ana ya está vacía.¶
 perro
 |El perro ya está vacío.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua ya está vacía.¶
 yo
@@ -1415,7 +1392,7 @@ ana
 |Ana está apagada.¶
 perro
 |El perro está apagado.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua está apagada.¶
 yo
@@ -1430,7 +1407,7 @@ ana
 |Ana está encendida.¶
 perro
 |El perro está encendido.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua está encendida.¶
 yo
@@ -1720,7 +1697,6 @@ botas: orco
 botas: elfas
 |Pero es que las elfas no están encima de  las botas.¶
 ! sobra un espacio tras «de»
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |Pero es que no estás encima de  Ana.¶
 ! «de el» se contrae en «del»
@@ -1898,43 +1874,43 @@ ana agua
 |No puedes llenarla.¶
 
 * Fill 2 [pendiente]
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 1s
 |No puedo llenarlo.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 1p
 |No podemos llenarlo.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro perro yo: 2s
 |No puedes llenarlo.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 2p
 |No podéis llenarlo.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 3s orco
 |No puede llenarlo.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 3p elfas
 |No pueden llenarlo.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 1s
 |No puedo llenarlas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 1p
 |No podemos llenarlas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 2s
 |No puedes llenarlas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 2p
 |No podéis llenarlas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 3s orco
 |No puede llenarlas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 3p elfas
 |No pueden llenarlas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 ana agua
 |No puedes llenarla.¶
 
@@ -2041,7 +2017,7 @@ botas: orco
 |El orco no tiene las botas.¶
 botas: elfas
 |Las elfas no tienen las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |No tienes Ana.¶
 perro
@@ -2091,7 +2067,7 @@ botas: orco
 |El orco manosea las botas un ratito, pero no consigue gran cosa.¶
 botas: elfas
 |Las elfas manosean las botas un ratito, pero no consiguen gran cosa.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Manoseas Ana un ratito, pero no consigues gran cosa.¶
 perro
@@ -2111,7 +2087,7 @@ ana
 |Ana no parece interesada.¶
 perro
 |El perro no parece interesado.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua no parece interesada.¶
 yo
@@ -2549,7 +2525,7 @@ ana
 |Ana está cerrada.¶
 perro
 |El perro está cerrado.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua está cerrada.¶
 yo
@@ -2624,7 +2600,7 @@ botas: orco
 |El orco mete las botas dentro del cofre.¶
 botas: elfas
 |Las elfas meten las botas dentro del cofre.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Metes Ana dentro del cofre.¶
 perro
@@ -3050,7 +3026,7 @@ ana
 |Ana ya tiene echado el cerrojo.¶
 perro
 |El perro ya tiene echado el cerrojo.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua ya tiene echado el cerrojo.¶
 yo
@@ -3097,7 +3073,7 @@ botas: orco
 |El orco primero tendrá que cerrar las botas.¶
 botas: elfas
 |Las elfas primero tendrán que cerrar las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Primero tendrás que cerrar Ana.¶
 perro
@@ -3163,7 +3139,7 @@ botas: orco
 |El orco cierra las botas con la llave.¶
 botas: elfas
 |Las elfas cierran las botas con la llave.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Cierras Ana con la llave.¶
 perro
@@ -3221,7 +3197,6 @@ gorro
 | (sobre el gorro)|
 botas
 | (sobre las botas)|
-? ¿falta la «a» ante el nombre de una persona?
 ana
 | (sobre Ana)|
 perro
@@ -3237,7 +3212,6 @@ gorro
 | (en el gorro)|
 botas
 | (en las botas)|
-? ¿falta la «a» ante el nombre de una persona?
 ana
 | (en Ana)|
 perro
@@ -3249,7 +3223,6 @@ yo
 | (en ti mismo)|
 
 * Look 3 [pendiente]
-? sale el nombre interno del objeto
 siempre
 | (como (self object))|
 
@@ -3290,7 +3263,6 @@ botas: 3s
 botas: 3p
 |¶
 |Sobre las botas ven un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |¶
 |Sobre Ana ves un dado.¶
@@ -3342,7 +3314,6 @@ botas: 3s
 botas: 3p
 |¶
 |Sobre las botas ven unas cartas y un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |¶
 |Sobre Ana ves unas cartas y un dado.¶
@@ -3394,7 +3365,6 @@ botas: 3s orco
 botas: 3p elfas
 |¶
 |En las botas pueden ver también un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |¶
 |En Ana puedes ver también un dado.¶
@@ -3446,7 +3416,6 @@ botas: 3s orco
 botas: 3p elfas
 |¶
 |Sobre las botas pueden ver también un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |¶
 |Sobre Ana puedes ver también un dado.¶
@@ -3524,7 +3493,6 @@ botas: 3s orco
 botas: 3p elfas
 |¶
 |En las botas pueden ver un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |¶
 |En Ana puedes ver un dado.¶
@@ -3576,7 +3544,6 @@ botas: 3s orco
 botas: 3p elfas
 |¶
 |Sobre las botas pueden ver un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |¶
 |Sobre Ana puedes ver un dado.¶
@@ -3703,7 +3670,7 @@ siempre
 |[Tu intérprete no puede "deshacer" acciones, ¡lo siento!]¶
 
 * Miscellany 7 [pendiente]
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 siempre
 |"deshacer" falló. [No todos los intérpretes lo tienen.]¶
 @ Glulx: la biblioteca inglesa también da un texto propio en Glulx
@@ -3766,7 +3733,7 @@ siempre
 
 * Miscellany 16 [pendiente]
 ! «solo» se escribe sin tilde
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 siempre
 |"eepa" sólo puede corregir una palabra.¶
 
@@ -3797,12 +3764,10 @@ siempre
 |No hay comando que repetir.¶
 
 * Miscellany 22 [pendiente]
-? no cambia con la voz; ¿se dirige a quien juega o al personaje?
 siempre
 |No puedes empezar la frase con una coma.¶
 
 * Miscellany 23 [pendiente]
-? no cambia con la voz; ¿se dirige a quien juega o al personaje?
 siempre
 |Parece que quieres hablar con alguien, pero no veo con quién.¶
 
@@ -3908,7 +3873,6 @@ todos: 3p elfas
 |No ven eso que dices.¶
 
 * Miscellany 31 [pendiente]
-? no cambia con la voz; ¿se dirige a quien juega o al personaje?
 siempre
 |¡Pareces haber dicho muy poca cosa!¶
 
@@ -4023,7 +3987,7 @@ siempre
 gorro perro yo
 |Aquí sólo hay uno disponible.¶
 ! «solo» se escribe sin tilde
-? «disponible» no concuerda, y tampoco hay uno solo
+! «disponible» no concuerda, y tampoco hay uno solo
 botas
 |Aquí sólo hay unas disponible.¶
 ! «solo» se escribe sin tilde
@@ -4134,7 +4098,7 @@ botas: orco
 ! el verbo no concuerda con el plural
 botas: elfas
 |¿A quién tiene que dar las botas las elfas?¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |¿A quién quieres dar Ana?¶
 perro
@@ -4171,7 +4135,7 @@ botas: orco
 ! el verbo no concuerda con el plural
 botas: elfas
 |¿Dónde tiene que meter las botas las elfas?¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |¿Dónde quieres meter Ana?¶
 perro
@@ -4538,7 +4502,7 @@ botas: orco
 botas: elfas
 |Las elfas abren las botas, descubriendo nada.¶
 ! falta la negación: «sin descubrir nada»
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Abres Ana, descubriendo nada.¶
 ! falta la negación: «sin descubrir nada»
@@ -4585,7 +4549,7 @@ botas: orco
 |El orco abre las botas, descubriendo un dado.¶
 botas: elfas
 |Las elfas abren las botas, descubriendo un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Abres Ana, descubriendo un dado.¶
 perro
@@ -4629,7 +4593,7 @@ botas: orco
 |El orco abre las botas, descubriendo unas cartas y un dado.¶
 botas: elfas
 |Las elfas abren las botas, descubriendo unas cartas y un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Abres Ana, descubriendo unas cartas y un dado.¶
 perro
@@ -4673,7 +4637,7 @@ botas: orco
 |El orco abre las botas.¶
 botas: elfas
 |Las elfas abren las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Abres Ana.¶
 perro
@@ -4709,7 +4673,7 @@ botas: 3s orco
 |(primero abre las botas)¶
 botas: 3p elfas
 |(primero abren las botas)¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |(primero abres Ana)¶
 perro
@@ -4729,7 +4693,7 @@ ana
 |Ana tiene mejores cosas que hacer.¶
 perro
 |El perro tiene mejores cosas que hacer.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua tiene mejores cosas que hacer.¶
 yo
@@ -5154,7 +5118,7 @@ botas: orco
 |El orco coloca las botas sobre el estante.¶
 botas: elfas
 |Las elfas colocan las botas sobre el estante.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Colocas Ana sobre el estante.¶
 perro
@@ -5178,7 +5142,6 @@ gorro
 |Por desgracia el gorro está cerrado.¶
 botas
 |Por desgracia las botas están cerradas.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |Por desgracia Ana está cerrada.¶
 perro
@@ -5498,7 +5461,6 @@ botas: 3s
 |Sobre las botas ve un dado.¶
 botas: 3p
 |Sobre las botas ven un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |Sobre Ana ves un dado.¶
 perro
@@ -5534,7 +5496,6 @@ botas: 3s
 |Sobre las botas ve unas cartas y un dado.¶
 botas: 3p
 |Sobre las botas ven unas cartas y un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |Sobre Ana ves unas cartas y un dado.¶
 perro
@@ -5618,7 +5579,7 @@ ana
 |Ana está vacía.¶
 perro
 |El perro está vacío.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua está vacía.¶
 yo
@@ -5649,7 +5610,6 @@ botas: 3s
 |En las botas ve un dado.¶
 botas: 3p
 |En las botas ven un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |En Ana ves un dado.¶
 perro
@@ -5685,7 +5645,6 @@ botas: 3s
 |En las botas ve unas cartas y un dado.¶
 botas: 3p
 |En las botas ven unas cartas y un dado.¶
-? ¿falta la «a» ante el nombre de una persona?
 ana
 |En Ana ves unas cartas y un dado.¶
 perro
@@ -5753,7 +5712,7 @@ botas: orco
 |El orco no tiene las botas.¶
 botas: elfas
 |Las elfas no tienen las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |No tienes Ana.¶
 perro
@@ -5773,7 +5732,7 @@ ana
 |Ana no muestra interés.¶
 perro
 |El perro no muestra interés.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua no muestra interés.¶
 yo
@@ -5974,7 +5933,7 @@ botas: orco
 |El orco apaga las botas.¶
 botas: elfas
 |Las elfas apagan las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Apagas Ana.¶
 perro
@@ -6036,7 +5995,7 @@ botas: orco
 |El orco enciende las botas.¶
 botas: elfas
 |Las elfas encienden las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Enciendes Ana.¶
 perro
@@ -6239,7 +6198,7 @@ botas: orco
 |El orco ya tiene las botas.¶
 botas: elfas
 |Las elfas ya tienen las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Ya tienes Ana.¶
 perro
@@ -6283,7 +6242,7 @@ ana
 |Ana no está abierta.¶
 perro
 |El perro no está abierto.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua no está abierta.¶
 yo
@@ -6317,7 +6276,7 @@ ana
 |Ana está fija en el sitio.¶
 perro
 |El perro está fijo en el sitio.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua está fija en el sitio.¶
 ! el verbo no concuerda con «tú»
@@ -6367,7 +6326,7 @@ botas: 3s orco
 |(coloca las botas en la mochila para hacer sitio)¶
 botas: 3p elfas
 |(colocan las botas en la mochila para hacer sitio)¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |(colocas Ana en la mochila para hacer sitio)¶
 perro
@@ -6704,7 +6663,7 @@ ana
 |Ana ya tenía abierto el cerrojo.¶
 perro
 |El perro ya tenía abierto el cerrojo.¶
-? ¿tendría que empezar en mayúscula?
+! empieza en minúscula
 agua
 |agua ya tenía abierto el cerrojo.¶
 yo
@@ -6962,7 +6921,7 @@ botas: orco
 |El orco se siente ridículo agitando las botas.¶
 botas: elfas
 |Las elfas se sienten ridículas agitando las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Te sientes ridículo agitando Ana.¶
 perro
@@ -6974,114 +6933,114 @@ yo
 |Te sientes ridículo agitando ti mismo.¶
 
 * Wave 2 (con destino) [pendiente]
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 1sm
 |Me siento ridículo agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 1sf
 |Me siento ridícula agitando el gorro.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 1pm
 |Nos sentimos ridículo agitando el gorro.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 1pf
 |Nos sentimos ridícula agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 2sm
 |Te sientes ridículo agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 2sf
 |Te sientes ridícula agitando el gorro.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 2pm
 |Os sentís ridículo agitando el gorro.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 2pf
 |Os sentís ridícula agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 3sm
 |Se siente ridículo agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 3sf
 |Se siente ridícula agitando el gorro.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 3pm
 |Se sienten ridículo agitando el gorro.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: 3pf
 |Se sienten ridícula agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: orco
 |El orco se siente ridículo agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 gorro: elfas
 |Las elfas se sienten ridículas agitando el gorro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 1sm
 |Me siento ridículo agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 1sf
 |Me siento ridícula agitando las botas.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 1pm
 |Nos sentimos ridículo agitando las botas.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 1pf
 |Nos sentimos ridícula agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 2sm
 |Te sientes ridículo agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 2sf
 |Te sientes ridícula agitando las botas.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 2pm
 |Os sentís ridículo agitando las botas.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 2pf
 |Os sentís ridícula agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 3sm
 |Se siente ridículo agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 3sf
 |Se siente ridícula agitando las botas.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 3pm
 |Se sienten ridículo agitando las botas.¶
 ! «ridículo» no concuerda con el plural
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: 3pf
 |Se sienten ridícula agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: orco
 |El orco se siente ridículo agitando las botas.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 botas: elfas
 |Las elfas se sienten ridículas agitando las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
-? no nombra el segundo objeto
+! falta la «a» ante el nombre de una persona
+! no nombra el segundo objeto
 ana
 |Te sientes ridículo agitando Ana.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 perro
 |Te sientes ridículo agitando el perro.¶
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 agua
 |Te sientes ridículo agitando agua.¶
 ! «ti mismo» solo va detrás de una preposición
-? no nombra el segundo objeto
+! no nombra el segundo objeto
 yo
 |Te sientes ridículo agitando ti mismo.¶
 
@@ -7142,54 +7101,54 @@ todos: elfas
 |Las elfas se ven ridículas gesticulando así.¶
 
 * WaveHands 2 [pendiente]
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 1sm
 |Me veo ridículo gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 1sf
 |Me veo ridícula gesticulando así.¶
 ! «ridículo» no concuerda con el plural
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 1pm
 |Nos vemos ridículo gesticulando así.¶
 ! «ridículo» no concuerda con el plural
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 1pf
 |Nos vemos ridícula gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 2sm
 |Te ves ridículo gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 2sf
 |Te ves ridícula gesticulando así.¶
 ! es «veis», sin tilde
 ! «ridículo» no concuerda con el plural
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 2pm
 |Os véis ridículo gesticulando así.¶
 ! es «veis», sin tilde
 ! «ridículo» no concuerda con el plural
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 2pf
 |Os véis ridícula gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 3sm
 |Se ve ridículo gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 3sf
 |Se ve ridícula gesticulando así.¶
 ! «ridículo» no concuerda con el plural
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 3pm
 |Se ven ridículo gesticulando así.¶
 ! «ridículo» no concuerda con el plural
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: 3pf
 |Se ven ridícula gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: orco
 |El orco se ve ridículo gesticulando así.¶
-? no nombra a la persona a la que se saluda
+! no nombra a la persona a la que se saluda
 todos: elfas
 |Las elfas se ven ridículas gesticulando así.¶
 
@@ -7335,7 +7294,7 @@ botas: orco
 |El orco se pone las botas.¶
 botas: elfas
 |Las elfas se ponen las botas.¶
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Te pones Ana.¶
 perro
@@ -7415,7 +7374,7 @@ botas: elfas
 |Las elfas tienen que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Tienes que coger primero a Ana de dentro de el cofre antes de poder ponerte Ana.|
 ! «de el» se contrae en «del»
@@ -7501,7 +7460,7 @@ botas: elfas
 |Las elfas tienen que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
-? ¿falta la «a» ante el nombre de una persona?
+! falta la «a» ante el nombre de una persona
 ana
 |Tienes que coger primero a Ana de encima de el estante antes de poder ponerte Ana.|
 ! «de el» se contrae en «del»
