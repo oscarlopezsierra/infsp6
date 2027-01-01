@@ -1,0 +1,337 @@
+!% -Cu
+!% +language_name=Spanish
+! Imprime todos los mensajes numerados de la biblioteca con cada objeto y cada
+! voz. ../textos.py escribe "pares.h" con la lista, sacada de la biblioteca
+! inglesa, da una orden «zm» por voz y compara los textos con mensajes.textos.
+!
+! Un mensaje nuevo no necesita nada aquí, salvo que dependa de algo más que de sus
+! argumentos: entonces se prepara en Situa.
+
+Constant Story "Mensajes";
+Constant Headline "^Todos los mensajes numerados^";
+Constant MAX_SCORE = 10;
+! Para que el menú del final de la partida ofrezca todas las opciones.
+Constant DEATH_MENTION_UNDO;
+Constant TASKS_PROVIDED = 0;
+Constant AMUSING_PROVIDED = 0;
+Constant NUMBER_TASKS = 1;
+Constant SACK_OBJECT = mochila;
+
+! Sustituye los datos de la versión, que no son un mensaje y cambian con el formato.
+[ LanguageVersionSub; print "^(datos de la versión)^"; ];
+
+Include "Parser";
+Include "Verblib";
+Include "SpanishG";
+Include "pares";  ! Array pares table: acción, número y nombre de cada mensaje
+
+Object cocina "Cocina"
+  with description "Una cocina.",
+  has light female;
+
+! Objetos con los que se prueban los mensajes. El sexto es el protagonista.
+
+Object gorro "gorro" cocina with name 'gorro', has clothing;
+Object botas "botas" cocina with name 'botas', has clothing female pluralname;
+Object ana "Ana" cocina with name 'ana', has animate female proper;
+Object perro "perro" cocina with name 'perro', has animate;
+Object agua "agua" cocina  ! sin artículo
+  with name 'agua', articles 0 0 0,
+  has female;
+
+Array objetos --> gorro botas ana perro agua selfobj;
+Array nombres --> "gorro" "botas" "ana" "perro" "agua" "yo";
+
+! Los mismos nombres que los dos primeros, pero con cerradura.
+Object gorro_con_llave "gorro" with with_key llave;
+Object botas_con_llave "botas" with with_key llave, has female pluralname;
+
+! Los que actúan en lugar del protagonista.
+Object orco "orco" cocina with name 'orco', has animate;
+Object elfas "elfas" cocina with name 'elfas', has animate female pluralname;
+
+! Lo que acompaña a los mensajes que nombran algo más.
+Object cofre "cofre" cocina with name 'cofre', has container open;
+Object estante "estante" cocina with name 'estante', has supporter;
+Object llave "llave" cocina with name 'llave', has female;
+Object mochila "mochila" cocina with name 'mochila', has container open female;
+Object almacen "almacén";
+Object dado "dado" almacen with name 'dado', has workflag;
+Object cartas "cartas" almacen with name 'cartas', has female pluralname workflag;
+
+! --- Situaciones -----------------------------------------------------------
+
+Global x1;
+Global x2;
+Global hay_mas;    ! el mensaje tiene otra situación después de esta
+Global imposible;  ! el mensaje no se da en esta situación
+
+[ Restablece o;
+    x1 = o; x2 = cofre;
+    noun = o; second = cofre;
+    hay_mas = false; imposible = false;
+    verb_word = 'coge'; action_to_be = ##Take;
+    pcount = 1; pattern-->1 = PATTERN_NULL;
+    multiple_object-->0 = 0; multiple_object-->1 = 0;
+    score = 3; turns = 5; deadflag = 0; undo_flag = 2;
+    location = cocina;
+    if (o == gorro or botas or agua) give o ~animate;
+    give o ~supporter ~container ~on;
+    move dado to almacen; move cartas to almacen;
+    move o to cocina;
+];
+
+! Dan el nombre de la situación número v de un mensaje.
+
+[ Recipiente o v;
+    if (v == 0) { hay_mas = true; give o container; return "recipiente"; }
+    give o supporter; return "soporte";
+];
+
+[ Contenido o v;
+    move dado to o;
+    if (v == 0) { hay_mas = true; return "un objeto"; }
+    move cartas to o; return "varios objetos";
+];
+
+[ EnRecipiente v;  ! el segundo objeto
+    if (v == 0) { hay_mas = true; return "en un recipiente"; }
+    x2 = estante; return "en un soporte";
+];
+
+! El mensaje cambia con un ser animado, y los objetos de todas las voces no lo son.
+[ Animado o v;
+    if (v == 0) { hay_mas = true; return "objeto"; }
+    if (o has animate) imposible = true;
+    give o animate; return "objeto animado";
+];
+
+[ ConLlave o v;
+    if (v == 0) { hay_mas = true; second = o; return "con llave"; }
+    x1 = 0; second = 0; return "sin llave";
+];
+
+[ SeTermina v;
+    if (v == 0) { hay_mas = true; return "durante la partida"; }
+    deadflag = 1; return "al terminar";
+];
+
+[ Candidato i o;
+    match_list-->i = o; match_classes-->i = i + 1; match_scores-->i = 1;
+    number_matched = i + 1; number_of_classes = i + 1;
+];
+
+[ Candidatos a b c v;
+    Candidato(0, a); Candidato(1, b);
+    if (v == 0) { hay_mas = true; return "dos candidatos"; }
+    Candidato(2, c); return "tres candidatos";
+];
+
+! La orden está a medias: solo el verbo, o el verbo, un objeto y una preposición.
+[ Pregunta o v verbo accion prep;
+    x1 = actor;
+    if (v == 0) { hay_mas = true; return "sin objeto"; }
+    verb_word = verbo; action_to_be = accion;
+    pcount = 3; pattern-->1 = o;
+    pattern-->2 = REPARSE_CODE + Dword__No(prep); pattern-->3 = PATTERN_NULL;
+    return "con objeto y preposición";
+];
+
+! Prepara la situación número v del mensaje. Da su nombre, o 0 si solo hay una.
+[ Situa a n o v;
+    switch (a) {
+      ##Drop: if (n == 4) return EnRecipiente(v);
+      ##Enter:
+        verb_word = 'entra';
+        switch (n) {
+          1, 5, 6: return Recipiente(o, v);
+          7:
+            if (v < 2) { Recipiente(o, v); hay_mas = true;
+                if (v) return "soporte"; return "recipiente"; }
+            return "otro";
+        }
+      ##Examine: if (n == 3) {
+            if (v == 0) { hay_mas = true; return "apagado"; }
+            give o on; return "encendido";
+        }
+      ##Exit:
+        verb_word = 'sal';
+        if (n == 3 or 4 or 5) return Recipiente(o, v);
+      ##FullScore: if (n == 1) return SeTermina(v);
+      ##Give: if (n == 4 && actor == player) imposible = true;
+      ##Go:
+        if (n == 1) return Recipiente(o, v);
+        if (n == 7 && actor == player) imposible = true;
+      ##Insert: if (n == 1) return Animado(o, v);
+      ##Lock: switch (n) {
+          2:
+            if (v == 0) { hay_mas = true; return "sin llave"; }
+            switch (o) {
+              gorro: x1 = gorro_con_llave;
+              botas: x1 = botas_con_llave;
+              default: imposible = true;
+            }
+            return "con llave";
+          4: return ConLlave(o, v);
+          5:
+            second = llave;
+            if (v == 0) { hay_mas = true; return "con llave"; }
+            second = 0; return "sin llave";
+        }
+      ##Look: switch (n) {
+          3: x1 = player;
+          4: give o supporter; return Contenido(o, v);
+          5, 6:
+            if (v < 2) { move dado to o; Recipiente(o, v); hay_mas = true;
+                if (v) return "soporte"; return "recipiente"; }
+            location = almacen; x1 = location; return "lugar";
+          7: x1 = n_obj;
+        }
+      ##Miscellany: switch (n) {
+          5:
+            deadflag = 1;
+            switch (v) {
+              0: hay_mas = true; return "derrota";
+              1: hay_mas = true; deadflag = 2; return "victoria";
+              2: undo_flag = 0; return "sin deshacer";
+            }
+          35, 40:
+            if (o == botas) pronoun_word = '-las';
+            else if (o has female) pronoun_word = '-la';
+            else pronoun_word = '-lo';
+            pronoun_obj = o;
+            x1 = pronoun_word; x2 = o;
+          42:
+            x1 = v; if (v < 3) hay_mas = true;
+            switch (v) {
+              0: return "ninguno";
+              1: multiple_object-->1 = o; return "uno";
+              2: x1 = 1; return "uno, sin saber cuál";
+              3: return "tres";
+            }
+          44:
+            x1 = verb_word;
+            if (v == 0) { hay_mas = true; return "coger"; }
+            verb_word = 'deja'; x1 = verb_word; action_to_be = ##Drop;
+            if (v == 1) { hay_mas = true; return "dejar, sin nada"; }
+            move dado to player; return "dejar, con algo";
+          45: return Candidatos(orco, elfas, ana, v);
+          46: return Candidatos(gorro, botas, agua, v);
+          48: if (v == 0) verb_word = 'besa'; return Pregunta(o, v, 'da', ##Give, 'a//');
+          49: return Pregunta(o, v, 'mete', ##Insert, 'en');
+          50:
+            if (v < 2) hay_mas = true;
+            switch (v) {
+              0: x1 = 1; return "sube uno";
+              1: x1 = 3; return "sube tres";
+              2: x1 = -3; return "baja tres";
+            }
+          52: x1 = 5;
+          58: return EnRecipiente(v);
+          60: x1 = actor;
+        }
+      ##Objects: switch (n) {
+          3, 4, 5, 10: x1 = cofre; x2 = o;
+          6: x1 = cocina; x2 = o;
+        }
+      ##Open: if (n == 4) {
+            if (v == 0) { hay_mas = true; return "vacío"; }
+            return Contenido(o, v - 1);
+        }
+      ##PutOn:
+        second = estante; x2 = estante;
+        if (n == 1) return Animado(o, v);
+      ##Remove: switch (n) {
+          2:
+            if (v == 0) { hay_mas = true; return "de una cosa"; }
+            second = orco;
+            if (v == 1) { hay_mas = true; return "de alguien"; }
+            second = elfas; return "de varios";
+          3:
+            if (v == 0) { hay_mas = true; verb_word = 'saca'; return "sacar"; }
+            verb_word = 'quita'; return "quitar";
+        }
+      ##RunTimeError:
+        x2 = description;
+        switch (n) {
+          9: x1 = 99;
+          14: x1 = 100; x2 = "prueba";
+          16: x1 = 9;
+        }
+      ##Score: if (n == 1) {
+            if (v < 3) hay_mas = true;
+            switch (v) {
+              0: return "varios turnos";
+              1: turns = 1; return "un turno";
+              2: turns = 0; return "ningún turno";
+              3: deadflag = 1; return "al terminar";
+            }
+        }
+      ##Search: if (n == 3 or 7) return Contenido(o, v);
+      ##Take: switch (n) {
+          4: return Recipiente(o, v);
+          6: x1 = orco;
+          7: x1 = cofre;
+        }
+      ##Unlock: switch (n) {
+          3: return ConLlave(o, v);
+          4:
+            second = llave;
+            if (v == 0) { hay_mas = true; return "con llave"; }
+            second = 0; return "sin llave";
+        }
+      ##Wave: if (n == 2) {
+            if (v == 0) { hay_mas = true; second = 0; x2 = 0; return "sin destino"; }
+            return "con destino";
+        }
+      ##WaveHands: if (n == 1) { x1 = 0; noun = 0; }
+      ##Wear: if (n == 5) return EnRecipiente(v);
+    }
+    return 0;
+];
+
+! --- Voces -----------------------------------------------------------------
+
+Constant VOCES_DEL_PROTAGONISTA = 12;  ! persona, número y género
+Constant VOZ_HABITUAL = 4;             ! segunda persona, singular y masculino
+
+! Las siguientes son las de los otros actores, con la voz habitual.
+[ AsignaVoz voz;
+    if (voz > VOCES_DEL_PROTAGONISTA) actor = elfas;
+    else if (voz == VOCES_DEL_PROTAGONISTA) actor = orco;
+    if (voz >= VOCES_DEL_PROTAGONISTA) voz = VOZ_HABITUAL;
+    player.narrative_voice = 1 + voz / 4;
+    if (voz & 2) narrative_number = PLURAL_NUMBER;
+    else narrative_number = SINGULAR_NUMBER;
+    if (voz & 1) give player female; else give player ~female;
+    AsignarPersona();
+];
+
+[ Imprime num indice  a n o v situacion;
+    a = pares-->num; n = pares-->(num + 1); o = objetos-->indice;
+    do {
+        Restablece(o);
+        situacion = Situa(a, n, o, v);
+        print "^%%M ", (string) pares-->(num + 2), " ", n;
+        if (situacion) print " (", (string) situacion, ")";
+        print "|", (string) nombres-->indice, "^";
+        if (~~imposible) L__M(a, n, x1, x2);
+        v++;
+    } until (~~hay_mas);
+];
+
+[ ZmSub voz num indice ultimo;
+    voz = noun;
+    ultimo = 2;
+    if (voz == VOZ_HABITUAL) ultimo = 6;
+    AsignaVoz(voz);
+    for (num = 1 : num <= pares-->0 : num = num + 3)
+        for (indice = 0 : indice < ultimo : indice++)
+            Imprime(num, indice);
+    Restablece(gorro);
+    actor = player;
+    print "^%%F^";
+];
+Verb meta 'zm' * number -> Zm;
+
+[ Initialise; location = cocina; ];

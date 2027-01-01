@@ -22,8 +22,8 @@ python3 Pruebas/probar.py --biblioteca c3f7930           # la de un commit o ram
 
 La orden termina con código 1 si un juego no compila, si aparece un aviso no
 previsto (o falta uno previsto), si un texto no coincide, si una orden no hace lo
-mismo en inglés y en español o si falta un dato esperado: el juego, su guion o
-sus parejas, los casos o lo que cada caso espera.
+mismo en inglés y en español o si falta un dato esperado: el juego, su guion, sus
+parejas o sus textos, los casos o lo que cada caso espera.
 
 La biblioteca de `c3f7930` pasa `partida-corta` y falla en `regresiones`, que
 reproduce sus errores.
@@ -60,6 +60,8 @@ lista o si hay alguno que no figura en ella.
   - lo que sigue a `>{include}`, porque RegTest no lo comprueba.
 - `juego.parejas`, en lugar del guion: las órdenes que se comparan en inglés y en
   español (véase el apartado siguiente).
+- `juego.textos`, en lugar del guion: los mensajes numerados de la biblioteca (véase
+  «Comparar todos los mensajes»).
 - `juego.avisos`, solo si hace falta: los avisos previstos del compilador, uno por
   línea y sin número de línea. Con `#` se escribe el motivo.
 
@@ -109,6 +111,58 @@ acciones salen como `valor`.
 
 Las dos partidas de cada caso, con sus volcados y los números de los mensajes,
 quedan en `Pruebas/.salida/diferencial/<configuración>/partidas.txt`.
+
+## Comparar todos los mensajes
+
+`mensajes/` imprime todos los mensajes numerados y los compara con los de
+`mensajes/mensajes.textos`, incluidos los espacios y los saltos de línea. La lista
+se saca en cada prueba de las llamadas a `L__M` de la biblioteca inglesa: si aparece
+un mensaje que no está en el archivo, la prueba falla.
+
+Cada mensaje se prueba con el gorro y las botas en todas las voces, y con Ana, el
+perro, el agua (sin artículo) y el propio protagonista en segunda persona del
+singular. Si además depende de otra cosa, como que el objeto sea un soporte, se
+prueba en varias situaciones, que se preparan en `Situa` (`mensajes.inf`).
+
+El archivo agrupa los textos por mensaje y no repite los iguales:
+
+```
+* Go 7 [pendiente]
+todos: 1 2 3
+- solo se usa cuando se marcha otro actor
+todos: orco
+|El orco se marcha.¶
+! el verbo no concuerda con el plural
+todos: elfas
+|Las elfas se marcha.¶
+```
+
+- `* acción número (situación)`: el mensaje. `[pendiente]` indica que ninguna persona
+  ha leído aún sus textos; al aprobarlos, se quita.
+- La línea anterior al texto dice cuándo sale: los objetos y, tras los dos puntos, las
+  voces. `1`, `2` y `3` son las personas; `s` y `p`, el número; `m` y `f`, el género.
+  Así, `2s` son dos voces, `2sm` y `2sf`. `orco` y `elfas` son otros actores. Sin
+  voces, vale para todas las del objeto; `siempre` vale para todo.
+- `|texto¶`: una línea que acaba con un salto; `|texto|`, una que acaba sin él.
+- `- motivo`: el mensaje no imprime nada.
+- `! motivo`: el texto siguiente tiene un error conocido. Quien lo corrige cambia el
+  texto y quita la marca.
+- `? motivo`: una sospecha, para quien lea los textos.
+- `@ Glulx: motivo`: lo que sigue, hasta el final del mensaje, sustituye en Glulx al
+  texto común. También vale con `Z5`, `Z8` y `DEBUG`. Si la diferencia desaparece, la
+  prueba falla.
+
+Al acabar, la orden cuenta los errores conocidos, las sospechas y lo pendiente.
+
+Si un cambio de texto es intencionado, el archivo se actualiza así:
+
+```sh
+python3 Pruebas/probar.py --escribir-textos mensajes
+```
+
+Lo que no cambia conserva sus marcas. Lo que cambia las pierde y su mensaje queda
+pendiente de lectura: hay que revisarlo con `git diff`. Los motivos que falten se
+escriben a mano, y hasta entonces la prueba falla.
 
 ## Comprobar la propia batería
 
