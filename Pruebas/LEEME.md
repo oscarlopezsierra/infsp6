@@ -60,8 +60,8 @@ lista o si hay alguno que no figura en ella.
   - lo que sigue a `>{include}`, porque RegTest no lo comprueba.
 - `juego.parejas`, en lugar del guion: las órdenes que se comparan en inglés y en
   español (véase el apartado siguiente).
-- `juego.textos`, en lugar del guion: los mensajes numerados de la biblioteca (véase
-  «Comparar todos los mensajes»).
+- `juego.textos`, en lugar del guion: lo que imprime la biblioteca (véase «Comparar
+  todos los mensajes»).
 - `juego.avisos`, solo si hace falta: los avisos previstos del compilador, uno por
   línea y sin número de línea. Con `#` se escribe el motivo.
 
@@ -114,7 +114,7 @@ quedan en `Pruebas/.salida/diferencial/<configuración>/partidas.txt`.
 
 ## Comparar todos los mensajes
 
-`mensajes/` imprime todos los mensajes numerados y los compara con los de
+`mensajes/` imprime todos los mensajes numerados de la biblioteca y los compara con los de
 `mensajes/mensajes.textos`, incluidos los espacios y los saltos de línea. La lista
 se saca en cada prueba de las llamadas a `L__M` de la biblioteca inglesa: si aparece
 un mensaje que no está en el archivo, la prueba falla.
@@ -123,6 +123,18 @@ Cada mensaje se prueba con el gorro y las botas en todas las voces, y con Ana, e
 perro, el agua (sin artículo) y el propio protagonista en segunda persona del
 singular. Si además depende de otra cosa, como que el objeto sea un soporte, se
 prueba en varias situaciones, que se preparan en `Situa` (`mensajes.inf`).
+
+También se comparan los textos no numerados (`mensajes/no-numerados.h`): números, horas,
+direcciones, artículos y contracciones, respuestas de `DIALECTO` e infinitivos. Los
+verbos se sacan del diccionario del juego: si la gramática tiene uno nuevo, la prueba
+falla hasta que se guarda su infinitivo. Cada línea da lo que se pide y cómo sale:
+`100 = ciento`. En el diccionario los verbos solo tienen nueve letras.
+
+Todo se imprime otra vez en dialecto sudamericano, pero solo se guarda lo que cambia,
+detrás de lo demás y con un título acabado en «en sudamericano». Al final van los
+mensajes que solo existen en algunas configuraciones, como los verbos de `DEBUG`. Si cambia algo no
+previsto, o deja de cambiar algo previsto, la prueba falla. Un texto que tendría que
+cambiar y no cambia no se detecta: hay que marcarlo al leerlo.
 
 El archivo agrupa los textos por mensaje y no repite los iguales:
 
@@ -137,7 +149,7 @@ todos: elfas
 |Las elfas se marcha.¶
 ```
 
-- `* acción número (situación)`: el mensaje. `[pendiente]` indica que ninguna persona
+- `* acción número (situación)`: el mensaje, o el título de un texto no numerado. `[pendiente]` indica que ninguna persona
   ha leído aún sus textos; al aprobarlos, se quita.
 - La línea anterior al texto dice cuándo sale: los objetos y, tras los dos puntos, las
   voces. `1`, `2` y `3` son las personas; `s` y `p`, el número; `m` y `f`, el género.
@@ -149,8 +161,9 @@ todos: elfas
   texto y quita la marca.
 - `? motivo`: una sospecha, para quien lea los textos.
 - `@ Glulx: motivo`: lo que sigue, hasta el final del mensaje, sustituye en Glulx al
-  texto común. También vale con `Z5`, `Z8` y `DEBUG`. Si la diferencia desaparece, la
-  prueba falla.
+  texto común. También vale con `Z5`, `Z8` y `DEBUG`, y con dos a la vez, como
+  `Glulx con DEBUG`. Si no hay texto común, el mensaje solo existe ahí. Si la diferencia
+  desaparece, la prueba falla.
 
 Al acabar, la orden cuenta los errores conocidos, las sospechas y lo pendiente.
 

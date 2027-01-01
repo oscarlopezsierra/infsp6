@@ -1,9 +1,9 @@
-"""Compara los mensajes numerados con los guardados. Lo usa probar.py.
+"""Compara lo que imprime la biblioteca con lo guardado. Lo usa probar.py.
 
-La lista de mensajes sale del código de la biblioteca inglesa. Un juego los imprime
-todos, con varios objetos y en todas las voces, y cada texto se compara con el del
-archivo .textos, incluidos los espacios y los saltos de línea. El formato del archivo
-está en LEEME.md.
+La lista de mensajes numerados sale del código de la biblioteca inglesa. Un juego los
+imprime todos, con varios objetos y en todas las voces, y también los textos no
+numerados. Cada texto se compara con el del archivo .textos, incluidos los espacios y
+los saltos de línea. El formato del archivo está en LEEME.md.
 """
 
 import re
@@ -153,8 +153,8 @@ def agrupar(textos):
 # --- Archivo de textos -------------------------------------------------------
 
 PENDIENTE = " [pendiente]"
-# Lo que distingue a una configuración en las marcas «@».
-ETIQUETAS = ("Z5", "Z8", "Glulx", "DEBUG")
+# Lo que distingue a una o varias configuraciones en las marcas «@».
+ETIQUETAS = ("Z5", "Z8", "Glulx", "DEBUG", "Z5 con DEBUG", "Z8 con DEBUG", "Glulx con DEBUG")
 
 
 class Texto(NamedTuple):
@@ -168,7 +168,7 @@ class Texto(NamedTuple):
 
 
 class Mensaje(NamedTuple):
-    titulo: str  # acción, número y, si hay varias, situación
+    titulo: str  # acción, número y, si hay varias, situación; o el de un texto no numerado
     pendiente: bool
     textos: list
 
@@ -206,6 +206,10 @@ def leer_archivo(archivo):
         situaciones, lineas = None, []
         marcas["!"], marcas["?"] = [], []
 
+    def comprobar_que_tiene_textos():
+        if mensajes and not textos:
+            rechazar(f"«{titulo}» no tiene textos")
+
     for numero, linea in enumerate(archivo.read_text(encoding="utf-8").split("\n"), 1):
         tipo, resto = linea[:1], linea[1:].strip()
         if not linea.strip():
@@ -216,6 +220,7 @@ def leer_archivo(archivo):
             cabecera.append(linea)
         elif tipo == "*":
             cerrar()
+            comprobar_que_tiene_textos()
             titulo, etiqueta, diferencia, textos = resto.removesuffix(PENDIENTE), "", "", []
             if titulo in mensajes:
                 rechazar(f"«{titulo}» está repetido")
@@ -253,6 +258,7 @@ def leer_archivo(archivo):
                 except Error as error:
                     rechazar(error)
     cerrar()
+    comprobar_que_tiene_textos()
     return cabecera, mensajes
 
 
@@ -273,24 +279,47 @@ def escribir_archivo(archivo, cabecera, mensajes):
 
 # --- Comparación -----------------------------------------------------------
 
-def jugar(juego, interprete, espera):
-    """Da {título: {situación: texto}} con todo lo que imprime el juego."""
+# Acaba así el título de lo que cambia en ese dialecto.
+EN_SUDAMERICANO = " en sudamericano"
+
+
+def imprimir_todo(partida):
+    """Da {título: {situación: texto}} con lo que imprime el juego en todas las voces."""
     mensajes = {}
+    for numero, voz in enumerate(VOCES):
+        salida = partida.ordenar(f"zm {numero}")
+        if "\n%%F\n" not in salida:
+            raise Error(f"el juego no ha terminado de imprimir la voz {voz}. Lo último "
+                        f"que dice: {' '.join(salida.split())[-200:]}")
+        cuerpo = salida[:salida.index("\n%%F\n")]
+        for bloque in cuerpo.split("\n%%M ")[1:]:
+            clave, _, texto = bloque.partition("\n")
+            titulo, _, objeto = clave.partition("|")
+            if "[** " in texto or "** Library error" in texto:
+                raise Error(f"«{titulo}», {objeto}: {voz}: error de ejecución: {texto}")
+            # Con «todos», el texto no depende del objeto.
+            objetos = OBJETOS if objeto == "todos" else [objeto]
+            mensajes.setdefault(titulo, {}).update(
+                {(o, voz): texto for o in objetos if voz in voces_de(o)})
+    return mensajes
+
+
+def jugar(juego, interprete, espera):
+    """Da {título: {situación: texto}} con todo lo que imprime el juego.
+
+    De lo que dice en dialecto sudamericano solo da lo que cambia, con otro título.
+    """
     with Partida(juego, interprete, espera) as partida:
         partida.empezar()
-        for numero, voz in enumerate(VOCES):
-            salida = partida.ordenar(f"zm {numero}")
-            if "\n%%F\n" not in salida:
-                raise Error(f"el juego no ha terminado de imprimir la voz {voz}. Lo último "
-                            f"que dice: {' '.join(salida.split())[-200:]}")
-            cuerpo = salida[:salida.index("\n%%F\n")]
-            for bloque in cuerpo.split("\n%%M ")[1:]:
-                clave, _, texto = bloque.partition("\n")
-                titulo, _, objeto = clave.partition("|")
-                if "[** " in texto or "** Library error" in texto:
-                    raise Error(f"«{titulo}», {objeto}: {voz}: error de ejecución: {texto}")
-                mensajes.setdefault(titulo, {})[objeto, voz] = texto
-    return mensajes
+        mensajes = imprimir_todo(partida)
+        partida.ordenar("dialecto sudamericano")
+        en_sudamericano = imprimir_todo(partida)
+    cambian = {}
+    for titulo, textos in en_sudamericano.items():
+        distintos = {s: t for s, t in textos.items() if t != mensajes[titulo][s]}
+        if distintos:
+            cambian[titulo + EN_SUDAMERICANO] = distintos
+    return mensajes | cambian
 
 
 def quitar_situacion(titulo):
@@ -305,11 +334,16 @@ def comprobar_pares(pares, obtenidos):
         raise Error(f"el juego no imprime {', '.join(sorted(faltan))}")
 
 
+def afecta(etiqueta, etiquetas):
+    """Dice si la marca «@» con esa etiqueta vale para una configuración."""
+    return set(etiqueta.split(" con ")) <= etiquetas
+
+
 def calcular_previstos(mensaje, etiquetas):
     """Da {situación: texto} para una configuración, o rechaza el mensaje."""
     comunes, propios = {}, {}
     for t in mensaje.textos:
-        if t.etiqueta and t.etiqueta not in etiquetas:
+        if t.etiqueta and not afecta(t.etiqueta, etiquetas):
             continue
         destino = propios if t.etiqueta else comunes
         if t.situaciones & destino.keys():
@@ -327,11 +361,16 @@ def comparar(archivo, obtenidos, etiquetas):
     """Da los problemas de una configuración, uno por mensaje."""
     problemas = []
     _, mensajes = leer_archivo(archivo)
-    for titulo, textos in obtenidos.items():
+    for titulo in obtenidos | mensajes:
         if titulo not in mensajes:
             problemas.append(f"«{titulo}»: no está en {archivo.name}")
             continue
         previstos = calcular_previstos(mensajes[titulo], etiquetas)
+        # Un mensaje puede existir solo en otras configuraciones.
+        if titulo not in obtenidos and previstos:
+            problemas.append(f"«{titulo}»: ya no existe; hay que quitarlo de {archivo.name}")
+            continue
+        textos = obtenidos.get(titulo, {})
         distintos = {s: (previstos.get(s), textos.get(s)) for s in previstos.keys() | textos.keys()
                      if previstos.get(s) != textos.get(s)}
         if distintos:
@@ -343,8 +382,6 @@ def comparar(archivo, obtenidos, etiquetas):
                                else escribir_texto(texto) or ["(vacío)"])
                     lineas += [f"    {nombre}: {x}" for x in escrito]
             problemas.append("\n".join(lineas))
-    problemas += [f"«{t}»: ya no existe; hay que quitarlo de {archivo.name}"
-                  for t in mensajes if t not in obtenidos]
     return problemas
 
 
@@ -385,15 +422,22 @@ def actualizar(archivo, por_configuracion):
     """
     cabecera, guardados = leer_archivo(archivo) if archivo.exists() else ([], {})
     _, comunes = por_configuracion[0]
+    # Detrás de los comunes, los que solo existen en otras configuraciones.
+    titulos = list(dict.fromkeys(t for _, obtenidos in por_configuracion for t in obtenidos))
     nuevos = []
-    for titulo, textos in comunes.items():
+    for titulo in titulos:
+        textos = comunes.get(titulo, {})
         antiguo = guardados.get(titulo, Mensaje(titulo, True, []))
         grupos = [("", textos)]
         for etiqueta in ETIQUETAS:
-            # Lo que sale igual en todas las que llevan la etiqueta, y no en la común.
-            suyos = [o[titulo] for etiquetas, o in por_configuracion if etiqueta in etiquetas]
+            # Lo que sale igual en todas las que llevan la etiqueta, y no en la común
+            # ni con una etiqueta más general.
+            suyos = [o.get(titulo, {}) for etiquetas, o in por_configuracion
+                     if afecta(etiqueta, etiquetas)]
+            generales = [g for e, g in grupos if e and afecta(e, set(etiqueta.split(" con ")))]
             propios = {s: t for s, t in suyos[0].items()
-                       if t != textos[s] and all(x[s] == t for x in suyos)}
+                       if t != textos.get(s) and all(x.get(s) == t for x in suyos)
+                       and not any(s in g for g in generales)}
             if propios:
                 grupos.append((etiqueta, propios))
         resultado = []
@@ -405,10 +449,10 @@ def actualizar(archivo, por_configuracion):
         if nuevo != antiguo:
             nuevo = nuevo._replace(pendiente=True)
         for etiquetas, obtenidos in por_configuracion:
-            if calcular_previstos(nuevo, etiquetas) != obtenidos[titulo]:
+            if calcular_previstos(nuevo, etiquetas) != obtenidos.get(titulo, {}):
                 raise Error(f"«{titulo}»: la diferencia de {' con '.join(sorted(etiquetas))} "
                             "no se puede expresar con una marca «@»")
         nuevos.append(nuevo)
     escribir_archivo(archivo, cabecera, nuevos)
     return ([m.titulo for m in nuevos if guardados.get(m.titulo) != m]
-            + [t for t in guardados if t not in comunes])
+            + [t for t in guardados if t not in titulos])
