@@ -2,17 +2,17 @@
 # «probar.py --escribir-textos mensajes» y lo compara «probar.py mensajes». El formato
 # se explica en ../LEEME.md. Las marcas «!», «?», «-» y «@» se ponen a mano.
 #
-# [pendiente] es lo que una persona aún no ha leído. Nadie ha aprobado nada todavía.
+# [pendiente] es lo que una persona aún no ha aprobado.
 
-* Answer 1 [pendiente]
+* Answer 1
 siempre
 |No hay respuesta.¶
 
-* Ask 1 [pendiente]
+* Ask 1
 siempre
 |No hay respuesta.¶
 
-* Attack 1 [pendiente]
+* Attack 1
 siempre
 |La violencia no es la solución.¶
 
@@ -25,10 +25,11 @@ todos: 2s
 |Tu soplido no produce ningún efecto.¶
 todos: 2p
 |Vuestro soplido no produce ningún efecto.¶
+! con otro personaje, no dice quién actúa
 todos: 3 orco elfas
 |Su soplido no produce ningún efecto.¶
 
-* Burn 1 [pendiente]
+* Burn 1
 todos: 1s 3s orco
 |Con esa peligrosa acción no lograría nada.¶
 todos: 1p
@@ -40,7 +41,7 @@ todos: 2p
 todos: 3p elfas
 |Con esa peligrosa acción no lograrían nada.¶
 
-* Burn 2 [pendiente]
+* Burn 2
 todos: 1s 3s orco
 |Con esa peligrosa acción no lograría nada.¶
 todos: 1p
@@ -52,11 +53,11 @@ todos: 2p
 todos: 3p elfas
 |Con esa peligrosa acción no lograrían nada.¶
 
-* Buy 1 [pendiente]
+* Buy 1
 siempre
 |No hay nada en venta.¶
 
-* Climb 1 [pendiente]
+* Climb 1
 todos: 1s 3s orco
 |No creo que vaya a lograr nada así.¶
 todos: 1p
@@ -68,7 +69,7 @@ todos: 2p
 todos: 3p elfas
 |No creo que vayan a lograr nada así.¶
 
-* Climb 2 [pendiente]
+* Climb 2
 todos: 1s 3s orco
 |No creo que vaya a lograr nada así.¶
 todos: 1p
@@ -80,11 +81,11 @@ todos: 2p
 todos: 3p elfas
 |No creo que vayan a lograr nada así.¶
 
-* Close 1 [pendiente]
+* Close 1
 siempre
 |No es algo que pueda cerrarse.¶
 
-* Close 2 [pendiente]
+* Close 2
 gorro perro
 |Ya estaba cerrado.¶
 botas
@@ -174,7 +175,7 @@ agua
 yo
 |(primero cierras ti mismo)¶
 
-* CommandsOff 1 [pendiente]
+* CommandsOff 1
 siempre
 |[Grabación de órdenes finalizada.]¶
 
@@ -185,7 +186,7 @@ siempre
 siempre
 |[Grabación de órdenes ya estaba finalizada.]¶
 
-* CommandsOn 1 [pendiente]
+* CommandsOn 1
 siempre
 |[Grabación de órdenes activada.]¶
 
@@ -212,6 +213,7 @@ siempre
 |[Fallo en la grabación de órdenes.]¶
 
 * CommandsRead 1 [pendiente]
+! son las órdenes grabadas, no «acciones»
 siempre
 |[Relanzando acciones.]¶
 
@@ -243,7 +245,7 @@ siempre
 siempre
 |[Acciones ejecutadas: fin del proceso.]¶
 
-* Consult 1 [pendiente]
+* Consult 1
 gorro: 1s
 |No descubro nada interesante en el gorro sobre ese tema.¶
 gorro: 1p
@@ -285,7 +287,7 @@ agua
 yo
 |No descubres nada interesante en ti mismo sobre ese tema.¶
 
-* Cut 1 [pendiente]
+* Cut 1
 gorro: 1s
 |Cortándolo no lograré gran cosa.¶
 gorro: 1p
@@ -313,7 +315,7 @@ botas: 3p elfas
 ana agua
 |Cortándola no lograrás gran cosa.¶
 
-* Cut 2 [pendiente]
+* Cut 2
 gorro: 1s
 |Cortándolo no lograré gran cosa.¶
 gorro: 1p
@@ -341,11 +343,11 @@ botas: 3p elfas
 ana agua
 |Cortándola no lograrás gran cosa.¶
 
-* Dig 1 [pendiente]
+* Dig 1
 siempre
 |Excavar no servirá de nada aquí.¶
 
-* Disrobe 1 [pendiente]
+* Disrobe 1
 todos: 1s
 |No llevo puesto eso.¶
 todos: 1p
@@ -489,7 +491,7 @@ agua
 yo
 |Tienes que quitarte primero ti mismo.¶
 
-* Drink 1 [pendiente]
+* Drink 1
 siempre
 |Eso no parece potable.¶
 
@@ -514,7 +516,7 @@ agua
 yo
 |Tú ya estás ahí.|
 
-* Drop 3 [pendiente]
+* Drop 3
 gorro perro yo
 |Dejado.¶
 botas
@@ -690,7 +692,7 @@ agua
 yo
 |Tienes que coger primero a ti mismo de encima de el estante antes de dejarlo.|
 
-* Eat 1 [pendiente]
+* Eat 1
 siempre
 |Eso es simplemente incomestible.¶
 
@@ -783,7 +785,7 @@ agua
 yo
 |Tú ya estás vacío.¶
 
-* EmptyT 4 [pendiente]
+* EmptyT 4
 todos: 1s
 |No puedo vaciar un objeto sobre sí mismo.¶
 todos: 1p
@@ -890,6 +892,7 @@ yo
 |Pero si ya estás sobre ti mismo.¶
 
 * Enter 2 [pendiente]
+! con otro personaje, no dice quién actúa
 todos: 1s 3s orco
 |No es algo donde pueda entrar.¶
 todos: 1p
@@ -898,10 +901,11 @@ todos: 2s
 |No es algo donde puedas entrar.¶
 todos: 2p
 |No es algo donde podáis entrar.¶
+! con otro personaje, no dice quién actúa
 todos: 3p elfas
 |No es algo donde puedan entrar.¶
 
-* Enter 3 [pendiente]
+* Enter 3
 gorro: 1s
 |No puedo entrar en el gorro porque está cerrado.¶
 gorro: 1p
@@ -969,7 +973,7 @@ todos: orco
 todos: elfas
 |Las elfas no pueden entrar ahí mientras no lo suelten.¶
 
-* Enter 5 (recipiente) [pendiente]
+* Enter 5 (recipiente)
 gorro: 1s
 |Entro en el gorro.¶
 gorro: 1p
@@ -1011,7 +1015,7 @@ agua
 yo
 |Entras en ti mismo.¶
 
-* Enter 5 (soporte) [pendiente]
+* Enter 5 (soporte)
 gorro: 1s
 |Subo al gorro.¶
 gorro: 1p
@@ -1327,7 +1331,7 @@ yo
 |(entras en ti mismo)¶
 |¶
 
-* Examine 1 [pendiente]
+* Examine 1
 todos: 1s
 |Está demasiado oscuro, no puedo ver nada.¶
 todos: 1p
@@ -1341,7 +1345,7 @@ todos: 3s orco
 todos: 3p elfas
 |Está demasiado oscuro, no pueden ver nada.¶
 
-* Examine 2 [pendiente]
+* Examine 2
 gorro: 1s
 |No observo nada especial en el gorro.¶
 gorro: 1p
@@ -1845,7 +1849,7 @@ todos: orco
 todos: elfas
 |Las elfas se levantan.¶
 
-* Fill 1 [pendiente]
+* Fill 1
 gorro: 1s
 |No puedo llenarlo.¶
 gorro: 1p
@@ -1914,25 +1918,25 @@ botas: 3p elfas
 ana agua
 |No puedes llenarla.¶
 
-* FullScore 1 (durante la partida) [pendiente]
+* FullScore 1 (durante la partida)
 siempre
 |La puntuación se desglosa de la siguiente manera:¶
 |¶
 
-* FullScore 1 (al terminar) [pendiente]
+* FullScore 1 (al terminar)
 siempre
 |La puntuación se desglosó de la siguiente manera:¶
 |¶
 
-* FullScore 2 [pendiente]
+* FullScore 2
 siempre
 |por encontrar objetos importantes¶
 
-* FullScore 3 [pendiente]
+* FullScore 3
 siempre
 |por visitar lugares importantes¶
 
-* FullScore 4 [pendiente]
+* FullScore 4
 siempre
 |total (de 10)¶
 
@@ -2203,7 +2207,7 @@ yo
 agua
 |Tienes que bajarte dagua antes.¶
 
-* Go 2 [pendiente]
+* Go 2
 todos: 1s
 |No puedo ir por ahí.¶
 todos: 1p
@@ -2531,7 +2535,7 @@ agua
 yo
 |Tú estás cerrado.¶
 
-* Insert 5 [pendiente]
+* Insert 5
 todos: 1s
 |No puedo poner un objeto dentro de sí mismo.¶
 todos: 1p
@@ -2549,7 +2553,7 @@ todos: orco
 todos: elfas
 |Las elfas no pueden poner un objeto dentro de sí mismo.¶
 
-* Insert 7 [pendiente]
+* Insert 7
 gorro
 |No queda sitio en el gorro.¶
 botas
@@ -2563,7 +2567,7 @@ agua
 yo
 |No queda sitio en ti mismo.¶
 
-* Insert 8 [pendiente]
+* Insert 8
 siempre
 |Hecho.¶
 
@@ -2611,7 +2615,7 @@ agua
 yo
 |Metes ti mismo dentro del cofre.¶
 
-* Inv 1 [pendiente]
+* Inv 1
 todos: 1s
 |No llevo nada.¶
 todos: 1p
@@ -2629,7 +2633,7 @@ todos: orco
 todos: elfas
 |Las elfas no llevan nada.¶
 
-* Inv 2 [pendiente]
+* Inv 2
 todos: 1s
 |Llevo|
 todos: 1p
@@ -2647,15 +2651,15 @@ todos: orco
 todos: elfas
 |Las elfas llevan|
 
-* Inv 3 [pendiente]
+* Inv 3
 siempre
 |:¶
 
-* Inv 4 [pendiente]
+* Inv 4
 siempre
 |.¶
 
-* Jump 1 [pendiente]
+* Jump 1
 todos: 1s
 |Salto en el sitio, sin ningún resultado.¶
 todos: 1p
@@ -2689,7 +2693,7 @@ agua
 yo
 |Saltar dentro de ti mismo no lograría nada aquí.¶
 
-* JumpIn 2 [pendiente]
+* JumpIn 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -2723,7 +2727,7 @@ agua
 yo
 |Saltar encima de ti mismo no lograría nada aquí.¶
 
-* JumpOn 2 [pendiente]
+* JumpOn 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -2757,7 +2761,7 @@ agua
 yo
 |Saltar por encima de ti mismo no lograría nada aquí.¶
 
-* JumpOver 2 [pendiente]
+* JumpOver 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -2775,7 +2779,7 @@ todos: orco
 todos: elfas
 |Las elfas deciden que no es tan buena idea.¶
 
-* Kiss 1 [pendiente]
+* Kiss 1
 todos: 1s 3s orco
 |No creo que deba.¶
 todos: 1p
@@ -2793,19 +2797,19 @@ todos: 3p elfas
 siempre
 |Mensajes está ahora en su modo normal "breve", que da sólo descripciones largas de los lugares la primera vez que son visitadas, y descripciones cortas en otro caso.¶
 
-* LMode2 1 [pendiente]
+* LMode2 1
 siempre
 |Mensajes está ahora en su modo "largo", que siempre da descripciones largas de los lugares (incluso si ya habías estado antes).¶
 
-* LMode3 1 [pendiente]
+* LMode3 1
 siempre
 |Mensajes está ahora en su modo "superbreve", que siempre da descripciones cortas de los lugares (incluso si nunca habías estado antes).¶
 
-* ListMiscellany 1 [pendiente]
+* ListMiscellany 1
 siempre
 | (alumbrando)|
 
-* ListMiscellany 2 [pendiente]
+* ListMiscellany 2
 gorro perro
 | (que está cerrado)|
 botas
@@ -2815,7 +2819,7 @@ ana agua
 yo
 | (que estás cerrado)|
 
-* ListMiscellany 3 [pendiente]
+* ListMiscellany 3
 gorro perro yo
 | (cerrado y alumbrando)|
 botas
@@ -2823,7 +2827,7 @@ botas
 ana agua
 | (cerrada y alumbrando)|
 
-* ListMiscellany 4 [pendiente]
+* ListMiscellany 4
 gorro perro
 | (que está vacío)|
 botas
@@ -2833,7 +2837,7 @@ ana agua
 yo
 | (que estás vacío)|
 
-* ListMiscellany 5 [pendiente]
+* ListMiscellany 5
 gorro perro yo
 | (vacío y alumbrando)|
 botas
@@ -2841,7 +2845,7 @@ botas
 ana agua
 | (vacía y alumbrando)|
 
-* ListMiscellany 6 [pendiente]
+* ListMiscellany 6
 gorro perro
 | (que está cerrado y vacío)|
 botas
@@ -2851,7 +2855,7 @@ ana agua
 yo
 | (que estás cerrado y vacío)|
 
-* ListMiscellany 7 [pendiente]
+* ListMiscellany 7
 gorro perro yo
 | (cerrado, vacío y alumbrando)|
 botas
@@ -2870,7 +2874,7 @@ botas
 ana agua
 | (alumbrando y que llevas puesta|
 
-* ListMiscellany 9 [pendiente]
+* ListMiscellany 9
 siempre
 | (alumbrando|
 
@@ -2885,7 +2889,7 @@ botas
 ana agua
 | (que llevas puesta|
 
-* ListMiscellany 11 [pendiente]
+* ListMiscellany 11
 gorro ana perro agua
 | (que está |
 botas
@@ -2893,7 +2897,7 @@ botas
 yo
 | (que estás |
 
-* ListMiscellany 12 [pendiente]
+* ListMiscellany 12
 gorro perro yo
 |abierto|
 botas
@@ -2901,7 +2905,7 @@ botas
 ana agua
 |abierta|
 
-* ListMiscellany 13 [pendiente]
+* ListMiscellany 13
 gorro perro yo
 |abierto, pero vacío|
 botas
@@ -2909,7 +2913,7 @@ botas
 ana agua
 |abierta, pero vacía|
 
-* ListMiscellany 14 [pendiente]
+* ListMiscellany 14
 gorro perro yo
 |cerrado|
 botas
@@ -2917,7 +2921,7 @@ botas
 ana agua
 |cerrada|
 
-* ListMiscellany 15 [pendiente]
+* ListMiscellany 15
 gorro perro yo
 |cerrado con llave|
 botas
@@ -2936,7 +2940,7 @@ botas
 ana agua
 | vacía|
 
-* ListMiscellany 17 [pendiente]
+* ListMiscellany 17
 gorro perro
 | (que está vacío)|
 botas
@@ -2951,7 +2955,7 @@ yo
 siempre
 | que contiene |
 
-* ListMiscellany 19 [pendiente]
+* ListMiscellany 19
 gorro perro
 | (sobre el |
 botas
@@ -2971,7 +2975,7 @@ ana agua yo
 agua
 |, encima d|
 
-* ListMiscellany 21 [pendiente]
+* ListMiscellany 21
 gorro perro
 | (en el |
 botas
@@ -2991,7 +2995,7 @@ ana agua yo
 agua
 |, dentro d|
 
-* Listen 1 [pendiente]
+* Listen 1
 todos: 1s
 |No escucho nada fuera de lo común.¶
 todos: 1p
@@ -3009,7 +3013,7 @@ todos: orco
 todos: elfas
 |Las elfas no escuchan nada fuera de lo común.¶
 
-* Lock 1 [pendiente]
+* Lock 1
 gorro ana perro agua
 |No parece tener ningún tipo de cerrojo.¶
 botas
@@ -3084,7 +3088,7 @@ agua
 yo
 |Primero tendrás que cerrar ti mismo.¶
 
-* Lock 4 (con llave) [pendiente]
+* Lock 4 (con llave)
 gorro ana perro agua
 |No parece encajar en la cerradura.¶
 botas
@@ -3092,7 +3096,7 @@ botas
 yo
 |No pareces encajar en la cerradura.¶
 
-* Lock 4 (sin llave) [pendiente]
+* Lock 4 (sin llave)
 todos: 1s
 |Necesito algún tipo de llave.¶
 todos: 1p
@@ -3189,6 +3193,7 @@ perro
 |Echas el cerrojo al perro.¶
 agua
 |Echas el cerrojo a agua.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
 yo
 |Echas el cerrojo a ti mismo.¶
 
@@ -3222,7 +3227,7 @@ agua
 yo
 | (en ti mismo)|
 
-* Look 3 [pendiente]
+* Look 3
 siempre
 | (como (self object))|
 
@@ -3430,7 +3435,7 @@ yo
 |¶
 |Sobre ti mismo puedes ver también un dado.¶
 
-* Look 5 (lugar) [pendiente]
+* Look 5 (lugar)
 todos: 1s
 |¶
 |Puedo ver también unas cartas y un dado.¶
@@ -3558,7 +3563,7 @@ yo
 |¶
 |Sobre ti mismo puedes ver un dado.¶
 
-* Look 6 (lugar) [pendiente]
+* Look 6 (lugar)
 todos: 1s
 |¶
 |Puedo ver unas cartas y un dado.¶
@@ -3584,7 +3589,7 @@ todos: elfas
 |¶
 |Las elfas pueden ver unas cartas y un dado.¶
 
-* Look 7 [pendiente]
+* Look 7
 todos: 1s
 |No observo nada digno de mención al mirar hacia el norte.¶
 todos: 1p
@@ -3602,7 +3607,7 @@ todos: orco
 todos: elfas
 |Las elfas no observan nada digno de mención al mirar hacia el norte.¶
 
-* LookUnder 1 [pendiente]
+* LookUnder 1
 siempre
 |Está muy oscuro.¶
 
@@ -3625,7 +3630,7 @@ todos: orco
 todos: elfas
 |Las elfas no ven nada interesante.¶
 
-* Mild 1 [pendiente]
+* Mild 1
 siempre
 |Bastante.¶
 
@@ -3635,7 +3640,7 @@ siempre
 |(Sólo considero los dieciséis primeros objetos)¶
 |¶
 
-* Miscellany 2 [pendiente]
+* Miscellany 2
 siempre
 |¡No sé a qué objetos te refieres!¶
 
@@ -3649,12 +3654,12 @@ siempre
 siempre
 | Has ganado |
 
-* Miscellany 5 (derrota) [pendiente]
+* Miscellany 5 (derrota)
 siempre
 |¶
 |¿Quieres REINICIAR, RECUPERAR un juego guardado, ANULAR tu último movimiento, ver la PUNTUACIÓN de este juego o TERMINAR?¶
 
-* Miscellany 5 (victoria) [pendiente]
+* Miscellany 5 (victoria)
 siempre
 |¶
 |¿Quieres REINICIAR, RECUPERAR un juego guardado, ANULAR tu último movimiento, ver la PUNTUACIÓN de este juego, ver algunas CURIOSIDADES o TERMINAR?¶
@@ -3665,7 +3670,7 @@ siempre
 |¶
 |¿Quieres REINICIAR, RECUPERAR un juego guardado, ANULAR tu último movimiento, ver la PUNTUACIÓN de este juego o TERMINAR?¶
 
-* Miscellany 6 [pendiente]
+* Miscellany 6
 siempre
 |[Tu intérprete no puede "deshacer" acciones, ¡lo siento!]¶
 
@@ -3677,11 +3682,11 @@ siempre
 siempre
 |[No puedes "deshacer" más.]¶
 
-* Miscellany 8 [pendiente]
+* Miscellany 8
 siempre
 |Por favor, da una de las respuestas anteriores.¶
 
-* Miscellany 9 [pendiente]
+* Miscellany 9
 todos: 1s
 |¶
 |¡Me he quedado a oscuras!¶
@@ -3701,11 +3706,11 @@ todos: 3p elfas
 |¶
 |¡Se han quedado a oscuras!¶
 
-* Miscellany 10 [pendiente]
+* Miscellany 10
 siempre
 |¿Perdón?¶
 
-* Miscellany 11 [pendiente]
+* Miscellany 11
 todos: 1s
 |[No puedo "deshacer" lo que no he hecho.]¶
 todos: 1p
@@ -3719,15 +3724,15 @@ todos: 3s orco
 todos: 3p elfas
 |[No pueden "deshacer" lo que no han hecho.]¶
 
-* Miscellany 13 [pendiente]
+* Miscellany 13
 siempre
 |[Retrocediendo al turno anterior.]¶
 
-* Miscellany 14 [pendiente]
+* Miscellany 14
 siempre
 |Lo siento, eso no puede corregirse.¶
 
-* Miscellany 15 [pendiente]
+* Miscellany 15
 siempre
 |No te preocupes.¶
 
@@ -3737,7 +3742,7 @@ siempre
 siempre
 |"eepa" sólo puede corregir una palabra.¶
 
-* Miscellany 17 [pendiente]
+* Miscellany 17
 todos: 1s
 |Está muy oscuro y no puedo ver nada.¶
 todos: 1p
@@ -3751,23 +3756,23 @@ todos: 3s orco
 todos: 3p elfas
 |Está muy oscuro y no pueden ver nada.¶
 
-* Miscellany 19 [pendiente]
+* Miscellany 19
 siempre
 |Tan buen aspecto como siempre.¶
 
-* Miscellany 20 [pendiente]
+* Miscellany 20
 siempre
 |Para repetir un comando como "rana, salta", escribe "repite", en lugar de "rana, repite".¶
 
-* Miscellany 21 [pendiente]
+* Miscellany 21
 siempre
 |No hay comando que repetir.¶
 
-* Miscellany 22 [pendiente]
+* Miscellany 22
 siempre
 |No puedes empezar la frase con una coma.¶
 
-* Miscellany 23 [pendiente]
+* Miscellany 23
 siempre
 |Parece que quieres hablar con alguien, pero no veo con quién.¶
 
@@ -3806,7 +3811,7 @@ agua
 yo
 |No puedes hablar con ti mismo.¶
 
-* Miscellany 25 [pendiente]
+* Miscellany 25
 siempre
 |Para hablar con alguien intenta "alguien, hola" o algo así.¶
 
@@ -3841,10 +3846,11 @@ perro
 |(primero tratas de coger al perro)¶
 agua
 |(primero tratas de coger agua)¶
+! falta «te» junto al verbo, que «a ti mismo» exige
 yo
 |(primero tratas de coger a ti mismo)¶
 
-* Miscellany 27 [pendiente]
+* Miscellany 27
 siempre
 |No entendí esa frase.¶
 
@@ -3853,7 +3859,7 @@ siempre
 siempre
 |Intenta de nuevo, porque sólo te pude entender: |
 
-* Miscellany 29 [pendiente]
+* Miscellany 29
 siempre
 |No comprendí ese número.¶
 
@@ -3872,7 +3878,7 @@ todos: 3s orco
 todos: 3p elfas
 |No ven eso que dices.¶
 
-* Miscellany 31 [pendiente]
+* Miscellany 31
 siempre
 |¡Pareces haber dicho muy poca cosa!¶
 
@@ -3891,7 +3897,7 @@ todos: 3s orco
 todos: 3p elfas
 |¡No tienen eso!¶
 
-* Miscellany 33 [pendiente]
+* Miscellany 33
 siempre
 |No puedes especificar objetos múltiples con ese verbo.¶
 
@@ -3900,7 +3906,7 @@ siempre
 siempre
 |Sólo puedes especificar objetos múltiples una vez en cada línea.¶
 
-* Miscellany 35 [pendiente]
+* Miscellany 35
 gorro perro yo
 |No estoy seguro de a qué se refiere "-lo".¶
 botas
@@ -3908,7 +3914,7 @@ botas
 ana agua
 |No estoy seguro de a qué se refiere "-la".¶
 
-* Miscellany 36 [pendiente]
+* Miscellany 36
 siempre
 |Has exceptuado algo que no estaba incluido.¶
 
@@ -3932,11 +3938,11 @@ todos: 3s orco
 todos: 3p elfas
 |Sólo pueden hacer eso con seres animados.¶
 
-* Miscellany 38 [pendiente]
+* Miscellany 38
 siempre
 |No conozco ese verbo.¶
 
-* Miscellany 39 [pendiente]
+* Miscellany 39
 siempre
 |Eso no es importante.¶
 
@@ -3971,14 +3977,15 @@ perro
 |Ahora mismo no puedes ver lo que representa el pronombre "-lo" (el perro).¶
 agua
 |Ahora mismo no puedes ver lo que representa el pronombre "-la" (agua).¶
+! «ti mismo» solo va detrás de una preposición
 yo
 |Ahora mismo no puedes ver lo que representa el pronombre "-lo" (ti mismo).¶
 
-* Miscellany 41 [pendiente]
+* Miscellany 41
 siempre
 |No entendí la última parte de la orden.¶
 
-* Miscellany 42 (ninguno) [pendiente]
+* Miscellany 42 (ninguno)
 siempre
 |No hay suficientes.¶
 
@@ -4004,7 +4011,7 @@ siempre
 siempre
 |Sólo hay tres disponibles para esa acción.¶
 
-* Miscellany 43 [pendiente]
+* Miscellany 43
 todos: 1s
 |¡No encuentro nada para hacer eso!¶
 todos: 1p
@@ -4018,11 +4025,11 @@ todos: 3s orco
 todos: 3p elfas
 |¡No encuentran nada para hacer eso!¶
 
-* Miscellany 44 (coger) [pendiente]
+* Miscellany 44 (coger)
 siempre
 |No hay nada para coger.¶
 
-* Miscellany 44 (dejar, sin nada) [pendiente]
+* Miscellany 44 (dejar, sin nada)
 todos: 1s
 |¡Pero si no llevo nada!¶
 todos: 1p
@@ -4036,7 +4043,7 @@ todos: 3s orco
 todos: 3p elfas
 |¡Pero si no llevan nada!¶
 
-* Miscellany 44 (dejar, con algo) [pendiente]
+* Miscellany 44 (dejar, con algo)
 todos: 1s
 |¡Pero si no llevo nada de eso!¶
 todos: 1p
@@ -4050,19 +4057,19 @@ todos: 3s orco
 todos: 3p elfas
 |¡Pero si no llevan nada de eso!¶
 
-* Miscellany 45 (dos candidatos) [pendiente]
+* Miscellany 45 (dos candidatos)
 siempre
 |¿Quién concretamente, el orco o las elfas|
 
-* Miscellany 45 (tres candidatos) [pendiente]
+* Miscellany 45 (tres candidatos)
 siempre
 |¿Quién concretamente, el orco, las elfas o Ana|
 
-* Miscellany 46 (dos candidatos) [pendiente]
+* Miscellany 46 (dos candidatos)
 siempre
 |¿Cuál concretamente, el gorro o las botas|
 
-* Miscellany 46 (tres candidatos) [pendiente]
+* Miscellany 46 (tres candidatos)
 siempre
 |¿Cuál concretamente, el gorro, las botas o agua|
 
@@ -4161,32 +4168,33 @@ siempre
 |Tu puntuación ha disminuido en tres puntos|
 
 * Miscellany 51 [pendiente]
+! falta el punto final
 siempre
 |(Ya que ha ocurrido algo dramático, se ha recortado la lista de objetos sobre los que actuabas)¶
 
-* Miscellany 52 [pendiente]
+* Miscellany 52
 siempre
 |¶
 |Escribe un número del 1 al 5, 0 para volver a mostrarlo, o pulsa Intro.¶
 
-* Miscellany 53 [pendiente]
+* Miscellany 53
 siempre
 |¶
 |[Por favor, pulsa ESPACIO]¶
 
-* Miscellany 54 [pendiente]
+* Miscellany 54
 siempre
 |[Comentario guardado]¶
 
-* Miscellany 55 [pendiente]
+* Miscellany 55
 siempre
 |[Comentario NO guardado]¶
 
-* Miscellany 56 [pendiente]
+* Miscellany 56
 siempre
 |.¶
 
-* Miscellany 57 [pendiente]
+* Miscellany 57
 siempre
 |?¶
 
@@ -4333,11 +4341,11 @@ siempre
 siempre
 |Sólo era una pregunta retórica.¶
 
-* NotifyOff 1 [pendiente]
+* NotifyOff 1
 siempre
 |Notificación de puntuación desactivada.¶
 
-* NotifyOn 1 [pendiente]
+* NotifyOn 1
 siempre
 |Notificación de puntuación activada.¶
 
@@ -4348,11 +4356,11 @@ siempre
 |Objetos que has manejado:¶
 |¶
 
-* Objects 2 [pendiente]
+* Objects 2
 siempre
 |Ninguno.¶
 
-* Objects 3 [pendiente]
+* Objects 3
 gorro perro yo
 |   (puesto)|
 botas
@@ -4370,11 +4378,11 @@ siempre
 siempre
 |   (dejado con alguien)|
 
-* Objects 6 [pendiente]
+* Objects 6
 siempre
 |   (ahora en Cocina)|
 
-* Objects 7 [pendiente]
+* Objects 7
 gorro
 |   (ahora en el gorro)|
 botas
@@ -4406,7 +4414,7 @@ yo
 agua
 |   (ahora dentro dagua)|
 
-* Objects 9 [pendiente]
+* Objects 9
 gorro
 |   (ahora en el gorro)|
 botas
@@ -4420,7 +4428,7 @@ agua
 yo
 |   (ahora en ti mismo)|
 
-* Objects 10 [pendiente]
+* Objects 10
 gorro perro yo
 |   (perdido)|
 botas
@@ -4428,11 +4436,11 @@ botas
 ana agua
 |   (perdida)|
 
-* Open 1 [pendiente]
+* Open 1
 siempre
 |No es algo que pueda abrirse.¶
 
-* Open 2 [pendiente]
+* Open 2
 gorro perro
 |Está cerrado con llave.¶
 botas
@@ -4442,7 +4450,7 @@ ana agua
 yo
 |Estás cerrado con llave.¶
 
-* Open 3 [pendiente]
+* Open 3
 gorro perro
 |Ya estaba abierto.¶
 botas
@@ -4705,7 +4713,7 @@ yo
 siempre
 |Has visitado: |
 
-* Places 2 [pendiente]
+* Places 2
 siempre
 |.¶
 
@@ -4743,32 +4751,32 @@ todos: 3p elfas
 |No obtienen nada práctico de sus oraciones.¶
 |¶
 
-* Prompt 1 [pendiente]
+* Prompt 1
 siempre
 |¶
 |>|
 
-* Pronouns 1 [pendiente]
+* Pronouns 1
 siempre
 |En este momento, |
 
-* Pronouns 2 [pendiente]
+* Pronouns 2
 siempre
 |es |
 
-* Pronouns 3 [pendiente]
+* Pronouns 3
 siempre
 |no está definido|
 
-* Pronouns 4 [pendiente]
+* Pronouns 4
 siempre
 |el juego no conoce ningún pronombre.¶
 
-* Pronouns 5 [pendiente]
+* Pronouns 5
 siempre
 |.¶
 
-* Pull 1 [pendiente]
+* Pull 1
 todos: 1s
 |Castigarme así no sirve de nada.¶
 todos: 1p
@@ -4780,7 +4788,7 @@ todos: 2p
 todos: 3 orco elfas
 |Castigarse así no sirve de nada.¶
 
-* Pull 2 [pendiente]
+* Pull 2
 gorro perro
 |Está firmemente sujeto.¶
 botas
@@ -4790,7 +4798,7 @@ ana agua
 yo
 |Estás firmemente sujeto.¶
 
-* Pull 3 [pendiente]
+* Pull 3
 todos: 1s
 |No soy capaz.¶
 todos: 1p
@@ -4808,15 +4816,15 @@ todos: orco
 todos: elfas
 |Las elfas no son capaces.¶
 
-* Pull 4 [pendiente]
+* Pull 4
 siempre
 |No ocurre nada, aparentemente.¶
 
-* Pull 5 [pendiente]
+* Pull 5
 siempre
 |Eso sería, como poco, maleducado.¶
 
-* Pull 6 [pendiente]
+* Pull 6
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -4834,7 +4842,7 @@ todos: orco
 todos: elfas
 |Las elfas deciden que no es tan buena idea.¶
 
-* Push 1 [pendiente]
+* Push 1
 todos: 1s
 |Castigarme así no sirve de nada.¶
 todos: 1p
@@ -4846,7 +4854,7 @@ todos: 2p
 todos: 3 orco elfas
 |Castigarse así no sirve de nada.¶
 
-* Push 2 [pendiente]
+* Push 2
 gorro perro
 |Está firmemente sujeto.¶
 botas
@@ -4856,7 +4864,7 @@ ana agua
 yo
 |Estás firmemente sujeto.¶
 
-* Push 3 [pendiente]
+* Push 3
 todos: 1s
 |No soy capaz.¶
 todos: 1p
@@ -4874,11 +4882,11 @@ todos: orco
 todos: elfas
 |Las elfas no son capaces.¶
 
-* Push 4 [pendiente]
+* Push 4
 siempre
 |No ocurre nada, aparentemente.¶
 
-* Push 5 [pendiente]
+* Push 5
 siempre
 |Eso sería, como poco, maleducado.¶
 
@@ -4893,10 +4901,11 @@ perro
 |No creo que empujar al perro sirva para nada.¶
 agua
 |No creo que empujar agua sirva para nada.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
 yo
 |No creo que empujar a ti mismo sirva para nada.¶
 
-* PushDir 2 [pendiente]
+* PushDir 2
 siempre
 |Eso no es una dirección.¶
 
@@ -4909,8 +4918,10 @@ todos: 2s
 |No, no puedes en esa dirección.¶
 todos: 2p
 |No, no podéis en esa dirección.¶
+! con otro personaje, no dice quién actúa
 todos: 3s orco
 |No, no puede en esa dirección.¶
+! con otro personaje, no dice quién actúa
 todos: 3p elfas
 |No, no pueden en esa dirección.¶
 
@@ -5015,7 +5026,7 @@ ana perro yo
 agua
 |Antes tendrías quecogerla, y no sabes si se dejará.¶
 
-* PutOn 2 [pendiente]
+* PutOn 2
 todos: 1s
 |No puedo poner un objeto sobre sí mismo.¶
 todos: 1p
@@ -5033,7 +5044,7 @@ todos: orco
 todos: elfas
 |Las elfas no pueden poner un objeto sobre sí mismo.¶
 
-* PutOn 3 [pendiente]
+* PutOn 3
 gorro
 |Poner cosas sobre el gorro no servirá de nada.¶
 botas
@@ -5067,7 +5078,7 @@ todos: orco
 todos: elfas
 |Las elfas les falta destreza.¶
 
-* PutOn 6 [pendiente]
+* PutOn 6
 gorro
 |No queda sitio en el gorro para poner nada más.¶
 botas
@@ -5081,7 +5092,7 @@ agua
 yo
 |No queda sitio en ti mismo para poner nada más.¶
 
-* PutOn 7 [pendiente]
+* PutOn 7
 siempre
 |Hecho.¶
 
@@ -5129,11 +5140,11 @@ agua
 yo
 |Colocas ti mismo sobre el estante.¶
 
-* Quit 1 [pendiente]
+* Quit 1
 siempre
 |Por favor, responde sí o no.|
 
-* Quit 2 [pendiente]
+* Quit 2
 siempre
 |¿Realmente quieres abandonar el juego? |
 
@@ -5152,7 +5163,7 @@ agua
 yo
 |Por desgracia ti mismo estás cerrado.¶
 
-* Remove 2 (de una cosa) [pendiente]
+* Remove 2 (de una cosa)
 gorro ana perro agua
 |¡Pero si no está ahí ahora!¶
 botas
@@ -5160,7 +5171,7 @@ botas
 yo
 |¡Pero si no estás ahí ahora!¶
 
-* Remove 2 (de alguien) [pendiente]
+* Remove 2 (de alguien)
 gorro perro yo
 |¡Pero si no lo tiene!¶
 botas
@@ -5168,7 +5179,7 @@ botas
 ana agua
 |¡Pero si no la tiene!¶
 
-* Remove 2 (de varios) [pendiente]
+* Remove 2 (de varios)
 gorro perro yo
 |¡Pero si no lo tienen!¶
 botas
@@ -5176,7 +5187,7 @@ botas
 ana agua
 |¡Pero si no la tienen!¶
 
-* Remove 3 (sacar) [pendiente]
+* Remove 3 (sacar)
 gorro perro yo
 |Sacado.¶
 botas
@@ -5184,7 +5195,7 @@ botas
 ana agua
 |Sacada.¶
 
-* Remove 3 (quitar) [pendiente]
+* Remove 3 (quitar)
 gorro perro yo
 |Quitado.¶
 botas
@@ -5192,7 +5203,7 @@ botas
 ana agua
 |Quitada.¶
 
-* Remove 4 [pendiente]
+* Remove 4
 gorro ana perro agua
 |¡Pero si no está dentro ni encima de nada!¶
 botas
@@ -5200,23 +5211,23 @@ botas
 yo
 |¡Pero si no estás dentro ni encima de nada!¶
 
-* Restart 1 [pendiente]
+* Restart 1
 siempre
 |¿Realmente quieres reiniciar el juego? |
 
-* Restart 2 [pendiente]
+* Restart 2
 siempre
 |Error.¶
 
-* Restore 1 [pendiente]
+* Restore 1
 siempre
 |Error. No se pudo recuperar la partida.¶
 
-* Restore 2 [pendiente]
+* Restore 2
 siempre
 |Ok.¶
 
-* Rub 1 [pendiente]
+* Rub 1
 todos: 1s
 |No lograré nada frotando eso.¶
 todos: 1p
@@ -5234,7 +5245,7 @@ todos: orco
 todos: elfas
 |Las elfas no lograrán nada frotando eso.¶
 
-* Rub 2 [pendiente]
+* Rub 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -5327,15 +5338,15 @@ siempre
 siempre
 - INFSP6 no tiene este mensaje
 
-* Save 1 [pendiente]
+* Save 1
 siempre
 |Error. No se pudo guardar.¶
 
-* Save 2 [pendiente]
+* Save 2
 siempre
 |Ok.¶
 
-* Score 1 (varios turnos) [pendiente]
+* Score 1 (varios turnos)
 todos: 1s
 |Hasta el momento mi puntuación es 3 de un total de 10, en 5 turnos|
 todos: 1p
@@ -5347,7 +5358,7 @@ todos: 2p
 todos: 3 orco elfas
 |Hasta el momento su puntuación es 3 de un total de 10, en 5 turnos|
 
-* Score 1 (un turno) [pendiente]
+* Score 1 (un turno)
 todos: 1s
 |Hasta el momento mi puntuación es 3 de un total de 10, en 1 turno|
 todos: 1p
@@ -5376,7 +5387,7 @@ todos: 2p
 todos: 3 orco elfas
 |Hasta el momento su puntuación es 3 de un total de 10, en 0 turno|
 
-* Score 1 (al terminar) [pendiente]
+* Score 1 (al terminar)
 todos: 1s
 |En este juego, mi puntuación ha sido 3 de un total de 10, en 5 turnos|
 todos: 1p
@@ -5388,41 +5399,41 @@ todos: 2p
 todos: 3 orco elfas
 |En este juego, su puntuación ha sido 3 de un total de 10, en 5 turnos|
 
-* Score 2 [pendiente]
+* Score 2
 siempre
 |Este juego no tiene conteo de puntuación.¶
 
-* ScriptOff 1 [pendiente]
+* ScriptOff 1
 siempre
 |La transcripción ya estaba desactivada.¶
 
-* ScriptOff 2 [pendiente]
+* ScriptOff 2
 siempre
 |¶
 |Fin de la transcripción.¶
 
-* ScriptOff 3 [pendiente]
+* ScriptOff 3
 siempre
 |Intento fallido de finalización de transcripción.¶
 
-* ScriptOn 1 [pendiente]
+* ScriptOn 1
 siempre
 |La transcripción ya estaba activada.¶
 
-* ScriptOn 2 [pendiente]
+* ScriptOn 2
 siempre
 |Iniciando la transcripción de¶
 |(datos de la versión)¶
 
-* ScriptOn 3 [pendiente]
+* ScriptOn 3
 siempre
 |Intento fallido de comienzo de transcripción.¶
 
-* Search 1 [pendiente]
+* Search 1
 siempre
 |Está muy oscuro.¶
 
-* Search 2 [pendiente]
+* Search 2
 gorro
 |No hay nada sobre el gorro.¶
 botas
@@ -5506,7 +5517,7 @@ agua
 yo
 |Sobre ti mismo ves unas cartas y un dado.¶
 
-* Search 4 [pendiente]
+* Search 4
 todos: 1s
 |No encuentro nada interesante.¶
 todos: 1p
@@ -5655,7 +5666,7 @@ agua
 yo
 |En ti mismo ves unas cartas y un dado.¶
 
-* Set 1 [pendiente]
+* Set 1
 todos: 1s
 |No, no puedo.¶
 todos: 1p
@@ -5673,7 +5684,7 @@ todos: orco
 todos: elfas
 |No, las elfas no pueden.¶
 
-* SetTo 1 [pendiente]
+* SetTo 1
 siempre
 |Eso no puede regularse a ningún valor.¶
 
@@ -5747,8 +5758,10 @@ todos: 2s
 |Cantas fatal.¶
 todos: 2p
 |Cantáis fatal.¶
+! con otro personaje, no dice quién actúa
 todos: 3s orco
 |Canta fatal.¶
+! con otro personaje, no dice quién actúa
 todos: 3p elfas
 |Cantan fatal.¶
 
@@ -5791,7 +5804,7 @@ todos: orco
 todos: elfas
 |Las elfas no están especialmente somnolientas.¶
 
-* Smell 1 [pendiente]
+* Smell 1
 todos: 1s
 |No huelo nada extraño.¶
 todos: 1p
@@ -5809,7 +5822,7 @@ todos: orco
 todos: elfas
 |Las elfas no huelen nada extraño.¶
 
-* Smell 2 [pendiente]
+* Smell 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -5827,11 +5840,11 @@ todos: orco
 todos: elfas
 |Las elfas deciden que no es tan buena idea.¶
 
-* Sorry 1 [pendiente]
+* Sorry 1
 siempre
 |Oh, no es necesario que te disculpes.¶
 
-* Squeeze 1 [pendiente]
+* Squeeze 1
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -5869,11 +5882,11 @@ todos: orco
 todos: elfas
 |Las elfas no consiguen nada haciendo eso.¶
 
-* Strong 1 [pendiente]
+* Strong 1
 siempre
 |Los verdaderos aventureros no usan ese vocabulario.¶
 
-* Swim 1 [pendiente]
+* Swim 1
 siempre
 |No hay agua suficiente en la que nadar.¶
 
@@ -5886,11 +5899,11 @@ botas
 ana agua
 |No es adecuada para columpiarse.¶
 
-* SwitchOff 1 [pendiente]
+* SwitchOff 1
 siempre
 |No es algo que pueda apagarse.¶
 
-* SwitchOff 2 [pendiente]
+* SwitchOff 2
 gorro perro
 |Ya estaba apagado.¶
 botas
@@ -5944,11 +5957,11 @@ agua
 yo
 |Apagas ti mismo.¶
 
-* SwitchOn 1 [pendiente]
+* SwitchOn 1
 siempre
 |No es algo que pueda encenderse.¶
 
-* SwitchOn 2 [pendiente]
+* SwitchOn 2
 gorro perro
 |Ya estaba encendido.¶
 botas
@@ -6006,7 +6019,7 @@ agua
 yo
 |Enciendes ti mismo.¶
 
-* Take 1 [pendiente]
+* Take 1
 gorro perro yo
 |Cogido.¶
 botas
@@ -6064,6 +6077,7 @@ perro
 |No creo que al perro le gustara.¶
 agua
 |No creo que a agua le gustara.¶
+! es «te gustara»
 yo
 |No creo que a ti mismo le gustara.¶
 
@@ -6209,7 +6223,7 @@ agua
 yo
 |Ya tienes ti mismo.¶
 
-* Take 6 [pendiente]
+* Take 6
 gorro ana perro agua
 |Parece que pertenece al orco.¶
 botas
@@ -6217,7 +6231,7 @@ botas
 yo
 |Parece que perteneces al orco.¶
 
-* Take 7 [pendiente]
+* Take 7
 gorro ana perro agua
 |Parece formar parte del cofre.¶
 botas
@@ -6225,7 +6239,7 @@ botas
 yo
 |Pareces formar parte del cofre.¶
 
-* Take 8 [pendiente]
+* Take 8
 gorro ana perro agua
 |No está disponible.¶
 botas
@@ -6248,7 +6262,7 @@ agua
 yo
 |Tú no estás abierto.¶
 
-* Take 10 [pendiente]
+* Take 10
 todos: 1s
 |Difícilmente podría llevarme eso.¶
 todos: 1p
@@ -6283,7 +6297,7 @@ agua
 yo
 |Tú está fijo en el sitio.¶
 
-* Take 12 [pendiente]
+* Take 12
 todos: 1s
 |Ya llevo demasiadas cosas.¶
 todos: 1p
@@ -6337,7 +6351,7 @@ agua
 yo
 |(colocas ti mismo en la mochila para hacer sitio)¶
 
-* Taste 1 [pendiente]
+* Taste 1
 todos: 1s
 |No saboreo nada inesperado.¶
 todos: 1p
@@ -6355,7 +6369,7 @@ todos: orco
 todos: elfas
 |Las elfas no saborean nada inesperado.¶
 
-* Taste 2 [pendiente]
+* Taste 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -6409,7 +6423,7 @@ todos: orco
 todos: elfas
 |Las elfas hablan solas durante un rato.¶
 
-* Tell 2 [pendiente]
+* Tell 2
 todos: 1s
 |No he provocado ninguna reacción.¶
 todos: 1p
@@ -6427,15 +6441,15 @@ todos: orco
 todos: elfas
 |Las elfas no han provocado ninguna reacción.¶
 
-* Think 1 [pendiente]
+* Think 1
 siempre
 |Vaya. Qué buena idea.¶
 
-* ThrowAt 1 [pendiente]
+* ThrowAt 1
 siempre
 |No serviría de nada.¶
 
-* ThrowAt 2 [pendiente]
+* ThrowAt 2
 todos: 1s
 |En el último momento me echo atrás.¶
 todos: 1p
@@ -6453,7 +6467,7 @@ todos: orco
 todos: elfas
 |En el último momento las elfas se echan atrás.¶
 
-* Tie 1 [pendiente]
+* Tie 1
 todos: 1s
 |No lograré nada así.¶
 todos: 1p
@@ -6471,7 +6485,7 @@ todos: orco
 todos: elfas
 |Las elfas no lograrán nada así.¶
 
-* Tie 2 [pendiente]
+* Tie 2
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -6489,7 +6503,7 @@ todos: orco
 todos: elfas
 |Las elfas deciden que no es tan buena idea.¶
 
-* Touch 1 [pendiente]
+* Touch 1
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -6507,7 +6521,7 @@ todos: orco
 todos: elfas
 |Las elfas deciden que no es tan buena idea.¶
 
-* Touch 2 [pendiente]
+* Touch 2
 todos: 1s
 |No noto nada extraño al tacto.¶
 todos: 1p
@@ -6526,8 +6540,10 @@ todos: elfas
 |Las elfas no notan nada extraño al tacto.¶
 
 * Touch 3 [pendiente]
+! en primera persona no se entiende como rechazo
 todos: 1s
 |Si creo que eso servirá de algo...¶
+! en primera persona no se entiende como rechazo
 todos: 1p
 |Si creemos que eso servirá de algo...¶
 todos: 2s
@@ -6598,7 +6614,7 @@ botas: elfas
 ana agua
 |Ya la tienes.¶
 
-* Turn 1 [pendiente]
+* Turn 1
 todos: 1s
 |Castigarme así no sirve de nada.¶
 todos: 1p
@@ -6610,7 +6626,7 @@ todos: 2p
 todos: 3 orco elfas
 |Castigarse así no sirve de nada.¶
 
-* Turn 2 [pendiente]
+* Turn 2
 gorro perro
 |Está firmemente sujeto.¶
 botas
@@ -6620,7 +6636,7 @@ ana agua
 yo
 |Estás firmemente sujeto.¶
 
-* Turn 3 [pendiente]
+* Turn 3
 todos: 1s
 |No soy capaz.¶
 todos: 1p
@@ -6638,15 +6654,15 @@ todos: orco
 todos: elfas
 |Las elfas no son capaces.¶
 
-* Turn 4 [pendiente]
+* Turn 4
 siempre
 |No ocurre nada, aparentemente.¶
 
-* Turn 5 [pendiente]
+* Turn 5
 siempre
 |Eso sería, como poco, maleducado.¶
 
-* Unlock 1 [pendiente]
+* Unlock 1
 gorro ana perro agua
 |No parece tener ningún tipo de cerrojo.¶
 botas
@@ -6669,7 +6685,7 @@ agua
 yo
 |Tú ya tenías abierto el cerrojo.¶
 
-* Unlock 3 (con llave) [pendiente]
+* Unlock 3 (con llave)
 gorro ana perro agua
 |No parece encajar en la cerradura.¶
 botas
@@ -6677,7 +6693,7 @@ botas
 yo
 |No pareces encajar en la cerradura.¶
 
-* Unlock 3 (sin llave) [pendiente]
+* Unlock 3 (sin llave)
 todos: 1s
 |Necesito algún tipo de llave.¶
 todos: 1p
@@ -6730,6 +6746,7 @@ perro
 |Quitas el cerrojo al perro con la llave.¶
 agua
 |Quitas el cerrojo a agua con la llave.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
 yo
 |Quitas el cerrojo a ti mismo con la llave.¶
 
@@ -6772,6 +6789,7 @@ perro
 |Quitas el cerrojo al perro.¶
 agua
 |Quitas el cerrojo a agua.¶
+! falta «te» junto al verbo, que «a ti mismo» exige
 yo
 |Quitas el cerrojo a ti mismo.¶
 
@@ -6794,23 +6812,23 @@ todos: orco
 todos: elfas
 |Las elfas tienen que especificar en qué dirección ir.¶
 
-* Verify 1 [pendiente]
+* Verify 1
 siempre
 |Fichero de juego verificado e intacto.¶
 
-* Verify 2 [pendiente]
+* Verify 2
 siempre
 |El fichero de juego no parece intacto, puede estar corrompido (a menos que estés jugando con un intérprete muy primitivo que no sea capaz de realizar la comprobación).¶
 
-* Wait 1 [pendiente]
+* Wait 1
 siempre
 |Pasa el tiempo...¶
 
-* Wake 1 [pendiente]
+* Wake 1
 siempre
 |La cruda realidad es que esto no es un sueño.¶
 
-* WakeOther 1 [pendiente]
+* WakeOther 1
 siempre
 |No parece necesario hacer eso.¶
 
@@ -7044,7 +7062,7 @@ agua
 yo
 |Te sientes ridículo agitando ti mismo.¶
 
-* Wave 3 [pendiente]
+* Wave 3
 todos: 1s
 |Decido que no es tan buena idea.¶
 todos: 1p
@@ -7152,7 +7170,7 @@ todos: orco
 todos: elfas
 |Las elfas se ven ridículas gesticulando así.¶
 
-* Wear 1 [pendiente]
+* Wear 1
 todos: 1s
 |¡No puedo ponerme eso!¶
 todos: 1p
