@@ -1,4 +1,5 @@
-# Los mensajes numerados que imprime la biblioteca, agrupados por mensaje. Lo escribe
+# Lo que imprime la biblioteca, agrupado por mensaje; primero, los mensajes numerados,
+# y detrás de lo demás, lo que cambia en dialecto sudamericano. Lo escribe
 # «probar.py --escribir-textos mensajes» y lo compara «probar.py mensajes». El formato
 # se explica en ../LEEME.md. Las marcas «!», «?», «-» y «@» se ponen a mano.
 #
@@ -528,168 +529,208 @@ ana agua
 * Drop 4 (en un recipiente) [pendiente]
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1s
 |Tengo que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1p
 |Teneemos que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2s
 |Tienes que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2p
 |Tenéis que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3s
 |Tiene que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3p
 |Tienen que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: orco
 |El orco tiene que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: elfas
 |Las elfas tienen que coger primero el gorro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1s
 |Tengo que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1p
 |Teneemos que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2s
 |Tienes que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2p
 |Tenéis que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3s
 |Tiene que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3p
 |Tienen que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: orco
 |El orco tiene que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: elfas
 |Las elfas tienen que coger primero las botas de dentro de el cofre antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 ana
 |Tienes que coger primero a Ana de dentro de el cofre antes de dejarla.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 perro
 |Tienes que coger primero al perro de dentro de el cofre antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 agua
 |Tienes que coger primero agua de dentro de el cofre antes de dejarla.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 yo
 |Tienes que coger primero a ti mismo de dentro de el cofre antes de dejarlo.|
 
 * Drop 4 (en un soporte) [pendiente]
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1s
 |Tengo que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1p
 |Teneemos que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2s
 |Tienes que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2p
 |Tenéis que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3s
 |Tiene que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3p
 |Tienen que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: orco
 |El orco tiene que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: elfas
 |Las elfas tienen que coger primero el gorro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1s
 |Tengo que coger primero las botas de encima de el estante antes de dejarlas.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1p
 |Teneemos que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2s
 |Tienes que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2p
 |Tenéis que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3s
 |Tiene que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3p
 |Tienen que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: orco
 |El orco tiene que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: elfas
 |Las elfas tienen que coger primero las botas de encima de el estante antes de dejarlas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 ana
 |Tienes que coger primero a Ana de encima de el estante antes de dejarla.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 perro
 |Tienes que coger primero al perro de encima de el estante antes de dejarlo.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 agua
 |Tienes que coger primero agua de encima de el estante antes de dejarla.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 yo
 |Tienes que coger primero a ti mismo de encima de el estante antes de dejarlo.|
 
@@ -7327,172 +7368,212 @@ yo
 * Wear 5 (en un recipiente) [pendiente]
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1s
 |Tengo que coger primero el gorro de dentro de el cofre antes de poder ponerme el gorro.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1p
 |Teneemos que coger primero el gorro de dentro de el cofre antes de poder ponernos el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2s
 |Tienes que coger primero el gorro de dentro de el cofre antes de poder ponerte el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2p
 |Tenéis que coger primero el gorro de dentro de el cofre antes de poder poneros el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3s
 |Tiene que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3p
 |Tienen que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: orco
 |El orco tiene que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: elfas
 |Las elfas tienen que coger primero el gorro de dentro de el cofre antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1s
 |Tengo que coger primero las botas de dentro de el cofre antes de poder ponerme las botas.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1p
 |Teneemos que coger primero las botas de dentro de el cofre antes de poder ponernos las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2s
 |Tienes que coger primero las botas de dentro de el cofre antes de poder ponerte las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2p
 |Tenéis que coger primero las botas de dentro de el cofre antes de poder poneros las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3s
 |Tiene que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3p
 |Tienen que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: orco
 |El orco tiene que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: elfas
 |Las elfas tienen que coger primero las botas de dentro de el cofre antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
 ! falta la «a» ante el nombre de una persona
+! «coger» no cambia en dialecto sudamericano
 ana
 |Tienes que coger primero a Ana de dentro de el cofre antes de poder ponerte Ana.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 perro
 |Tienes que coger primero al perro de dentro de el cofre antes de poder ponerte el perro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 agua
 |Tienes que coger primero agua de dentro de el cofre antes de poder ponerte agua.|
 ! «de el» se contrae en «del»
 ! no termina la línea
 ! «ti mismo» solo va detrás de una preposición
+! «coger» no cambia en dialecto sudamericano
 yo
 |Tienes que coger primero a ti mismo de dentro de el cofre antes de poder ponerte ti mismo.|
 
 * Wear 5 (en un soporte) [pendiente]
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1s
 |Tengo que coger primero el gorro de encima de el estante antes de poder ponerme el gorro.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 1p
 |Teneemos que coger primero el gorro de encima de el estante antes de poder ponernos el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2s
 |Tienes que coger primero el gorro de encima de el estante antes de poder ponerte el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 2p
 |Tenéis que coger primero el gorro de encima de el estante antes de poder poneros el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3s
 |Tiene que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: 3p
 |Tienen que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: orco
 |El orco tiene que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 gorro: elfas
 |Las elfas tienen que coger primero el gorro de encima de el estante antes de poder ponerse el gorro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1s
 |Tengo que coger primero las botas de encima de el estante antes de poder ponerme las botas.|
 ! es «tenemos»
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 1p
 |Teneemos que coger primero las botas de encima de el estante antes de poder ponernos las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2s
 |Tienes que coger primero las botas de encima de el estante antes de poder ponerte las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 2p
 |Tenéis que coger primero las botas de encima de el estante antes de poder poneros las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3s
 |Tiene que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: 3p
 |Tienen que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: orco
 |El orco tiene que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 botas: elfas
 |Las elfas tienen que coger primero las botas de encima de el estante antes de poder ponerse las botas.|
 ! «de el» se contrae en «del»
 ! no termina la línea
 ! falta la «a» ante el nombre de una persona
+! «coger» no cambia en dialecto sudamericano
 ana
 |Tienes que coger primero a Ana de encima de el estante antes de poder ponerte Ana.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 perro
 |Tienes que coger primero al perro de encima de el estante antes de poder ponerte el perro.|
 ! «de el» se contrae en «del»
 ! no termina la línea
+! «coger» no cambia en dialecto sudamericano
 agua
 |Tienes que coger primero agua de encima de el estante antes de poder ponerte agua.|
 ! «de el» se contrae en «del»
 ! no termina la línea
 ! «ti mismo» solo va detrás de una preposición
+! «coger» no cambia en dialecto sudamericano
 yo
 |Tienes que coger primero a ti mismo de encima de el estante antes de poder ponerte ti mismo.|
 
@@ -7500,3 +7581,2053 @@ yo
 ! «solo» se escribe sin tilde
 siempre
 |Sólo era una pregunta retórica.¶
+
+* números de 0 a 9 [pendiente]
+siempre
+|0 = cero¶
+|1 = un¶
+|2 = dos¶
+|3 = tres¶
+|4 = cuatro¶
+|5 = cinco¶
+|6 = seis¶
+|7 = siete¶
+|8 = ocho¶
+|9 = nueve¶
+
+* números de 10 a 19 [pendiente]
+siempre
+|10 = diez¶
+|11 = once¶
+|12 = doce¶
+|13 = trece¶
+|14 = catorce¶
+|15 = quince¶
+|16 = dieciséis¶
+|17 = diecisiete¶
+|18 = dieciocho¶
+|19 = diecinueve¶
+
+* números de 20 a 29 [pendiente]
+? ¿«veintiún», con tilde?
+siempre
+|20 = veinte¶
+|21 = veintiun¶
+|22 = veintidós¶
+|23 = veintitrés¶
+|24 = veinticuatro¶
+|25 = veinticinco¶
+|26 = veintiséis¶
+|27 = veintisiete¶
+|28 = veintiocho¶
+|29 = veintinueve¶
+
+* números de 30 a 39 [pendiente]
+siempre
+|30 = treinta¶
+|31 = treinta y un¶
+|32 = treinta y dos¶
+|33 = treinta y tres¶
+|34 = treinta y cuatro¶
+|35 = treinta y cinco¶
+|36 = treinta y seis¶
+|37 = treinta y siete¶
+|38 = treinta y ocho¶
+|39 = treinta y nueve¶
+
+* números de 40 a 49 [pendiente]
+siempre
+|40 = cuarenta¶
+|41 = cuarenta y un¶
+|42 = cuarenta y dos¶
+|43 = cuarenta y tres¶
+|44 = cuarenta y cuatro¶
+|45 = cuarenta y cinco¶
+|46 = cuarenta y seis¶
+|47 = cuarenta y siete¶
+|48 = cuarenta y ocho¶
+|49 = cuarenta y nueve¶
+
+* números de 50 a 59 [pendiente]
+siempre
+|50 = cincuenta¶
+|51 = cincuenta y un¶
+|52 = cincuenta y dos¶
+|53 = cincuenta y tres¶
+|54 = cincuenta y cuatro¶
+|55 = cincuenta y cinco¶
+|56 = cincuenta y seis¶
+|57 = cincuenta y siete¶
+|58 = cincuenta y ocho¶
+|59 = cincuenta y nueve¶
+
+* números de 60 a 69 [pendiente]
+siempre
+|60 = sesenta¶
+|61 = sesenta y un¶
+|62 = sesenta y dos¶
+|63 = sesenta y tres¶
+|64 = sesenta y cuatro¶
+|65 = sesenta y cinco¶
+|66 = sesenta y seis¶
+|67 = sesenta y siete¶
+|68 = sesenta y ocho¶
+|69 = sesenta y nueve¶
+
+* números de 70 a 79 [pendiente]
+siempre
+|70 = setenta¶
+|71 = setenta y un¶
+|72 = setenta y dos¶
+|73 = setenta y tres¶
+|74 = setenta y cuatro¶
+|75 = setenta y cinco¶
+|76 = setenta y seis¶
+|77 = setenta y siete¶
+|78 = setenta y ocho¶
+|79 = setenta y nueve¶
+
+* números de 80 a 89 [pendiente]
+siempre
+|80 = ochenta¶
+|81 = ochenta y un¶
+|82 = ochenta y dos¶
+|83 = ochenta y tres¶
+|84 = ochenta y cuatro¶
+|85 = ochenta y cinco¶
+|86 = ochenta y seis¶
+|87 = ochenta y siete¶
+|88 = ochenta y ocho¶
+|89 = ochenta y nueve¶
+
+* números de 90 a 99 [pendiente]
+siempre
+|90 = noventa¶
+|91 = noventa y un¶
+|92 = noventa y dos¶
+|93 = noventa y tres¶
+|94 = noventa y cuatro¶
+|95 = noventa y cinco¶
+|96 = noventa y seis¶
+|97 = noventa y siete¶
+|98 = noventa y ocho¶
+|99 = noventa y nueve¶
+
+* números de 100 a 109 [pendiente]
+! 100 es «cien»
+siempre
+|100 = ciento¶
+|101 = ciento un¶
+|102 = ciento dos¶
+|103 = ciento tres¶
+|104 = ciento cuatro¶
+|105 = ciento cinco¶
+|106 = ciento seis¶
+|107 = ciento siete¶
+|108 = ciento ocho¶
+|109 = ciento nueve¶
+
+* números de 110 a 119 [pendiente]
+siempre
+|110 = ciento diez¶
+|111 = ciento once¶
+|112 = ciento doce¶
+|113 = ciento trece¶
+|114 = ciento catorce¶
+|115 = ciento quince¶
+|116 = ciento dieciséis¶
+|117 = ciento diecisiete¶
+|118 = ciento dieciocho¶
+|119 = ciento diecinueve¶
+
+* números de 120 a 129 [pendiente]
+? ¿«veintiún», con tilde?
+siempre
+|120 = ciento veinte¶
+|121 = ciento veintiun¶
+|122 = ciento veintidós¶
+|123 = ciento veintitrés¶
+|124 = ciento veinticuatro¶
+|125 = ciento veinticinco¶
+|126 = ciento veintiséis¶
+|127 = ciento veintisiete¶
+|128 = ciento veintiocho¶
+|129 = ciento veintinueve¶
+
+* números de 130 a 139 [pendiente]
+siempre
+|130 = ciento treinta¶
+|131 = ciento treinta y un¶
+|132 = ciento treinta y dos¶
+|133 = ciento treinta y tres¶
+|134 = ciento treinta y cuatro¶
+|135 = ciento treinta y cinco¶
+|136 = ciento treinta y seis¶
+|137 = ciento treinta y siete¶
+|138 = ciento treinta y ocho¶
+|139 = ciento treinta y nueve¶
+
+* números de 140 a 149 [pendiente]
+siempre
+|140 = ciento cuarenta¶
+|141 = ciento cuarenta y un¶
+|142 = ciento cuarenta y dos¶
+|143 = ciento cuarenta y tres¶
+|144 = ciento cuarenta y cuatro¶
+|145 = ciento cuarenta y cinco¶
+|146 = ciento cuarenta y seis¶
+|147 = ciento cuarenta y siete¶
+|148 = ciento cuarenta y ocho¶
+|149 = ciento cuarenta y nueve¶
+
+* números de 150 a 159 [pendiente]
+siempre
+|150 = ciento cincuenta¶
+|151 = ciento cincuenta y un¶
+|152 = ciento cincuenta y dos¶
+|153 = ciento cincuenta y tres¶
+|154 = ciento cincuenta y cuatro¶
+|155 = ciento cincuenta y cinco¶
+|156 = ciento cincuenta y seis¶
+|157 = ciento cincuenta y siete¶
+|158 = ciento cincuenta y ocho¶
+|159 = ciento cincuenta y nueve¶
+
+* números de 160 a 169 [pendiente]
+siempre
+|160 = ciento sesenta¶
+|161 = ciento sesenta y un¶
+|162 = ciento sesenta y dos¶
+|163 = ciento sesenta y tres¶
+|164 = ciento sesenta y cuatro¶
+|165 = ciento sesenta y cinco¶
+|166 = ciento sesenta y seis¶
+|167 = ciento sesenta y siete¶
+|168 = ciento sesenta y ocho¶
+|169 = ciento sesenta y nueve¶
+
+* números de 170 a 179 [pendiente]
+siempre
+|170 = ciento setenta¶
+|171 = ciento setenta y un¶
+|172 = ciento setenta y dos¶
+|173 = ciento setenta y tres¶
+|174 = ciento setenta y cuatro¶
+|175 = ciento setenta y cinco¶
+|176 = ciento setenta y seis¶
+|177 = ciento setenta y siete¶
+|178 = ciento setenta y ocho¶
+|179 = ciento setenta y nueve¶
+
+* números de 180 a 189 [pendiente]
+siempre
+|180 = ciento ochenta¶
+|181 = ciento ochenta y un¶
+|182 = ciento ochenta y dos¶
+|183 = ciento ochenta y tres¶
+|184 = ciento ochenta y cuatro¶
+|185 = ciento ochenta y cinco¶
+|186 = ciento ochenta y seis¶
+|187 = ciento ochenta y siete¶
+|188 = ciento ochenta y ocho¶
+|189 = ciento ochenta y nueve¶
+
+* números de 190 a 199 [pendiente]
+siempre
+|190 = ciento noventa¶
+|191 = ciento noventa y un¶
+|192 = ciento noventa y dos¶
+|193 = ciento noventa y tres¶
+|194 = ciento noventa y cuatro¶
+|195 = ciento noventa y cinco¶
+|196 = ciento noventa y seis¶
+|197 = ciento noventa y siete¶
+|198 = ciento noventa y ocho¶
+|199 = ciento noventa y nueve¶
+
+* centenas [pendiente]
+siempre
+|200 = doscientos¶
+|300 = trescientos¶
+|400 = cuatrocientos¶
+|500 = quinientos¶
+|600 = seiscientos¶
+|700 = setecientos¶
+|800 = ochocientos¶
+|900 = novecientos¶
+|201 = doscientos un¶
+|316 = trescientos dieciséis¶
+|999 = novecientos noventa y nueve¶
+
+* millares [pendiente]
+! 1100 es «mil cien»
+? ¿«veintiún», con tilde?
+siempre
+|1000 = mil¶
+|1001 = mil un¶
+|1100 = mil ciento¶
+|1999 = mil novecientos noventa y nueve¶
+|2000 = dos mil¶
+|2022 = dos mil veintidós¶
+|3500 = tres mil quinientos¶
+|10000 = diez mil¶
+|21000 = veintiun mil¶
+|31000 = treinta y un mil¶
+|32767 = treinta y dos mil setecientos sesenta y siete¶
+
+* números negativos [pendiente]
+! -100 es «menos cien»
+? ¿«veintiún», con tilde?
+siempre
+|-1 = menos un¶
+|-10 = menos diez¶
+|-16 = menos dieciséis¶
+|-21 = menos veintiun¶
+|-100 = menos ciento¶
+|-101 = menos ciento un¶
+|-999 = menos novecientos noventa y nueve¶
+|-1000 = menos mil¶
+|-32767 = menos treinta y dos mil setecientos sesenta y siete¶
+
+* horas de la mañana [pendiente]
+! sobra el espacio ante las horas de una cifra y ante las 12
+? ¿«a. m.» y «p. m.»?
+siempre
+|0:00 =  12:00 am¶
+|1:00 =  1:00 am¶
+|2:00 =  2:00 am¶
+|3:00 =  3:00 am¶
+|4:00 =  4:00 am¶
+|5:00 =  5:00 am¶
+|6:00 =  6:00 am¶
+|7:00 =  7:00 am¶
+|8:00 =  8:00 am¶
+|9:00 =  9:00 am¶
+|10:00 = 10:00 am¶
+|11:00 = 11:00 am¶
+|0:05 =  12:05 am¶
+|1:10 =  1:10 am¶
+|11:59 = 11:59 am¶
+
+* horas de la tarde [pendiente]
+! sobra el espacio ante las horas de una cifra y ante las 12
+? ¿«a. m.» y «p. m.»?
+siempre
+|12:00 =  12:00 pm¶
+|13:00 =  1:00 pm¶
+|14:00 =  2:00 pm¶
+|15:00 =  3:00 pm¶
+|16:00 =  4:00 pm¶
+|17:00 =  5:00 pm¶
+|18:00 =  6:00 pm¶
+|19:00 =  7:00 pm¶
+|20:00 =  8:00 pm¶
+|21:00 =  9:00 pm¶
+|22:00 = 10:00 pm¶
+|23:00 = 11:00 pm¶
+|12:05 =  12:05 pm¶
+|13:10 =  1:10 pm¶
+|23:59 = 11:59 pm¶
+
+* direcciones [pendiente]
+? «al suroeste» frente a «al sudeste» y a «sudoeste», que es el nombre del objeto
+siempre
+|norte = al norte¶
+|sur = al sur¶
+|este = al este¶
+|oeste = al oeste¶
+|nordeste = al nordeste¶
+|noroeste = al noroeste¶
+|sudeste = al sudeste¶
+|sudoeste = al suroeste¶
+|arriba = arriba¶
+|abajo = abajo¶
+|interior = dentro¶
+|exterior = fuera¶
+
+* artículos y contracciones (el gorro) [pendiente]
+siempre
+|(the) = el gorro¶
+|(The) = El gorro¶
+|(a) = un gorro¶
+|(A) = Un gorro¶
+|(el_) = el ¶
+|(un_) = un ¶
+|(del) = del gorro¶
+|(_Del) = Del gorro¶
+|(al) = al gorro¶
+|(_Al) = Al gorro¶
+
+* artículos y contracciones (los guantes) [pendiente]
+siempre
+|(the) = los guantes¶
+|(The) = Los guantes¶
+|(a) = unos guantes¶
+|(A) = Unos guantes¶
+|(el_) = los ¶
+|(un_) = unos ¶
+|(del) = de los guantes¶
+|(_Del) = De los guantes¶
+|(al) = a los guantes¶
+|(_Al) = A los guantes¶
+
+* artículos y contracciones (la llave) [pendiente]
+siempre
+|(the) = la llave¶
+|(The) = La llave¶
+|(a) = una llave¶
+|(A) = Una llave¶
+|(el_) = la ¶
+|(un_) = una ¶
+|(del) = de la llave¶
+|(_Del) = De la llave¶
+|(al) = a la llave¶
+|(_Al) = A la llave¶
+
+* artículos y contracciones (las botas) [pendiente]
+siempre
+|(the) = las botas¶
+|(The) = Las botas¶
+|(a) = unas botas¶
+|(A) = Unas botas¶
+|(el_) = las ¶
+|(un_) = unas ¶
+|(del) = de las botas¶
+|(_Del) = De las botas¶
+|(al) = a las botas¶
+|(_Al) = A las botas¶
+
+* artículos y contracciones (el águila) [pendiente]
+siempre
+|(the) = el águila¶
+|(The) = El águila¶
+|(a) = un águila¶
+|(A) = Un águila¶
+|(el_) = el ¶
+|(un_) = un ¶
+|(del) = del águila¶
+|(_Del) = Del águila¶
+|(al) = al águila¶
+|(_Al) = Al águila¶
+
+* artículos y contracciones (agua, sin artículo) [pendiente]
+! (The) y (A) empiezan en minúscula
+siempre
+|(the) = agua¶
+|(The) = agua¶
+|(a) = agua¶
+|(A) = agua¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de agua¶
+|(_Del) = De agua¶
+|(al) = a agua¶
+|(_Al) = A agua¶
+@ Glulx: tras un artículo «el», se pierde «de»
+! (The) y (A) empiezan en minúscula
+! se pierde «de» ante un objeto sin artículo
+siempre
+|(the) = agua¶
+|(The) = agua¶
+|(a) = agua¶
+|(A) = agua¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = dagua¶
+|(_Del) = Dagua¶
+|(al) = a agua¶
+|(_Al) = A agua¶
+
+* artículos y contracciones (Ana) [pendiente]
+siempre
+|(the) = Ana¶
+|(The) = Ana¶
+|(a) = a Ana¶
+|(A) = Ana¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de Ana¶
+|(_Del) = De Ana¶
+|(al) = a Ana¶
+|(_Al) = A Ana¶
+
+* artículos y contracciones (algo de pan) [pendiente]
+siempre
+|(the) = el pan¶
+|(The) = El pan¶
+|(a) = algo de pan¶
+|(A) = Algo de pan¶
+|(el_) = el ¶
+|(un_) = un ¶
+|(del) = del pan¶
+|(_Del) = Del pan¶
+|(al) = al pan¶
+|(_Al) = Al pan¶
+
+* artículos y contracciones (el protagonista) [pendiente]
+! «yo mismo» no va detrás de una preposición: es «mí mismo»
+todos: 1sm
+|(the) = yo mismo¶
+|(The) = Yo¶
+|(a) = a yo mismo¶
+|(A) = Yo mismo¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de yo mismo¶
+|(_Del) = De yo mismo¶
+|(al) = a yo mismo¶
+|(_Al) = A yo mismo¶
+! «yo mismo» no va detrás de una preposición: es «mí mismo»
+! (the) no concuerda con una protagonista
+todos: 1sf
+|(the) = yo mismo¶
+|(The) = Yo¶
+|(a) = a yo misma¶
+|(A) = Yo misma¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de yo misma¶
+|(_Del) = De yo misma¶
+|(al) = a yo misma¶
+|(_Al) = A yo misma¶
+! (the) no concuerda con el plural
+todos: 1pm
+|(the) = yo mismo¶
+|(The) = Nosotros¶
+|(a) = a nosotros mismos¶
+|(A) = Nosotros mismos¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de nosotros mismos¶
+|(_Del) = De nosotros mismos¶
+|(al) = a nosotros mismos¶
+|(_Al) = A nosotros mismos¶
+! (the) no concuerda con el plural
+todos: 1pf
+|(the) = yo mismo¶
+|(The) = Nosotras¶
+|(a) = a nosotras mismas¶
+|(A) = Nosotras mismas¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de nosotras mismas¶
+|(_Del) = De nosotras mismas¶
+|(al) = a nosotras mismas¶
+|(_Al) = A nosotras mismas¶
+! «ti mismo» solo va detrás de una preposición
+todos: 2sm orco elfas
+|(the) = ti mismo¶
+|(The) = Tú¶
+|(a) = a ti mismo¶
+|(A) = Ti mismo¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de ti mismo¶
+|(_Del) = De ti mismo¶
+|(al) = a ti mismo¶
+|(_Al) = A ti mismo¶
+! (the) no concuerda con una protagonista
+! «ti mismo» solo va detrás de una preposición
+todos: 2sf
+|(the) = ti mismo¶
+|(The) = Tú¶
+|(a) = a ti misma¶
+|(A) = Ti misma¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de ti misma¶
+|(_Del) = De ti misma¶
+|(al) = a ti misma¶
+|(_Al) = A ti misma¶
+! (the) no concuerda con el plural
+! «ti mismo» solo va detrás de una preposición
+todos: 2pm
+|(the) = ti mismo¶
+|(The) = Vosotros¶
+|(a) = a vosotros mismos¶
+|(A) = Vosotros mismos¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de vosotros mismos¶
+|(_Del) = De vosotros mismos¶
+|(al) = a vosotros mismos¶
+|(_Al) = A vosotros mismos¶
+! (the) no concuerda con el plural
+! «ti mismo» solo va detrás de una preposición
+todos: 2pf
+|(the) = ti mismo¶
+|(The) = Vosotras¶
+|(a) = a vosotras mismas¶
+|(A) = Vosotras mismas¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de vosotras mismas¶
+|(_Del) = De vosotras mismas¶
+|(al) = a vosotras mismas¶
+|(_Al) = A vosotras mismas¶
+todos: 3sm
+|(the) = él mismo¶
+|(The) = Él mismo¶
+|(a) = a él mismo¶
+|(A) = Él mismo¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de él mismo¶
+|(_Del) = De él mismo¶
+|(al) = a él mismo¶
+|(_Al) = A él mismo¶
+? (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
+todos: 3sf
+|(the) = ella misma¶
+|(The) = Ella misma¶
+|(a) = a ella misma¶
+|(A) = Ella misma¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de ella misma¶
+|(_Del) = De ella misma¶
+|(al) = al ella misma¶
+|(_Al) = Al ella misma¶
+? (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
+todos: 3pm
+|(the) = ellos mismos¶
+|(The) = Ellos mismos¶
+|(a) = a ellos mismos¶
+|(A) = Ellos mismos¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de ellos mismos¶
+|(_Del) = De ellos mismos¶
+|(al) = al ellos mismos¶
+|(_Al) = Al ellos mismos¶
+? (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
+todos: 3pf
+|(the) = ellas mismas¶
+|(The) = Ellas mismas¶
+|(a) = a ellas mismas¶
+|(A) = Ellas mismas¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de ellas mismas¶
+|(_Del) = De ellas mismas¶
+|(al) = al ellas mismas¶
+|(_Al) = Al ellas mismas¶
+@ Glulx: no pone la mayúscula a una letra con tilde
+! (The) y (A) empiezan en minúscula
+todos: 3sm
+|(the) = él mismo¶
+|(The) = él mismo¶
+|(a) = a él mismo¶
+|(A) = él mismo¶
+|(el_) = ¶
+|(un_) = ¶
+|(del) = de él mismo¶
+|(_Del) = De él mismo¶
+|(al) = a él mismo¶
+|(_Al) = A él mismo¶
+
+* infinitivos de abandonar [pendiente]
+siempre
+|abandonar = abandonar el juego¶
+|acabar = abandonar el juego¶
+|fin = abandonar el juego¶
+|q = abandonar el juego¶
+|quit = abandonar el juego¶
+|terminar = abandonar el juego¶
+
+* infinitivos de abraza [pendiente]
+siempre
+|abraza = abrazar¶
+|besa = besar¶
+
+* infinitivos de abre [pendiente]
+siempre
+|abre = abrir¶
+
+* infinitivos de abrillant [pendiente]
+! «abrillantr»: el diccionario corta el verbo a nueve letras
+siempre
+|abrillant = abrillantr¶
+|friega = fregar¶
+|frota = frotar¶
+|lava = lavar¶
+|limpia = limpiar¶
+|pule = pulir¶
+
+* infinitivos de aburrido [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|aburrido = aburridor¶
+|bobo = bobor¶
+|idiota = idiotar¶
+|tonto = tontor¶
+
+* infinitivos de adquiere [pendiente]
+siempre
+|adquiere = adquirir¶
+|compra = comprar¶
+
+* infinitivos de afuera [pendiente]
+? «levantarse» y «levantarte» pierden el pronombre al cortarse a nueve letras
+siempre
+|afuera = salir¶
+|fuera = salir¶
+|levantars = levantar¶
+|levantart = levantar¶
+|sal = salir¶
+
+* infinitivos de agita [pendiente]
+siempre
+|agita = agitar¶
+|ondea = ondear¶
+|sacude = sacudir¶
+
+* infinitivos de ajusta [pendiente]
+siempre
+|ajusta = ajustar¶
+|fija = fijar¶
+|set = ajustar¶
+
+* infinitivos de anda [pendiente]
+siempre
+|anda = andar¶
+|camina = caminar¶
+|corre = correr¶
+|ir = ir¶
+|ve = ir¶
+|vuelve = volver¶
+
+* infinitivos de apaga [pendiente]
+! «desconectr»: el diccionario corta el verbo a nueve letras
+siempre
+|apaga = apagar¶
+|desconect = desconectr¶
+
+* infinitivos de aplasta [pendiente]
+siempre
+|aplasta = aplastar¶
+|destruye = destruir¶
+|golpea = golpear¶
+|patea = patear¶
+|pisotea = pisotear¶
+|rompe = romper¶
+
+* infinitivos de aprieta [pendiente]
+siempre
+|aprieta = apretar¶
+|estruja = estrujar¶
+|retuerce = retorcer¶
+|tuerce = torcer¶
+
+* infinitivos de arroja [pendiente]
+siempre
+|arroja = arrojar¶
+|lanza = lanzar¶
+
+* infinitivos de asesina [pendiente]
+siempre
+|asesina = asesinar¶
+|ataca = atacar¶
+|mata = matar¶
+|noquea = noquear¶
+|tortura = torturar¶
+
+* infinitivos de ata [pendiente]
+siempre
+|ata = atar¶
+|enchufa = enchufar¶
+|enlaza = enlazar¶
+|une = unir¶
+
+* infinitivos de atornilla [pendiente]
+! «desatornir»: el diccionario corta el verbo a nueve letras
+siempre
+|atornilla = atornillar¶
+|desatorni = desatornir¶
+|gira = girar¶
+
+* infinitivos de atraviesa [pendiente]
+siempre
+|atraviesa = atravesar¶
+
+* infinitivos de baja [pendiente]
+siempre
+|baja = bajar¶
+
+* infinitivos de bajarse (en -me, -te o -se) [pendiente]
+todos: 1s
+|bajarse = bajarme¶
+|bajarte = bajarme¶
+|bajate = bajarme¶
+|levantate = levantarme¶
+|salirse = salirme¶
+|salirte = salirme¶
+|salte = salirme¶
+todos: 1p
+|bajarse = bajarnos¶
+|bajarte = bajarnos¶
+|bajate = bajarnos¶
+|levantate = levantarnos¶
+|salirse = salirnos¶
+|salirte = salirnos¶
+|salte = salirnos¶
+todos: 2s
+|bajarse = bajarte¶
+|bajarte = bajarte¶
+|bajate = bajarte¶
+|levantate = levantarte¶
+|salirse = salirte¶
+|salirte = salirte¶
+|salte = salirte¶
+todos: 2p
+|bajarse = bajaros¶
+|bajarte = bajaros¶
+|bajate = bajaros¶
+|levantate = levantaros¶
+|salirse = saliros¶
+|salirte = saliros¶
+|salte = saliros¶
+todos: 3 orco elfas
+|bajarse = bajarse¶
+|bajarte = bajarse¶
+|bajate = bajarse¶
+|levantate = levantarse¶
+|salirse = salirse¶
+|salirte = salirse¶
+|salte = salirse¶
+
+* infinitivos de balancear [pendiente]
+? pierden el pronombre al cortarse a nueve letras
+siempre
+|balancear = balancear¶
+|balanceat = balancear¶
+|columpiar = columpiar¶
+|columpiat = columpiar¶
+
+* infinitivos de bebe [pendiente]
+siempre
+|bebe = beber¶
+
+* infinitivos de breve [pendiente]
+siempre
+|breve = cambiar a modo BREVE¶
+
+* infinitivos de brinca [pendiente]
+siempre
+|brinca = brincar¶
+|salta = saltar¶
+
+* infinitivos de busca [pendiente]
+siempre
+|busca = buscar¶
+
+* infinitivos de cabron [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|cabron = cabronr¶
+|cono = conor¶
+|jode = joder¶
+|joder = joderr¶
+|mierda = mierdar¶
+|puta = putar¶
+|puto = putor¶
+
+* infinitivos de cambia [pendiente]
+siempre
+|cambia = cambiar¶
+|transfier = transferir¶
+
+* infinitivos de canta [pendiente]
+siempre
+|canta = cantar¶
+
+* infinitivos de cargar [pendiente]
+siempre
+|cargar = cargar un juego previamente guardado en disco¶
+|load = cargar un juego previamente guardado en disco¶
+|recuperar = cargar un juego previamente guardado en disco¶
+|restaurar = cargar un juego previamente guardado en disco¶
+|restore = cargar un juego previamente guardado en disco¶
+
+* infinitivos de cava [pendiente]
+siempre
+|cava = cavar¶
+|excava = excavar¶
+
+* infinitivos de cierra [pendiente]
+siempre
+|cierra = cerrar¶
+
+* infinitivos de coge [pendiente]
+siempre
+|coge = coger¶
+|recoge = recoger¶
+|toma = tomar¶
+
+* infinitivos de coloca [pendiente]
+siempre
+|coloca = colocar¶
+|echa = echar¶
+|inserta = insertar¶
+|pon = poner¶
+
+* infinitivos de come (en -me, -te o -se) [pendiente]
+? «come» no lleva pronombre
+todos: 1s
+|come = comerme¶
+|comerse = comerme¶
+|comerte = comerme¶
+|comete = comerme¶
+? «come» no lleva pronombre
+todos: 1p
+|come = comernos¶
+|comerse = comernos¶
+|comerte = comernos¶
+|comete = comernos¶
+? «come» no lleva pronombre
+todos: 2s
+|come = comerte¶
+|comerse = comerte¶
+|comerte = comerte¶
+|comete = comerte¶
+? «come» no lleva pronombre
+todos: 2p
+|come = comeros¶
+|comerse = comeros¶
+|comerte = comeros¶
+|comete = comeros¶
+? «come» no lleva pronombre
+todos: 3 orco elfas
+|come = comerse¶
+|comerse = comerse¶
+|comerte = comerse¶
+|comete = comerse¶
+
+* infinitivos de conecta [pendiente]
+siempre
+|conecta = conectar¶
+
+* infinitivos de consulta [pendiente]
+siempre
+|consulta = consultar¶
+
+* infinitivos de corta [pendiente]
+siempre
+|corta = cortar¶
+|rasga = rasgar¶
+
+* infinitivos de corto [pendiente]
+siempre
+|corto = cambiar a modo SUPERBREVE¶
+|superbrev = cambiar a modo SUPERBREVE¶
+
+* infinitivos de cruza [pendiente]
+siempre
+|cruza = cruzar¶
+|entra = entrar¶
+
+* infinitivos de cubre [pendiente]
+siempre
+|cubre = cubrir¶
+|tapa = tapar¶
+
+* infinitivos de cuenta [pendiente]
+siempre
+|cuenta = contar¶
+|explica = explicar¶
+|habla = hablar¶
+|narra = narrar¶
+
+* infinitivos de da [pendiente]
+siempre
+|da = dar¶
+|dale = darle¶
+|ofrece = ofrecer¶
+|regala = regalar¶
+
+* infinitivos de darse (en -me, -te o -se) [pendiente]
+? «darse» y «dase» llevan dos pronombres
+todos: 1s
+|darse = darleme¶
+|dase = darleme¶
+? «darse» y «dase» llevan dos pronombres
+todos: 1p
+|darse = darlenos¶
+|dase = darlenos¶
+? «darse» y «dase» llevan dos pronombres
+todos: 2s
+|darse = darlete¶
+|dase = darlete¶
+? «darse» y «dase» llevan dos pronombres
+todos: 2p
+|darse = darleos¶
+|dase = darleos¶
+? «darse» y «dase» llevan dos pronombres
+todos: 3 orco elfas
+|darse = darlese¶
+|dase = darlese¶
+
+* infinitivos de deja [pendiente]
+siempre
+|deja = dejar¶
+|suelta = soltar¶
+
+* infinitivos de descansa [pendiente]
+siempre
+|descansa = descansar¶
+|ronca = roncar¶
+
+* infinitivos de describe [pendiente]
+! «inspeccior»: el diccionario corta el verbo a nueve letras
+siempre
+|describe = examinar¶
+|ex = examinar¶
+|examina = examinar¶
+|inspeccio = inspeccior¶
+|observa = observar¶
+
+* infinitivos de descubre [pendiente]
+siempre
+|descubre = descubrir¶
+|destapa = destapar¶
+
+* infinitivos de despierta [pendiente]
+siempre
+|despierta = despertar¶
+|espabila = espabilar¶
+
+* infinitivos de desplaza [pendiente]
+siempre
+|desplaza = desplazar¶
+|empuja = empujar¶
+|menea = menear¶
+|mueve = mover¶
+
+* infinitivos de di [pendiente]
+siempre
+|di = decir¶
+|dile = decir¶
+|grita = gritar¶
+|responde = responder¶
+
+* infinitivos de dialecto [pendiente]
+siempre
+|dialecto = cambiar el dialecto del juego¶
+
+* infinitivos de disculpa [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|disculpa = disculpar¶
+|perdon = perdonr¶
+|perdona = perdonar¶
+|sorry = sorryr¶
+
+* infinitivos de duerme (en -me, -te o -se) [pendiente]
+? «duerme» no lleva pronombre
+todos: 1s
+|duerme = dormirme¶
+? «duerme» no lleva pronombre
+todos: 1p
+|duerme = dormirnos¶
+? «duerme» no lleva pronombre
+todos: 2s
+|duerme = dormirte¶
+? «duerme» no lleva pronombre
+todos: 2p
+|duerme = dormiros¶
+? «duerme» no lleva pronombre
+todos: 3 orco elfas
+|duerme = dormirse¶
+
+* infinitivos de echarse (en -me, -te o -se) [pendiente]
+? «echarte» da «sentar», y «echarse», «echar»
+todos: 1s
+|echarse = echarme¶
+|echarte = sentarme¶
+|echate = echarme¶
+|sentarse = sentarme¶
+|sentarte = sentarme¶
+|sientate = sentarme¶
+? «echarte» da «sentar», y «echarse», «echar»
+todos: 1p
+|echarse = echarnos¶
+|echarte = sentarnos¶
+|echate = echarnos¶
+|sentarse = sentarnos¶
+|sentarte = sentarnos¶
+|sientate = sentarnos¶
+? «echarte» da «sentar», y «echarse», «echar»
+todos: 2s
+|echarse = echarte¶
+|echarte = sentarte¶
+|echate = echarte¶
+|sentarse = sentarte¶
+|sentarte = sentarte¶
+|sientate = sentarte¶
+? «echarte» da «sentar», y «echarse», «echar»
+todos: 2p
+|echarse = echaros¶
+|echarte = sentaros¶
+|echate = echaros¶
+|sentarse = sentaros¶
+|sentarte = sentaros¶
+|sientate = sentaros¶
+? «echarte» da «sentar», y «echarse», «echar»
+todos: 3 orco elfas
+|echarse = echarse¶
+|echarte = sentarse¶
+|echate = echarse¶
+|sentarse = sentarse¶
+|sentarte = sentarse¶
+|sientate = sentarse¶
+
+* infinitivos de enciende [pendiente]
+siempre
+|enciende = encender¶
+|prende = prender¶
+
+* infinitivos de ensena [pendiente]
+? es «enseñar»
+siempre
+|ensena = ensenar¶
+|muestra = mostrar¶
+
+* infinitivos de escala [pendiente]
+siempre
+|escala = escalar¶
+|trepa = trepar¶
+
+* infinitivos de escucha [pendiente]
+? es «oír», con tilde
+siempre
+|escucha = escuchar¶
+|oye = oir¶
+
+* infinitivos de espabilar [pendiente]
+? pierden el pronombre al cortarse a nueve letras
+siempre
+|espabilar = despertar¶
+|espabilat = despertar¶
+
+* infinitivos de espera [pendiente]
+siempre
+|espera = esperar¶
+|z = esperar¶
+
+* infinitivos de exits [pendiente]
+? «exitsr» no existe; ¿puede verlo quien juega?
+siempre
+|exits = exitsr¶
+|salidas = mostrar las salidas¶
+
+* infinitivos de gesticula [pendiente]
+siempre
+|gesticula = gesticular¶
+
+* infinitivos de guardar [pendiente]
+siempre
+|guardar = guardar en disco el estado del juego¶
+|salvar = guardar en disco el estado del juego¶
+|save = guardar en disco el estado del juego¶
+
+* infinitivos de huele [pendiente]
+siempre
+|huele = oler¶
+|olfatea = olfatear¶
+
+* infinitivos de i [pendiente]
+siempre
+|i = mostrar inventario¶
+|inv = mostrar inventario¶
+|inventari = mostrar inventario¶
+
+* infinitivos de ingiere [pendiente]
+siempre
+|ingiere = ingerir¶
+|mastica = masticar¶
+|traga = tragar¶
+
+* infinitivos de interroga [pendiente]
+siempre
+|interroga = interrogar¶
+|pregunta = preguntar¶
+
+* infinitivos de l [pendiente]
+! «verr»: añade una «r» a un infinitivo
+siempre
+|l = mirar¶
+|look = mirar¶
+|m = mirar¶
+|mira = mirar¶
+|ver = verr¶
+
+* infinitivos de lame (en -me, -te o -se) [pendiente]
+? «lame» no lleva pronombre
+todos: 1s
+|lame = lamerme¶
+? «lame» no lleva pronombre
+todos: 1p
+|lame = lamernos¶
+? «lame» no lleva pronombre
+todos: 2s
+|lame = lamerte¶
+? «lame» no lleva pronombre
+todos: 2p
+|lame = lameros¶
+? «lame» no lleva pronombre
+todos: 3 orco elfas
+|lame = lamerse¶
+
+* infinitivos de lamento [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|lamento = lamentor¶
+|siento = sientor¶
+
+* infinitivos de largo [pendiente]
+siempre
+|largo = cambiar a modo LARGO¶
+
+* infinitivos de lee [pendiente]
+siempre
+|lee = leer¶
+
+* infinitivos de llena [pendiente]
+siempre
+|llena = llenar¶
+|rellena = rellenar¶
+
+* infinitivos de lleva [pendiente]
+? «sujeta» da «llevar», que es otra cosa
+siempre
+|lleva = llevar¶
+|sujeta = llevar¶
+
+* infinitivos de lo [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|lo = lor¶
+
+* infinitivos de lucha [pendiente]
+siempre
+|lucha = luchar¶
+
+* infinitivos de lugares [pendiente]
+siempre
+|lugares = listar los lugares visitados¶
+|places = listar los lugares visitados¶
+
+* infinitivos de menearse (en -me, -te o -se) [pendiente]
+? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+todos: 1s
+|menearse = balancearme¶
+|menearte = menearterme¶
+|meneate = balancearme¶
+? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+todos: 1p
+|menearse = balancearnos¶
+|menearte = menearternos¶
+|meneate = balancearnos¶
+? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+todos: 2s
+|menearse = balancearte¶
+|menearte = menearterte¶
+|meneate = balancearte¶
+? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+todos: 2p
+|menearse = balancearos¶
+|menearte = menearteros¶
+|meneate = balancearos¶
+? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+todos: 3 orco elfas
+|menearse = balancearse¶
+|menearte = menearterse¶
+|meneate = balancearse¶
+
+* infinitivos de mete (en -me, -te o -se) [pendiente]
+siempre
+|mete = meter¶
+
+* infinitivos de meteme (en -me, -te o -se) [pendiente]
+todos: 1s
+|meteme = meterme¶
+|meterme = meterme¶
+|meterse = meterme¶
+|meterte = meterme¶
+|metete = meterme¶
+todos: 1p
+|meteme = meternos¶
+|meterme = meternos¶
+|meterse = meternos¶
+|meterte = meternos¶
+|metete = meternos¶
+todos: 2s
+|meteme = meterte¶
+|meterme = meterte¶
+|meterse = meterte¶
+|meterte = meterte¶
+|metete = meterte¶
+todos: 2p
+|meteme = meteros¶
+|meterme = meteros¶
+|meterse = meteros¶
+|meterte = meteros¶
+|metete = meteros¶
+todos: 3 orco elfas
+|meteme = meterse¶
+|meterme = meterse¶
+|meterse = meterse¶
+|meterte = meterse¶
+|metete = meterse¶
+
+* infinitivos de nada [pendiente]
+siempre
+|nada = nadar¶
+
+* infinitivos de normal [pendiente]
+siempre
+|normal = volver al modo de descripciones inicial¶
+
+* infinitivos de noscript [pendiente]
+siempre
+|noscript = desactivar la transcripción a disco¶
+|notranscr = desactivar la transcripción a disco¶
+|unscript = desactivar la transcripción a disco¶
+
+* infinitivos de notificac [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|notificac = notificacr¶
+|notificar = cambiar el estado de la NOTIFICACIÓN de PUNTOS¶
+|notify = cambiar el estado de la NOTIFICACIÓN de PUNTOS¶
+
+* infinitivos de nx [pendiente]
+siempre
+|nx = responder "no"¶
+
+* infinitivos de objects [pendiente]
+siempre
+|objects = listar los objetos que se han tenido¶
+|objetos = listar los objetos que se han tenido¶
+
+* infinitivos de ora [pendiente]
+siempre
+|ora = orar¶
+|reza = rezar¶
+
+* infinitivos de p [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+? «pronames» es «pronombres»
+siempre
+|p = pr¶
+|pronombre = ver el estado de los pronames¶
+
+* infinitivos de paladea [pendiente]
+siempre
+|paladea = paladear¶
+|prueba = probar¶
+|saborea = saborear¶
+
+* infinitivos de palanca [pendiente]
+siempre
+|palanca = hacer palanca en¶
+
+* infinitivos de palpa [pendiente]
+siempre
+|palpa = palpar¶
+|toca = tocar¶
+
+* infinitivos de pasa [pendiente]
+siempre
+|pasa = pasar¶
+
+* infinitivos de pide [pendiente]
+siempre
+|pide = pedir¶
+|pidele = pedir¶
+
+* infinitivos de piensa [pendiente]
+siempre
+|piensa = pensar¶
+
+* infinitivos de ponerme (en -me, -te o -se) [pendiente]
+? «viste» no lleva pronombre
+todos: 1s
+|ponerme = ponerme¶
+|ponerse = ponerme¶
+|ponerte = ponerme¶
+|ponme = ponerme¶
+|ponte = ponerme¶
+|vestirme = ponerme¶
+|vestirse = ponerme¶
+|vestirte = ponerme¶
+|viste = ponerme¶
+|visteme = ponerme¶
+|vistete = ponerme¶
+? «viste» no lleva pronombre
+todos: 1p
+|ponerme = ponernos¶
+|ponerse = ponernos¶
+|ponerte = ponernos¶
+|ponme = ponernos¶
+|ponte = ponernos¶
+|vestirme = ponernos¶
+|vestirse = ponernos¶
+|vestirte = ponernos¶
+|viste = ponernos¶
+|visteme = ponernos¶
+|vistete = ponernos¶
+? «viste» no lleva pronombre
+todos: 2s
+|ponerme = ponerte¶
+|ponerse = ponerte¶
+|ponerte = ponerte¶
+|ponme = ponerte¶
+|ponte = ponerte¶
+|vestirme = ponerte¶
+|vestirse = ponerte¶
+|vestirte = ponerte¶
+|viste = ponerte¶
+|visteme = ponerte¶
+|vistete = ponerte¶
+? «viste» no lleva pronombre
+todos: 2p
+|ponerme = poneros¶
+|ponerse = poneros¶
+|ponerte = poneros¶
+|ponme = poneros¶
+|ponte = poneros¶
+|vestirme = poneros¶
+|vestirse = poneros¶
+|vestirte = poneros¶
+|viste = poneros¶
+|visteme = poneros¶
+|vistete = poneros¶
+? «viste» no lleva pronombre
+todos: 3 orco elfas
+|ponerme = ponerse¶
+|ponerse = ponerse¶
+|ponerte = ponerse¶
+|ponme = ponerse¶
+|ponte = ponerse¶
+|vestirme = ponerse¶
+|vestirse = ponerse¶
+|vestirte = ponerse¶
+|viste = ponerse¶
+|visteme = ponerse¶
+|vistete = ponerse¶
+
+* infinitivos de pt [pendiente]
+siempre
+|pt = conocer la puntuación detallada¶
+|total = conocer la puntuación detallada¶
+
+* infinitivos de pulsa [pendiente]
+siempre
+|pulsa = pulsar¶
+
+* infinitivos de puntos [pendiente]
+siempre
+|puntos = conocer la puntuación¶
+|puntuacio = conocer la puntuación¶
+|score = conocer la puntuación¶
+
+* infinitivos de quema [pendiente]
+siempre
+|quema = quemar¶
+
+* infinitivos de quita [pendiente]
+siempre
+|quita = quitar¶
+|quitale = quitarle¶
+
+* infinitivos de quitame (en -me, -te o -se) [pendiente]
+todos: 1s
+|quitame = quitarme¶
+|quitarme = quitarme¶
+|quitarse = quitarme¶
+|quitarte = quitarme¶
+|quitate = quitarme¶
+|sacame = quitarme¶
+|sacarme = quitarme¶
+|sacarse = quitarme¶
+|sacarte = quitarme¶
+|sacate = quitarme¶
+todos: 1p
+|quitame = quitarnos¶
+|quitarme = quitarnos¶
+|quitarse = quitarnos¶
+|quitarte = quitarnos¶
+|quitate = quitarnos¶
+|sacame = quitarnos¶
+|sacarme = quitarnos¶
+|sacarse = quitarnos¶
+|sacarte = quitarnos¶
+|sacate = quitarnos¶
+todos: 2s
+|quitame = quitarte¶
+|quitarme = quitarte¶
+|quitarse = quitarte¶
+|quitarte = quitarte¶
+|quitate = quitarte¶
+|sacame = quitarte¶
+|sacarme = quitarte¶
+|sacarse = quitarte¶
+|sacarte = quitarte¶
+|sacate = quitarte¶
+todos: 2p
+|quitame = quitaros¶
+|quitarme = quitaros¶
+|quitarse = quitaros¶
+|quitarte = quitaros¶
+|quitate = quitaros¶
+|sacame = quitaros¶
+|sacarme = quitaros¶
+|sacarse = quitaros¶
+|sacarte = quitaros¶
+|sacate = quitaros¶
+todos: 3 orco elfas
+|quitame = quitarse¶
+|quitarme = quitarse¶
+|quitarse = quitarse¶
+|quitarte = quitarse¶
+|quitate = quitarse¶
+|sacame = quitarse¶
+|sacarme = quitarse¶
+|sacarse = quitarse¶
+|sacarte = quitarse¶
+|sacate = quitarse¶
+
+* infinitivos de rebusca [pendiente]
+siempre
+|rebusca = rebuscar¶
+|registra = registrar¶
+
+* infinitivos de reiniciar [pendiente]
+siempre
+|reiniciar = reiniciar el juego¶
+
+* infinitivos de saca [pendiente]
+siempre
+|saca = sacar¶
+
+* infinitivos de saluda [pendiente]
+siempre
+|saluda = saludar¶
+
+* infinitivos de script [pendiente]
+siempre
+|script = activar la transcripción a disco¶
+|transcrip = activar la transcripción a disco¶
+
+* infinitivos de si [pendiente]
+? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+siempre
+|si = responder "sí"¶
+|sí = sír¶
+
+* infinitivos de sienta [pendiente]
+siempre
+|sienta = sentar¶
+
+* infinitivos de sopla [pendiente]
+siempre
+|sopla = soplar¶
+
+* infinitivos de sube [pendiente]
+siempre
+|sube = subir¶
+
+* infinitivos de subete (en -me, -te o -se) [pendiente]
+todos: 1s
+|subete = subirme¶
+|subirse = subirme¶
+|subirte = subirme¶
+todos: 1p
+|subete = subirnos¶
+|subirse = subirnos¶
+|subirte = subirnos¶
+todos: 2s
+|subete = subirte¶
+|subirse = subirte¶
+|subirte = subirte¶
+todos: 2p
+|subete = subiros¶
+|subirse = subiros¶
+|subirte = subiros¶
+todos: 3 orco elfas
+|subete = subirse¶
+|subirse = subirse¶
+|subirte = subirse¶
+
+* infinitivos de tira [pendiente]
+siempre
+|tira = tirar¶
+
+* infinitivos de vacia [pendiente]
+siempre
+|vacia = vaciar¶
+
+* infinitivos de verbose (en -me, -te o -se) [pendiente]
+? añade un pronombre a «LARGO»
+todos: 1s
+|verbose = cambiar a modo LARGOme¶
+? añade un pronombre a «LARGO»
+todos: 1p
+|verbose = cambiar a modo LARGOnos¶
+? añade un pronombre a «LARGO»
+todos: 2s
+|verbose = cambiar a modo LARGOte¶
+? añade un pronombre a «LARGO»
+todos: 2p
+|verbose = cambiar a modo LARGOos¶
+? añade un pronombre a «LARGO»
+todos: 3 orco elfas
+|verbose = cambiar a modo LARGOse¶
+
+* infinitivos de verificar [pendiente]
+siempre
+|verificar = verificar la corrección del juego¶
+
+* infinitivos de version [pendiente]
+siempre
+|version = conocer el número de VERSIÓN del juego¶
+
+* infinitivos de vete (en -me, -te o -se) [pendiente]
+todos: 1s
+|vete = irme¶
+todos: 1p
+|vete = irnos¶
+todos: 2s
+|vete = irte¶
+todos: 2p
+|vete = iros¶
+todos: 3 orco elfas
+|vete = irse¶
+
+* infinitivos de x [pendiente]
+siempre
+|x = examinar¶
+
+* verbo coger según el dialecto [pendiente]
+siempre
+|(coge) = coger¶
+|(MCoge) = Coger¶
+|(MMCoge) = COGER¶
+
+* respuestas de DIALECTO [pendiente]
+? «estás» y «puedes» no siguen la voz; ¿se dirigen a quien juega?
+siempre
+|Actualmente estás jugando en el dialecto castellano. Puedes elegir dialecto usando el comando DIALECTO SUDAMERICANO o bien DIALECTO CASTELLANO.¶
+|Elegido dialecto SUDAMERICANO.¶
+|Elegido dialecto CASTELLANO.¶
+
+* Insert 1 (objeto) en sudamericano [pendiente]
+ana
+|Antes tendrías que tomarla y no sé si se dejará.¶
+perro
+|Antes tendrías que tomarlo y no sé si se dejará.¶
+! «dejarás» tendría que ser «dejará» o no usarse con el protagonista
+yo
+|Antes tendrías que tomarlo y no sé si se dejarás.¶
+
+* Insert 1 (objeto animado) en sudamericano [pendiente]
+gorro: 1s 3s
+|Antes tendría que tomarlo y no sé si se dejará.¶
+gorro: 1p
+|Antes tendríamos que tomarlo y no sé si se dejará.¶
+gorro: 2s
+|Antes tendrías que tomarlo y no sé si se dejará.¶
+! es «tendríais»
+gorro: 2p
+|Antes tendríáis que tomarlo y no sé si se dejará.¶
+gorro: 3p
+|Antes tendrían que tomarlo y no sé si se dejará.¶
+gorro: orco
+|El orco antes tendría que tomarlo y no sé si se dejará.¶
+gorro: elfas
+|Las elfas antes tendrían que tomarlo y no sé si se dejará.¶
+botas: 1s 3s
+|Antes tendría que tomarlas y no sé si se dejarán.¶
+botas: 1p
+|Antes tendríamos que tomarlas y no sé si se dejarán.¶
+botas: 2s
+|Antes tendrías que tomarlas y no sé si se dejarán.¶
+! es «tendríais»
+botas: 2p
+|Antes tendríáis que tomarlas y no sé si se dejarán.¶
+botas: 3p
+|Antes tendrían que tomarlas y no sé si se dejarán.¶
+botas: orco
+|El orco antes tendría que tomarlas y no sé si se dejarán.¶
+botas: elfas
+|Las elfas antes tendrían que tomarlas y no sé si se dejarán.¶
+agua
+|Antes tendrías que tomarla y no sé si se dejará.¶
+
+* Miscellany 26 en sudamericano [pendiente]
+gorro: 1s
+|(primero trato de tomar el gorro)¶
+gorro: 1p
+|(primero tratamos de tomar el gorro)¶
+gorro: 2s
+|(primero tratas de tomar el gorro)¶
+gorro: 2p
+|(primero tratáis de tomar el gorro)¶
+gorro: 3s orco
+|(primero trata de tomar el gorro)¶
+gorro: 3p elfas
+|(primero tratan de tomar el gorro)¶
+botas: 1s
+|(primero trato de tomar las botas)¶
+botas: 1p
+|(primero tratamos de tomar las botas)¶
+botas: 2s
+|(primero tratas de tomar las botas)¶
+botas: 2p
+|(primero tratáis de tomar las botas)¶
+botas: 3s orco
+|(primero trata de tomar las botas)¶
+botas: 3p elfas
+|(primero tratan de tomar las botas)¶
+ana
+|(primero tratas de tomar a Ana)¶
+perro
+|(primero tratas de tomar al perro)¶
+agua
+|(primero tratas de tomar agua)¶
+! falta «te» junto al verbo, que «a ti mismo» exige
+yo
+|(primero tratas de tomar a ti mismo)¶
+
+* Miscellany 58 (en un recipiente) en sudamericano [pendiente]
+! «de el» se contrae en «del»
+gorro: 1s
+|(primero trato de tomar el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 1p
+|(primero tratamos de tomar el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 2s
+|(primero tratas de tomar el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 2p
+|(primero tratáis de tomar el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 3s orco
+|(primero trata de tomar el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+gorro: 3p elfas
+|(primero tratan de tomar el gorro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 1s
+|(primero trato de tomar las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 1p
+|(primero tratamos de tomar las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 2s
+|(primero tratas de tomar las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 2p
+|(primero tratáis de tomar las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 3s orco
+|(primero trata de tomar las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+botas: 3p elfas
+|(primero tratan de tomar las botas de dentro de el cofre)¶
+! «de el» se contrae en «del»
+ana
+|(primero tratas de tomar a Ana de dentro de el cofre)¶
+! «de el» se contrae en «del»
+perro
+|(primero tratas de tomar al perro de dentro de el cofre)¶
+! «de el» se contrae en «del»
+agua
+|(primero tratas de tomar agua de dentro de el cofre)¶
+! «de el» se contrae en «del»
+yo
+|(primero tratas de tomar a ti mismo de dentro de el cofre)¶
+
+* Miscellany 58 (en un soporte) en sudamericano [pendiente]
+! «de el» se contrae en «del»
+gorro: 1s
+|(primero trato de tomar el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 1p
+|(primero tratamos de tomar el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 2s
+|(primero tratas de tomar el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 2p
+|(primero tratáis de tomar el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 3s orco
+|(primero trata de tomar el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+gorro: 3p elfas
+|(primero tratan de tomar el gorro de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 1s
+|(primero trato de tomar las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 1p
+|(primero tratamos de tomar las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 2s
+|(primero tratas de tomar las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 2p
+|(primero tratáis de tomar las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 3s orco
+|(primero trata de tomar las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+botas: 3p elfas
+|(primero tratan de tomar las botas de encima de el estante)¶
+! «de el» se contrae en «del»
+ana
+|(primero tratas de tomar a Ana de encima de el estante)¶
+! «de el» se contrae en «del»
+perro
+|(primero tratas de tomar al perro de encima de el estante)¶
+! «de el» se contrae en «del»
+agua
+|(primero tratas de tomar agua de encima de el estante)¶
+! «de el» se contrae en «del»
+yo
+|(primero tratas de tomar a ti mismo de encima de el estante)¶
+
+* PutOn 1 (objeto) en sudamericano [pendiente]
+! falta un espacio en «que coger»
+ana
+|Antes tendrías quetomarla, y no sabes si se dejará.¶
+! falta un espacio en «que coger»
+perro
+|Antes tendrías quetomarlo, y no sabes si se dejará.¶
+! falta un espacio en «que coger»
+! «dejarás» tendría que ser «dejará» o no usarse con el protagonista
+yo
+|Antes tendrías quetomarlo, y no sabes si se dejarás.¶
+
+* PutOn 1 (objeto animado) en sudamericano [pendiente]
+! falta un espacio en «que coger»
+gorro: 1s
+|Antes tendría quetomarlo, y no sé si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 1p
+|Antes tendríamos quetomarlo, y no sabemos si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 2s
+|Antes tendrías quetomarlo, y no sabes si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 2p
+|Antes tendríais quetomarlo, y no sabéis si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 3s
+|Antes tendría quetomarlo, y no sabe si se dejará.¶
+! falta un espacio en «que coger»
+gorro: 3p
+|Antes tendrían quetomarlo, y no saben si se dejará.¶
+! falta un espacio en «que coger»
+gorro: orco
+|El orco antes tendría quetomarlo, y no sabe si se dejará.¶
+! falta un espacio en «que coger»
+gorro: elfas
+|Las elfas antes tendrían quetomarlo, y no saben si se dejará.¶
+! falta un espacio en «que coger»
+botas: 1s
+|Antes tendría quetomarlas, y no sé si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 1p
+|Antes tendríamos quetomarlas, y no sabemos si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 2s
+|Antes tendrías quetomarlas, y no sabes si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 2p
+|Antes tendríais quetomarlas, y no sabéis si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 3s
+|Antes tendría quetomarlas, y no sabe si se dejarán.¶
+! falta un espacio en «que coger»
+botas: 3p
+|Antes tendrían quetomarlas, y no saben si se dejarán.¶
+! falta un espacio en «que coger»
+botas: orco
+|El orco antes tendría quetomarlas, y no sabe si se dejarán.¶
+! falta un espacio en «que coger»
+botas: elfas
+|Las elfas antes tendrían quetomarlas, y no saben si se dejarán.¶
+! falta un espacio en «que coger»
+agua
+|Antes tendrías quetomarla, y no sabes si se dejará.¶
+
+* Take 1 en sudamericano [pendiente]
+gorro perro yo
+|Tomado.¶
+botas
+|Tomadas.¶
+ana agua
+|Tomada.¶
+
+* verbo coger según el dialecto en sudamericano [pendiente]
+siempre
+|(coge) = tomar¶
+|(MCoge) = Tomar¶
+|(MMCoge) = TOMAR¶
+
+* respuestas de DIALECTO en sudamericano [pendiente]
+? «estás» y «puedes» no siguen la voz; ¿se dirigen a quien juega?
+siempre
+|Actualmente estás jugando en el dialecto sudamericano. Puedes elegir dialecto usando el comando DIALECTO SUDAMERICANO o bien DIALECTO CASTELLANO.¶
+|Elegido dialecto SUDAMERICANO.¶
+|Elegido dialecto CASTELLANO.¶
+
+* infinitivos de abstract [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|abstract = abstractr¶
+|xmueve = xmuever¶
+
+* infinitivos de acciones [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|acciones = accionesr¶
+|actions = actionsr¶
+
+* infinitivos de acentos [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|acentos = acentosr¶
+
+* infinitivos de alcance [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|alcance = alcancer¶
+|scope = scoper¶
+
+* infinitivos de aleatorio [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|aleatorio = aleatorior¶
+|predecibl = predeciblr¶
+|random = randomr¶
+
+* infinitivos de arboljueg [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|arboljueg = arboljuegr¶
+|tree = treer¶
+|xarbol = xarbolr¶
+
+* infinitivos de cambios [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|cambios = cambiosr¶
+|changes = changesr¶
+
+* infinitivos de daemons [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|daemons = daemonsr¶
+|temporiza = temporizar¶
+|timers = timersr¶
+
+* infinitivos de dict [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|dict = dictr¶
+|showdict = showdictr¶
+|xdicciona = xdiccionar¶
+
+* infinitivos de gonear [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|gonear = gonearr¶
+
+* infinitivos de goto [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|goto = gotor¶
+
+* infinitivos de grabacion [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|grabacion = grabacionr¶
+|recording = recordingr¶
+
+* infinitivos de irdonde [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|irdonde = irdonder¶
+|xir = xirr¶
+
+* infinitivos de mensajes [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|mensajes = mensajesr¶
+|messages = messagesr¶
+|routines = routinesr¶
+|rutinas = rutinasr¶
+
+* infinitivos de purloin [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|purloin = purloinr¶
+|xroba = xrobar¶
+
+* infinitivos de replay [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|replay = replayr¶
+|reproduci = reproducir¶
+
+* infinitivos de showobj [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|showobj = showobjr¶
+|xobjeto = xobjetor¶
+
+* infinitivos de trace [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|trace = tracer¶
+|traza = trazar¶
+
+* infinitivos de xlista [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+siempre
+|xlista = xlistar¶
+
+* infinitivos de xverbo [pendiente]
+@ DEBUG: el verbo solo existe con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|xverbo = xverbor¶
+
+* infinitivos de glklist [pendiente]
+@ Glulx con DEBUG: el verbo solo existe en Glulx con DEBUG
+? no son infinitivos, pero solo los ve quien prueba un juego
+siempre
+|glklist = glklistr¶

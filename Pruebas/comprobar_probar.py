@@ -449,12 +449,20 @@ class Mensajes(CopiaDeUnJuego):
         self.assertIn(antes, texto)
         archivo.write_text(texto.replace(antes, despues), encoding="utf-8")
 
-    def copiar_biblioteca(self, antes, despues):
-        """Da una copia de INFSP6 con un cambio en Spanish.h."""
+    def copiar_biblioteca(self, antes, despues, archivo="Spanish.h"):
+        """Da una copia de INFSP6 con un cambio en un archivo."""
         copia = self.pruebas.parent / "biblioteca"
+        shutil.rmtree(copia, ignore_errors=True)
         shutil.copytree(BIBLIOTECA, copia)
-        self.cambiar(antes, despues, copia / "Spanish.h")
+        self.cambiar(antes, despues, copia / archivo)
         return str(copia)
+
+    def comprobar_que_lo_detecta(self, motivo, *cambio):
+        """Con ese cambio en la biblioteca, falla por `motivo` en todas."""
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", self.copiar_biblioteca(*cambio))
+        self.assertEqual(codigo, 1, salida)
+        self.assertEqual(salida.count(motivo), len(CONFIGURACIONES), salida)
+        return salida
 
     def quitar_mensaje(self, titulo):
         """Quita un mensaje del archivo de textos."""
@@ -486,7 +494,6 @@ class Mensajes(CopiaDeUnJuego):
                                ("Pasa el tiempo...\";", "Pasa el tiempo... \";"),
                                ("Pasa el tiempo...\";", "Pasa el tiempo...^\";")):
             with self.subTest(despues):
-                shutil.rmtree(self.pruebas.parent / "biblioteca", ignore_errors=True)
                 copia = self.copiar_biblioteca(antes, despues)
                 codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
                 self.assertEqual(codigo, 1, salida)
@@ -512,6 +519,12 @@ class Mensajes(CopiaDeUnJuego):
     def test_falla_si_sobra_un_mensaje(self):
         self.agregar(self.textos, "\n* Listen 99\nsiempre\n|Nada.¶\n")
         self.comprobar_que_falla("«Listen 99»: ya no existe")
+
+    def test_falla_si_un_mensaje_guardado_esta_vacio(self):
+        for resto in ("", "\n* Listen 98\nsiempre\n|Nada.¶\n"):
+            with self.subTest(resto):
+                self.agregar(self.textos, "\n* Listen 99\n" + resto)
+                self.comprobar_que_falla("«Listen 99» no tiene textos")
 
     def test_falla_si_un_texto_vacio_no_tiene_motivo(self):
         self.agregar(self.textos, "\n* Listen 99\nsiempre\n-\n")
@@ -565,6 +578,70 @@ class Mensajes(CopiaDeUnJuego):
         esperado = (aprobado.replace("fuera de lo común.", "fuera de lo normal.")
                     .replace("\n* Listen 1\n", "\n* Listen 1 [pendiente]\n"))
         self.assertEqual(self.leer(), esperado)
+
+    # Dialecto sudamericano.
+
+    def test_falla_si_en_dialecto_sudamericano_cambia_un_mensaje_no_previsto(self):
+        self.comprobar_que_lo_detecta(
+            "«Listen 1 en sudamericano»: no está en mensajes.textos",
+            'Listen: if (actor == player) "No escuch"',
+            'Listen: if (dialecto_sudamericano) "Nada."; if (actor == player) "No escuch"')
+
+    def test_falla_si_un_mensaje_deja_de_cambiar_en_dialecto_sudamericano(self):
+        self.comprobar_que_lo_detecta(
+            "«Take 1 en sudamericano»: ya no existe", 'print "Tomad";', 'print "Cogid";')
+
+    def test_falla_si_cambia_un_mensaje_solo_en_dialecto_sudamericano(self):
+        salida = self.comprobar_que_lo_detecta(
+            "«Take 1 en sudamericano»: el texto no es el guardado",
+            'print "Tomad";', 'print "Agarrad";')
+        self.assertIn("previsto: |Tomado.¶", salida)
+        self.assertIn("obtenido: |Agarrado.¶", salida)
+
+    # Textos no numerados.
+
+    def test_falla_si_cambia_un_texto_no_numerado(self):
+        cambios = (
+            ("números de 100 a 109", "100 = cien¶", 'print "ciento"', 'print "cien"'),
+            ("centenas", "500 = cinco cientos¶", "quinientos", "cinco cientos"),
+            ("millares", "1000 = un mil¶", 'print "mil"', 'print "un mil"'),
+            ("números negativos", "-1 = negativo un¶", '"menos "', '"negativo "'),
+            ("horas de la tarde", "13:00 =  1:00 p. m.¶", '" pm"', '" p. m."'),
+            ("direcciones", " = al noreste¶", "al nordeste", "al noreste"),
+            ("artículos y contracciones (las botas)", "(del) = d' las botas¶",
+             'print "e "; } ! si NO ES', 'print "\' "; } ! si NO ES'),
+            ("infinitivos de abre", "abre = abrirr¶",
+             '"abrir" with', '"abrirr" with', "SpanishG.h"),
+            ("respuestas de DIALECTO", "Dialecto castellano.¶",
+             "Elegido dialecto CASTELLANO", "Dialecto castellano", "SpanishG.h"))
+        copia = self.copiar_biblioteca(*cambios[0][2:])
+        for _, _, antes, despues, *archivo in cambios[1:]:
+            self.cambiar(antes, despues, Path(copia, *(archivo or ["Spanish.h"])))
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+        self.assertEqual(codigo, 1, salida)
+        for titulo, obtenido, *_ in cambios:
+            with self.subTest(titulo):
+                self.assertEqual(salida.count(f"«{titulo}»: el texto no es el guardado"),
+                                 len(CONFIGURACIONES), salida)
+                self.assertIn(obtenido, salida)
+
+    def test_falla_si_la_gramatica_tiene_un_verbo_nuevo(self):
+        self.comprobar_que_lo_detecta(
+            "«infinitivos de tararea»: no está en mensajes.textos",
+            "Verb 'canta'", "Verb 'tararea' * -> Sing;\nVerb 'canta'", "SpanishG.h")
+
+    def test_falla_si_desaparece_un_verbo_de_la_gramatica(self):
+        self.comprobar_que_lo_detecta(
+            "«infinitivos de canta»: ya no existe",
+            "Verb 'canta'\n    *                    -> Sing;", "", "SpanishG.h")
+
+    def test_un_verbo_de_DEBUG_solo_se_espera_con_DEBUG(self):
+        codigo, salida = lanzar(self.pruebas, "--biblioteca", self.copiar_biblioteca(
+            "Verb meta 'xlista'", "Verb meta 'xlistado'", "SpanishG.h"))
+        self.assertEqual(codigo, 1, salida)
+        for motivo in ("«infinitivos de xlista»: ya no existe",
+                       "«infinitivos de xlistado»: no está en mensajes.textos"):
+            self.assertEqual(salida.count(motivo), len(CONFIGURACIONES) / 2, salida)
 
 
 if __name__ == "__main__":

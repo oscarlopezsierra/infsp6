@@ -1,8 +1,9 @@
 !% -Cu
 !% +language_name=Spanish
 ! Imprime todos los mensajes numerados de la biblioteca con cada objeto y cada
-! voz. ../textos.py escribe "pares.h" con la lista, sacada de la biblioteca
-! inglesa, da una orden «zm» por voz y compara los textos con mensajes.textos.
+! voz, y los textos no numerados (no-numerados.h). ../textos.py escribe "pares.h"
+! con la lista, sacada de la biblioteca inglesa, da una orden «zm» por voz, en los
+! dos dialectos, y compara los textos con mensajes.textos.
 !
 ! Un mensaje nuevo no necesita nada aquí, salvo que dependa de algo más que de sus
 ! argumentos: entonces se prepara en Situa.
@@ -16,6 +17,7 @@ Constant TASKS_PROVIDED = 0;
 Constant AMUSING_PROVIDED = 0;
 Constant NUMBER_TASKS = 1;
 Constant SACK_OBJECT = mochila;
+Constant ADMITIR_COMANDO_SALIDAS;  ! para que la gramática tenga todos los verbos
 
 ! Sustituye los datos de la versión, que no son un mensaje y cambian con el formato.
 [ LanguageVersionSub; print "^(datos de la versión)^"; ];
@@ -320,6 +322,8 @@ Constant VOZ_HABITUAL = 4;             ! segunda persona, singular y masculino
     } until (~~hay_mas);
 ];
 
+Include ">no-numerados.h";
+
 [ ZmSub voz num indice ultimo;
     voz = noun;
     ultimo = 2;
@@ -328,6 +332,7 @@ Constant VOZ_HABITUAL = 4;             ! segunda persona, singular y masculino
     for (num = 1 : num <= pares-->0 : num = num + 3)
         for (indice = 0 : indice < ultimo : indice++)
             Imprime(num, indice);
+    NoNumerados();
     Restablece(gorro);
     actor = player;
     print "^%%F^";
