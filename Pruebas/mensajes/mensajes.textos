@@ -179,7 +179,7 @@ yo
 siempre
 |[Grabación de órdenes finalizada.]¶
 
-* CommandsOff 2 [pendiente]
+* CommandsOff 2
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
@@ -198,14 +198,14 @@ siempre
 siempre
 |[Órdenes relanzadas.]¶
 
-* CommandsOn 3 [pendiente]
+* CommandsOn 3
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
 siempre
 |[Grabación de órdenes ya activada.]¶
 
-* CommandsOn 4 [pendiente]
+* CommandsOn 4
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
@@ -217,21 +217,21 @@ siempre
 siempre
 |[Relanzando acciones.]¶
 
-* CommandsRead 2 [pendiente]
+* CommandsRead 2
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
 siempre
 |[Las órdenes ya están siendo relanzadas.]¶
 
-* CommandsRead 3 [pendiente]
+* CommandsRead 3
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
 siempre
 |[Fallo en la reejecución de órdenes: grabación en curso.]¶
 
-* CommandsRead 4 [pendiente]
+* CommandsRead 4
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
@@ -242,6 +242,7 @@ siempre
 siempre
 - solo existe en Glulx
 @ Glulx: los casos 2 a 5 solo existen en Glulx
+! son las órdenes grabadas, no «acciones»
 siempre
 |[Acciones ejecutadas: fin del proceso.]¶
 
@@ -3036,7 +3037,7 @@ agua
 yo
 |Tú ya tienes echado el cerrojo.¶
 
-* Lock 2 (con llave) [pendiente]
+* Lock 2 (con llave)
 gorro
 |El gorro ya estaba cerrado con llave.¶
 botas
@@ -4332,7 +4333,7 @@ todos: 3pm elfas
 todos: 3pf
 |Tienen que ser más específica.¶
 
-* Miscellany 60 [pendiente]
+* Miscellany 60
 siempre
 - INFSP6 no lo tiene; en inglés solo lo usa una rutina de english.h
 
