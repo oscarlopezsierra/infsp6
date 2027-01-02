@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compila y juega la batería de pruebas en Z5, Z8 y Glulx, con y sin DEBUG.
 
-    python3 Pruebas/probar.py [--biblioteca CARPETA_O_COMMIT] [--escribir-textos] [juego ...]
+    python3 Pruebas/probar.py [--biblioteca CARPETA_O_COMMIT] [--escribir-textos] [--estricto] [juego ...]
 
 Termina con código 0 solo si todo compila sin avisos imprevistos y todas las
 partidas dan lo esperado. Véase LEEME.md.
@@ -27,6 +27,7 @@ from typing import NamedTuple
 
 import comparador
 import interprete
+import inventario
 import textos
 
 PRUEBAS = Path(__file__).resolve().parent
@@ -34,6 +35,7 @@ RAIZ = PRUEBAS.parent
 BIBLIOTECA = "Libreria INFSP6"
 CACHE = PRUEBAS / ".cache"
 SALIDA = PRUEBAS / ".salida"
+INVENTARIO = "inventario"  # se pide como si fuera un juego
 EXTENSIONES = (".inf", ".regtest", ".parejas", ".textos", ".avisos")
 ESPERA_MAXIMA = 20  # segundos por respuesta del intérprete
 
@@ -492,6 +494,45 @@ def probar(juego, configuracion, entorno):
     return None
 
 
+def listar_casos(juegos):
+    """Da los casos de cada juego y si llevan alguna diferencia conocida.
+
+    Sirve para comprobar los que cita el inventario.
+    """
+    casos = {}
+    for juego in juegos:
+        casos[juego.nombre] = suyos = {}
+        if juego.parejas.is_file():
+            for caso in comparador.leer_casos(juego.parejas):
+                suyos[caso.nombre] = any(isinstance(p, comparador.Pareja) and p.conocida
+                                         for p in caso.pasos)
+        elif juego.textos.is_file():
+            suyos.update(dict.fromkeys(textos.leer_archivo(juego.textos)[1], False))
+        else:
+            # RegTest no juega los que empiezan por «-» o «_».
+            suyos.update(dict.fromkeys(
+                re.findall(r"^\*\s*([^*\s_-].*?)\s*$",
+                           juego.guion.read_text(encoding="utf-8"), re.MULTILINE), False))
+    return casos
+
+
+def probar_inventario(entorno, estricto):
+    """Da si el inventario de equivalencia está completo, tras escribir el resultado."""
+    resumen = ""
+    try:
+        problemas, resumen = inventario.comprobar(
+            PRUEBAS / "INVENTARIO.md", listar_casos(buscar_juegos([])),
+            entorno.biblioteca_inglesa, entorno.biblioteca, estricto)
+    except interprete.Error as error:
+        problemas = [str(error)]
+    print(f"{'FALLA' if problemas else 'bien '}  {INVENTARIO}")
+    for problema in problemas:
+        print(f"    {problema}")
+    if resumen:
+        print(f"\n{resumen}")
+    return not problemas
+
+
 def main():
     analizador = argparse.ArgumentParser(
         description="Compila y juega la batería en Z5, Z8 y Glulx, con y sin DEBUG.")
@@ -500,11 +541,17 @@ def main():
                             help="INFSP6 que se prueba (por defecto, la de esta copia)")
     analizador.add_argument("--escribir-textos", action="store_true",
                             help="guarda los mensajes que se imprimen, en lugar de probar")
+    analizador.add_argument("--estricto", action="store_true",
+                            help="el inventario falla también si queda algo pendiente")
     analizador.add_argument("juegos", nargs="*", metavar="juego",
-                            help="juegos que se prueban (por defecto, todos)")
+                            help="juegos que se prueban, o «inventario» (por defecto, todo)")
     argumentos = analizador.parse_args()
 
-    juegos = buscar_juegos(argumentos.juegos)
+    pedidos = [j for j in argumentos.juegos if j != INVENTARIO]
+    con_inventario = not argumentos.juegos or INVENTARIO in argumentos.juegos
+    if argumentos.estricto and (not con_inventario or argumentos.escribir_textos):
+        raise Fallo("--estricto solo vale si se comprueba el inventario.")
+    juegos = buscar_juegos(pedidos) if pedidos or not argumentos.juegos else []
     entorno = preparar_entorno(localizar_biblioteca(argumentos.biblioteca))
     print(f"Biblioteca: {entorno.biblioteca}")
 
@@ -530,8 +577,11 @@ def main():
                 print(f"\n{textos.resumir(juego.textos, pares)}")
             except interprete.Error:
                 pass  # el archivo está mal escrito, y ya lo dice cada prueba
-    malas = sum(1 for f in fallos if f)
-    print(f"\n{len(tareas) - malas} de {len(tareas)} pruebas pasan.")
+    malas, total = sum(1 for f in fallos if f), len(tareas)
+    if con_inventario:
+        total += 1
+        malas += not probar_inventario(entorno, argumentos.estricto)
+    print(f"\n{total - malas} de {total} pruebas pasan.")
     return 1 if malas else 0
 
 

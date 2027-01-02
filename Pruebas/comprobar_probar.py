@@ -7,6 +7,7 @@ contiene un juego, estropeado de una manera concreta.
 """
 
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -53,8 +54,8 @@ class CopiaDeUnJuego(unittest.TestCase):
         self.addCleanup(temporal.cleanup)
         self.pruebas = Path(temporal.name) / "Pruebas"
         self.pruebas.mkdir()
-        for nombre in ("probar.py", "comparador.py", "interprete.py", "textos.py",
-                       "dependencias.json"):
+        for nombre in ("probar.py", "comparador.py", "interprete.py", "inventario.py",
+                       "textos.py", "dependencias.json"):
             shutil.copy(PRUEBAS / nombre, self.pruebas)
         for nombre in ("regtest", self.nombre):
             shutil.copytree(PRUEBAS / nombre, self.pruebas / nombre)
@@ -65,8 +66,12 @@ class CopiaDeUnJuego(unittest.TestCase):
         self.lista = self.pruebas / "juegos.txt"
         self.lista.write_text(f"{self.nombre}/{self.nombre}\n", encoding="utf-8")
 
+    def lanzar_con(self, biblioteca, *argumentos):
+        """Prueba solo su juego: el inventario cita casos que la copia no tiene."""
+        return lanzar(self.pruebas, "--biblioteca", str(biblioteca), *argumentos, self.nombre)
+
     def lanzar_copia(self, *argumentos):
-        return lanzar(self.pruebas, "--biblioteca", str(BIBLIOTECA), *argumentos)
+        return self.lanzar_con(BIBLIOTECA, *argumentos)
 
     def agregar(self, archivo, texto):
         with archivo.open("a", encoding="utf-8") as f:
@@ -459,7 +464,7 @@ class Mensajes(CopiaDeUnJuego):
 
     def comprobar_que_lo_detecta(self, motivo, *cambio):
         """Con ese cambio en la biblioteca, falla por `motivo` en todas."""
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", self.copiar_biblioteca(*cambio))
+        codigo, salida = self.lanzar_con(self.copiar_biblioteca(*cambio))
         self.assertEqual(codigo, 1, salida)
         self.assertEqual(salida.count(motivo), len(CONFIGURACIONES), salida)
         return salida
@@ -484,7 +489,7 @@ class Mensajes(CopiaDeUnJuego):
 
     def test_falla_si_cambia_un_mensaje(self):
         copia = self.copiar_biblioteca("fuera de lo común.", "fuera de lo normal.")
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+        codigo, salida = self.lanzar_con(copia)
         self.assertEqual(codigo, 1, salida)
         self.assertEqual(salida.count("«Listen 1»"), len(CONFIGURACIONES), salida)
         self.assertIn("fuera de lo normal.", salida)
@@ -495,7 +500,7 @@ class Mensajes(CopiaDeUnJuego):
                                ("Pasa el tiempo...\";", "Pasa el tiempo...^\";")):
             with self.subTest(despues):
                 copia = self.copiar_biblioteca(antes, despues)
-                codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+                codigo, salida = self.lanzar_con(copia)
                 self.assertEqual(codigo, 1, salida)
 
     def test_falla_si_un_mensaje_no_tiene_texto_ni_motivo(self):
@@ -550,9 +555,9 @@ class Mensajes(CopiaDeUnJuego):
     def comprobar_que_pide_el_motivo(self, antes, despues):
         """Tras guardar los textos de otra biblioteca, falta escribir un motivo."""
         copia = self.copiar_biblioteca(antes, despues)
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia, "--escribir-textos")
+        codigo, salida = self.lanzar_con(copia, "--escribir-textos")
         self.assertEqual(codigo, 0, salida)
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+        codigo, salida = self.lanzar_con(copia)
         self.assertEqual(codigo, 1, salida)
         self.assertIn("falta el motivo", salida)
 
@@ -572,7 +577,7 @@ class Mensajes(CopiaDeUnJuego):
         aprobado = self.leer().replace(" [pendiente]\n", "\n")
         self.textos.write_text(aprobado, encoding="utf-8")
         copia = self.copiar_biblioteca("fuera de lo común.", "fuera de lo normal.")
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia, "--escribir-textos")
+        codigo, salida = self.lanzar_con(copia, "--escribir-textos")
         self.assertEqual(codigo, 0, salida)
         self.assertIn("Listen 1", salida)
         esperado = (aprobado.replace("fuera de lo común.", "fuera de lo normal.")
@@ -617,7 +622,7 @@ class Mensajes(CopiaDeUnJuego):
         copia = self.copiar_biblioteca(*cambios[0][2:])
         for _, _, antes, despues, *archivo in cambios[1:]:
             self.cambiar(antes, despues, Path(copia, *(archivo or ["Spanish.h"])))
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", copia)
+        codigo, salida = self.lanzar_con(copia)
         self.assertEqual(codigo, 1, salida)
         for titulo, obtenido, *_ in cambios:
             with self.subTest(titulo):
@@ -636,12 +641,150 @@ class Mensajes(CopiaDeUnJuego):
             "Verb 'canta'\n    *                    -> Sing;", "", "SpanishG.h")
 
     def test_un_verbo_de_DEBUG_solo_se_espera_con_DEBUG(self):
-        codigo, salida = lanzar(self.pruebas, "--biblioteca", self.copiar_biblioteca(
+        codigo, salida = self.lanzar_con(self.copiar_biblioteca(
             "Verb meta 'xlista'", "Verb meta 'xlistado'", "SpanishG.h"))
         self.assertEqual(codigo, 1, salida)
         for motivo in ("«infinitivos de xlista»: ya no existe",
                        "«infinitivos de xlistado»: no está en mensajes.textos"):
             self.assertEqual(salida.count(motivo), len(CONFIGURACIONES) / 2, salida)
+
+
+class Inventario(unittest.TestCase):
+    """Una copia de Pruebas/ con todos los juegos, porque la tabla cita sus casos."""
+
+    def setUp(self):
+        temporal = tempfile.TemporaryDirectory()
+        self.addCleanup(temporal.cleanup)
+        self.pruebas = Path(temporal.name) / "Pruebas"
+        shutil.copytree(PRUEBAS, self.pruebas,
+                        ignore=shutil.ignore_patterns(".cache", ".salida", "__pycache__"))
+        self.cache = self.pruebas / ".cache"
+        self.cache.symlink_to(PRUEBAS / ".cache")
+        self.tabla = self.pruebas / "INVENTARIO.md"
+        self.biblioteca = BIBLIOTECA
+
+    def lanzar_inventario(self, *argumentos):
+        return lanzar(self.pruebas, "--biblioteca", str(self.biblioteca), *argumentos,
+                      "inventario")
+
+    def test_la_copia_sin_estropear_pasa_y_cuenta_los_estados(self):
+        codigo, salida = self.lanzar_inventario()
+        self.assertEqual(codigo, 0, salida)
+        self.assertIn("bien   inventario", salida.splitlines())
+        self.assertIn("131 acciones", salida)
+        self.assertIn("347 mensajes", salida)
+        self.assertRegex(salida, r"\d+ pendientes")
+
+    def cambiar(self, archivo, antes, despues):
+        texto = archivo.read_text(encoding="utf-8")
+        self.assertEqual(texto.count(antes), 1, antes)
+        archivo.write_text(texto.replace(antes, despues), encoding="utf-8")
+
+    def cambiar_inglesa(self, archivo, antes, despues):
+        """Cambia un archivo de la biblioteca inglesa, en una copia de la caché."""
+        self.cache.unlink()
+        self.cache.mkdir()
+        for carpeta in (PRUEBAS / ".cache").iterdir():
+            if carpeta.name.startswith("biblioteca-inglesa"):
+                shutil.copytree(carpeta, self.cache / carpeta.name, symlinks=True)
+            else:
+                (self.cache / carpeta.name).symlink_to(carpeta)
+        [ruta] = self.cache.glob(f"biblioteca-inglesa-*/*/{archivo}")
+        self.cambiar(ruta, antes, despues)
+
+    def comprobar_que_falla(self, motivo, *argumentos):
+        codigo, salida = self.lanzar_inventario(*argumentos)
+        self.assertEqual(codigo, 1, salida)
+        self.assertIn(motivo, salida)
+        self.assertIn("FALLA  inventario", salida.splitlines())
+        self.assertNotIn("Traceback", salida)
+
+    def test_falla_si_la_biblioteca_inglesa_tiene_una_accion_nueva(self):
+        self.cambiar_inglesa("grammar.h", "Verb 'think'",
+                             "Verb 'whistle'\n    * noun -> Whistle;\n\nVerb 'think'")
+        self.comprobar_que_falla("«Whistle: whistle noun» no tiene estado")
+
+    def test_falla_si_una_accion_tiene_un_patron_nuevo(self):
+        self.cambiar_inglesa("grammar.h", "-> Think;", "-> Think\n    * 'about' topic -> Think;")
+        self.comprobar_que_falla("«Think: think 'about' topic» no tiene estado")
+
+    def test_falla_si_desaparece_un_patron(self):
+        self.cambiar_inglesa("grammar.h", "-> Think;", "-> Sing;")
+        self.comprobar_que_falla("«Think: think» ya no existe")
+
+    def test_falla_si_hay_un_mensaje_nuevo(self):
+        self.cambiar_inglesa("verblib.h", "[ YesSub; L__M(##Yes); ];",
+                             "[ YesSub; L__M(##Yes); if (noun) L__M(##Yes, 2, noun); ];")
+        self.comprobar_que_falla("«Yes 2» no tiene estado")
+
+    def test_falla_si_hay_un_punto_de_extension_nuevo(self):
+        self.cambiar_inglesa("grammar.h", "Stub Amusing           0;",
+                             "Stub Amusing           0;\nStub AfterTurn 0;")
+        self.comprobar_que_falla("«AfterTurn» no tiene estado")
+
+    def test_falla_si_hay_una_opcion_de_compilacion_nueva(self):
+        self.cambiar_inglesa("verblib.h", "Default MAX_CARRIED         100;",
+                             "Default MAX_CARRIED         100;\nDefault MAX_WEIGHT 9;")
+        self.comprobar_que_falla("«MAX_WEIGHT» no tiene estado")
+
+    def test_falla_si_INFSP6_sustituye_otra_rutina_del_nucleo(self):
+        self.biblioteca = self.pruebas.parent / "biblioteca"
+        shutil.copytree(BIBLIOTECA, self.biblioteca)
+        self.cambiar(self.biblioteca / "Spanish.h", "Replace AskPlayer;",
+                     "Replace AskPlayer;\nReplace Achieved;")
+        self.comprobar_que_falla("«Achieved» no tiene estado")
+
+    def test_falla_si_se_borra_una_fila(self):
+        fila = [x for x in self.tabla.read_text(encoding="utf-8").splitlines()
+                if x.startswith("| `Sing: sing` |")]
+        self.assertEqual(len(fila), 1)
+        self.cambiar(self.tabla, fila[0] + "\n", "")
+        self.comprobar_que_falla("«Sing: sing» no tiene estado")
+
+    def test_falla_si_una_fila_esta_mal(self):
+        for despues, motivo in (
+                ("| `Sing: sing` |  | «canta» |", "«» no es un estado"),
+                ("| `Sing: sing` | hecho | «canta» |", "«hecho» no es un estado"),
+                ("| `Sing: sing` | pendiente | «canta» |", "«pendiente» no es un estado"),
+                ("| `Sing: sing` | pendiente (PR 99) | «canta» |",
+                 "el PR 99 no está en la lista de PR previstos"),
+                ("| `Sing: sing` | equivalente |  |", "falta la prueba o el motivo"),
+                ("| `Sing: sing` | equivalente | `diferencial: cantar` |",
+                 "no existe la prueba «diferencial: cantar»"),
+                ("| `Sing: sing` | equivalente | `diferencial:cerradura` |",
+                 "«diferencial:cerradura» no es una cita"),
+                ("| `Sing: sing` | equivalente | `diferencial: ponerse varias prendas` |",
+                 "«diferencial: ponerse varias prendas» tiene una diferencia conocida"),
+                ("| `Sing: sing` `Sing 1` | equivalente | «canta» |", "separadas por comas"),
+                ("| `Sing: sing`, `Sing 3-1` | equivalente | «canta» |",
+                 "«Sing 3-1» va al revés"),
+                ("| `Sing: sing` | limitación conocida | no se canta |",
+                 "«Sing: sing» no es una de las limitaciones decididas"),
+                ("| `Sing: sing`, `Sing: sing` | equivalente | «canta» |",
+                 "«Sing: sing» está repetida")):
+            with self.subTest(motivo):
+                original = self.tabla.read_text(encoding="utf-8")
+                [fila] = [x for x in original.splitlines() if x.startswith("| `Sing: sing` |")]
+                self.cambiar(self.tabla, fila, despues)
+                self.comprobar_que_falla(motivo)
+                self.tabla.write_text(original, encoding="utf-8")
+
+    def test_falla_si_falta_la_tabla(self):
+        self.tabla.unlink()
+        self.comprobar_que_falla("falta INVENTARIO.md")
+
+    def test_la_opcion_estricta_falla_mientras_quede_algo_pendiente(self):
+        self.comprobar_que_falla("«AskPlayer» sigue pendiente (PR 13)", "--estricto")
+        texto = self.tabla.read_text(encoding="utf-8")
+        self.tabla.write_text(re.sub(r"\| pendiente \(PR \d+\) \|", "| adaptación |", texto),
+                              encoding="utf-8")
+        codigo, salida = self.lanzar_inventario("--estricto")
+        self.assertEqual(codigo, 0, salida)
+
+    def test_la_opcion_estricta_exige_comprobar_el_inventario(self):
+        codigo, salida = lanzar(self.pruebas, "--estricto", "partida-corta")
+        self.assertEqual(codigo, 1, salida)
+        self.assertIn("--estricto solo vale si se comprueba el inventario", salida)
 
 
 if __name__ == "__main__":
