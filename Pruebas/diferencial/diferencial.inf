@@ -64,9 +64,12 @@ Object llave cocina
   class N_Llave
   with clave "LLAVE";
 
+! Guarda en «cuenta» el valor al que se ajusta.
 Object lampara cocina
   class N_Lampara
-  with clave "LAMPARA",
+  with
+    clave "LAMPARA", cuenta 0,
+    before [; SetTo: self.cuenta = second; rtrue; ],
   has switchable;
 
 Object sombrero cocina
@@ -87,11 +90,12 @@ Object bola_verde cocina
   class N_BolaVerde
   with clave "BOLA_VERDE";
 
-! Hace todo lo que se le ordena.
+! Hace todo lo que se le ordena. Cuenta las veces que le hablan de su tema, que
+! es como se ve si el juego recibe bien el tema.
 Object ana cocina
   class N_Ana
   with
-    clave "ANA",
+    clave "ANA", cuenta 0,
     orders [;
         if (action == ##NotUnderstood) rfalse;
         <(action) noun second, self>;
@@ -100,6 +104,14 @@ Object ana cocina
     life [;
       Give, ThrowAt:
         move noun to self;
+        print "OK.^";
+        rtrue;
+      Ask, Tell:
+        if (second == self.tema) self.cuenta++;
+        print "OK.^";
+        rtrue;
+      Answer:
+        if (noun == self.tema) self.cuenta++;
         print "OK.^";
         rtrue;
     ],
@@ -121,6 +133,7 @@ Object reloj
       6: move player to mesa;
       7: move player to baul;
       8: move llave to caja;
+      9: PlayerTo(desvan, 2); move ana to desvan;
       default: AnotaError(0);
     }
 ];

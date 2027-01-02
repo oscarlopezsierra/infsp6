@@ -15,4 +15,4 @@ Class N_Sombrero with short_name "hat", name 'hat';
 Class N_Abrigo with short_name "coat", name 'coat';
 Class N_BolaRoja with short_name "red ball", name 'red' 'ball';
 Class N_BolaVerde with short_name "green ball", name 'green' 'ball';
-Class N_Ana with short_name "Ann", name 'ann', has female;
+Class N_Ana with short_name "Ann", name 'ann', tema 'key', has female;

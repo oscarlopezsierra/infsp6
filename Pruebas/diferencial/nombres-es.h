@@ -15,4 +15,4 @@ Class N_Sombrero with short_name "sombrero", name 'sombrero';
 Class N_Abrigo with short_name "abrigo", name 'abrigo';
 Class N_BolaRoja with short_name "bola roja", name 'bola' 'roja', has female;
 Class N_BolaVerde with short_name "bola verde", name 'bola' 'verde', has female;
-Class N_Ana with short_name "Ana", name 'ana', has female;
+Class N_Ana with short_name "Ana", name 'ana', tema 'llave', has female;

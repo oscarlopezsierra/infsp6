@@ -113,6 +113,8 @@ objeto del mundo no tiene clave, la prueba falla.
 
 No se comparan los temas de conversación ni los números que se escriben: en las
 acciones salen como `valor`.
+Para ver si el juego los recibe bien, Ana cuenta en `ANA.cuenta` las veces que oye su
+`tema`, y la lámpara guarda en `LAMPARA.cuenta` el valor al que se ajusta.
 
 Las dos partidas de cada caso, con sus volcados y los números de los mensajes,
 quedan en `Pruebas/.salida/diferencial/<configuración>/partidas.txt`.
