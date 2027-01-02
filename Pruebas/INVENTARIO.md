@@ -200,7 +200,7 @@ la resuelve.
 | `Consult: read 'about' topic 'in' noun` | equivalente | «lee sobre moneda en la caja» hace lo mismo que «read about coin in box» |
 | `Consult: read topic 'in' noun` | equivalente | «lee moneda en la caja» hace lo mismo que «read coin in box» |
 | `Disrobe: remove worn` | pendiente (PR 7) | si se ordena a un personaje, lo hace el protagonista: `diferencial: orden a un personaje: quitar con «quita»` |
-| `Remove: remove multi` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo»: `diferencial: quitar varios objetos` |
+| `Remove: remove multi` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo»: `diferencial: quitar varios objetos`. «Quita la moneda» llega como `Take`, una adaptación |
 | `Remove: remove multiinside 'from' noun` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo»: `diferencial: quitar varios objetos de un recipiente` |
 | `Rub: rub noun` | equivalente | «limpia la caja» hace lo mismo que «rub box» |
 | `Search: search noun` | equivalente | «registra la caja» hace lo mismo que «search box» |
@@ -232,7 +232,7 @@ la resuelve.
 | `Tell: tell creature 'about' topic` | pendiente (PR 7) | el tema que recibe el juego es el artículo: con «la llave», `second` es `'la'` |
 | `Think: think` | equivalente | «piensa» hace lo mismo que «think» |
 | `ThrowAt: throw noun` | adaptación | «lanza la llave» pregunta a dónde, en lugar de responder que no serviría de nada: `diferencial: lanzar sin destino` |
-| `ThrowAt: throw held 'at'/'against'/'on'/'onto' noun` | pendiente (PR 10) | «lanza la llave contra la caja» funciona; «lanza la llave sobre la mesa» no se entiende: `diferencial: lanzar sobre algo` |
+| `ThrowAt: throw held 'at'/'against'/'on'/'onto' noun` | pendiente (PR 10) | «lanza la llave contra la caja» funciona: `diferencial: lanzar contra algo`. «Lanza la llave sobre la mesa» no se entiende: `diferencial: lanzar sobre algo` |
 | `Tie: tie noun` | equivalente | «ata la caja» hace lo mismo que «tie box» |
 | `Tie: tie noun 'to' noun` | equivalente | «ata la caja a la mesa» hace lo mismo que «tie box to table» |
 | `Touch: touch noun` | equivalente | «toca la caja» hace lo mismo que «touch box» |

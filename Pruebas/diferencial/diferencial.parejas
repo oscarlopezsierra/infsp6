@@ -129,7 +129,7 @@ go into trunk | entra en el baúl
 exit | sal
 get in trunk | métete en el baúl
 exit | sal
-leave through trunk | entra por el baúl
+go through trunk | entra por el baúl
 exit | sal
 sit in trunk | siéntate en el baúl
 
@@ -161,6 +161,7 @@ sit on top of table | siéntate encima de la mesa
 * trepar y saltar
 climb table | escala la mesa
 climb up table | trepa por la mesa
+climb over table | trepa por la mesa
 jump | salta
 jump in trunk | salta en el baúl
 jump into trunk | salta dentro del baúl
