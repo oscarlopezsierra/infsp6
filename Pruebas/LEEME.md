@@ -130,6 +130,11 @@ verbos se sacan del diccionario del juego: si la gramática tiene uno nuevo, la 
 falla hasta que se guarda su infinitivo. Cada línea da lo que se pide y cómo sale:
 `100 = ciento`. En el diccionario los verbos solo tienen nueve letras.
 
+Hay infinitivos aprobados que no existen, como `perdon = perdonr` o `tree = treer`. Son de
+insultos, de disculpas y de `lo`, que no se han visto al jugar, o de verbos de `DEBUG`, que
+solo ve quien prueba un juego. Los que sí ve quien juega, como `exits = exitsr`, se marcan
+como error.
+
 Todo se imprime otra vez en dialecto sudamericano, pero solo se guarda lo que cambia,
 detrás de lo demás y con un título acabado en «en sudamericano». Al final van los
 mensajes que solo existen en algunas configuraciones, como los verbos de `DEBUG`. Si cambia algo no
@@ -149,8 +154,9 @@ todos: elfas
 |Las elfas se marcha.¶
 ```
 
-- `* acción número (situación)`: el mensaje, o el título de un texto no numerado. `[pendiente]` indica que ninguna persona
-  ha leído aún sus textos; al aprobarlos, se quita.
+- `* acción número (situación)`: el mensaje, o el título de un texto no numerado. `[pendiente]` indica que
+  ninguna persona ha aprobado aún el mensaje entero; al aprobarlo, se quita. Si al leerlo
+  se encuentra algún error, se conserva hasta que se corrija y se vuelva a leer.
 - La línea anterior al texto dice cuándo sale: los objetos y, tras los dos puntos, las
   voces. `1`, `2` y `3` son las personas; `s` y `p`, el número; `m` y `f`, el género.
   Así, `2s` son dos voces, `2sm` y `2sf`. `orco` y `elfas` son otros actores. Sin
