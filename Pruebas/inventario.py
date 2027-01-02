@@ -54,6 +54,8 @@ def listar_propiedades(linklpa, parser):
                          re.MULTILINE)
     protagonista = re.search(r"^Class\s+SelfClass\s+with(.*?)^\s*has\b", parser,
                              re.DOTALL | re.MULTILINE)
+    if not protagonista:
+        raise Error("no se encuentra SelfClass en parser.h")
     return nombres + re.findall(r"(?:\A|^)\s*([a-z]\w*)\s", protagonista.group(1), re.MULTILINE)
 
 
@@ -87,7 +89,7 @@ def listar_funciones(biblioteca_inglesa, biblioteca):
 A_MANO = "Otros comportamientos"
 
 # Los que necesitan una prueba por función; en los demás basta el motivo.
-CON_PRUEBA = ("Acciones y patrones", "Puntos de extensión", "Opciones de compilación")
+NECESITAN_PRUEBA = ("Acciones y patrones", "Puntos de extensión", "Opciones de compilación")
 
 # --- Tabla -------------------------------------------------------------------
 
@@ -105,11 +107,16 @@ def desplegar(texto):
     if not rango:
         return [texto]
     accion, primero, ultimo = rango.groups()
+    if int(primero) >= int(ultimo):
+        raise Error(f"el rango «{texto}» va al revés")
     return [f"{accion} {n}" for n in range(int(primero), int(ultimo) + 1)]
 
 
 def leer_tabla(archivo, casos):
-    """Da las filas de cada apartado. `casos` son los de cada juego de la batería."""
+    """Da las filas de cada apartado. 
+
+    `casos` da, por cada juego de la batería, sus casos y si llevan una diferencia conocida.
+    """
     if not archivo.is_file():
         raise Error(f"falta {archivo.name}")
     apartados, previstos, apartado = {}, set(), None
@@ -132,9 +139,12 @@ def leer_tabla(archivo, casos):
             continue
         if apartado is None or len(celdas) != 3:
             rechazar("una fila lleva función, estado y prueba o motivo, y va en un apartado")
-        funciones = [f for x in re.findall(r"`([^`]+)`", celdas[0]) for f in desplegar(x)]
-        if not funciones or re.sub(r"`[^`]+`", "", celdas[0]).strip(", "):
+        if not re.fullmatch(r"`[^`]+`(, `[^`]+`)*", celdas[0]):
             rechazar("las funciones van entre acentos graves y separadas por comas")
+        try:
+            funciones = [f for x in re.findall(r"`([^`]+)`", celdas[0]) for f in desplegar(x)]
+        except Error as error:
+            rechazar(error)
         estado, motivo = celdas[1:]
         pendiente = re.fullmatch(rf"{PENDIENTE} \(PR (\d+)\)", estado)
         if pendiente:
@@ -146,10 +156,15 @@ def leer_tabla(archivo, casos):
                      f"«{LIMITACION}» y «{PENDIENTE} (PR N)»")
         if not motivo:
             rechazar("falta la prueba o el motivo")
-        citas = re.findall(r"`([^`]+?): ([^`]+)`", motivo)
-        for juego, caso in citas:
-            if caso not in casos.get(juego, ()):
-                rechazar(f"no existe la prueba «{juego}: {caso}»")
+        citas = [x for x in re.findall(r"`([^`]+)`", motivo) if ":" in x]
+        for cita in citas:
+            juego, separador, caso = cita.partition(": ")
+            if not separador:
+                rechazar(f"«{cita}» no es una cita: se escribe «juego: caso»")
+            if caso not in casos.get(juego, {}):
+                rechazar(f"no existe la prueba «{cita}»")
+            if estado == EQUIVALENTE and casos[juego][caso]:
+                rechazar(f"no es equivalente: «{cita}» tiene una diferencia conocida")
         apartados[apartado] += [
             Fila(f, estado, int(pendiente.group(1)) if pendiente else 0, bool(citas))
             for f in funciones]
@@ -182,12 +197,12 @@ def resumir(funciones, apartados):
     acciones = {f.partition(":")[0] for f in funciones["Acciones y patrones"]}
     por_pr = Counter(f.numero_pr for f in filas if f.estado == PENDIENTE)
     sin_prueba = sum(f.estado == EQUIVALENTE and not f.con_prueba
-                     for apartado in CON_PRUEBA for f in apartados.get(apartado, []))
+                     for apartado in NECESITAN_PRUEBA for f in apartados.get(apartado, []))
     lineas = [f"Inventario: {len(filas)} funciones, con {len(acciones)} acciones y "
               f"{len(funciones['Mensajes'])} mensajes.",
               f"  {cuenta[EQUIVALENTE]} equivalentes ({sin_prueba} aún sin la "
-              f"prueba que necesitan), {cuenta[ADAPTACION]} adaptaciones, {cuenta[LIMITACION]} limitaciones "
-              f"conocidas y {cuenta[PENDIENTE]} pendientes."]
+              f"prueba que necesitan), {cuenta[ADAPTACION]} adaptaciones, "
+              f"{cuenta[LIMITACION]} limitaciones conocidas y {cuenta[PENDIENTE]} pendientes."]
     if por_pr:
         lineas.append("  Pendientes por PR: "
                       + ", ".join(f"PR {n}, {v}" for n, v in sorted(por_pr.items())) + ".")

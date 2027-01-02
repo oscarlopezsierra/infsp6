@@ -751,6 +751,13 @@ class Inventario(unittest.TestCase):
                 ("| `Sing: sing` | equivalente |  |", "falta la prueba o el motivo"),
                 ("| `Sing: sing` | equivalente | `diferencial: cantar` |",
                  "no existe la prueba «diferencial: cantar»"),
+                ("| `Sing: sing` | equivalente | `diferencial:cerradura` |",
+                 "«diferencial:cerradura» no es una cita"),
+                ("| `Sing: sing` | equivalente | `diferencial: ponerse varias prendas` |",
+                 "«diferencial: ponerse varias prendas» tiene una diferencia conocida"),
+                ("| `Sing: sing` `Sing 1` | equivalente | «canta» |", "separadas por comas"),
+                ("| `Sing: sing`, `Sing 3-1` | equivalente | «canta» |",
+                 "«Sing 3-1» va al revés"),
                 ("| `Sing: sing` | limitación conocida | no se canta |",
                  "«Sing: sing» no es una de las limitaciones decididas"),
                 ("| `Sing: sing`, `Sing: sing` | equivalente | «canta» |",
@@ -769,7 +776,7 @@ class Inventario(unittest.TestCase):
     def test_la_opcion_estricta_falla_mientras_quede_algo_pendiente(self):
         self.comprobar_que_falla("«AskPlayer» sigue pendiente (PR 13)", "--estricto")
         texto = self.tabla.read_text(encoding="utf-8")
-        self.tabla.write_text(re.sub(r"\| pendiente \(PR \d+\) \|", "| equivalente |", texto),
+        self.tabla.write_text(re.sub(r"\| pendiente \(PR \d+\) \|", "| adaptación |", texto),
                               encoding="utf-8")
         codigo, salida = self.lanzar_inventario("--estricto")
         self.assertEqual(codigo, 0, salida)

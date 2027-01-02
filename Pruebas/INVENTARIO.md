@@ -7,6 +7,10 @@ formato está en [LEEME.md](LEEME.md), en «Inventario de equivalencia».
 Donde pone «X» hace lo mismo que «Y», las dos órdenes se compararon una vez, al escribir
 la tabla, en Z5, Z8 y Glulx. Mientras no cite una prueba, la batería no lo vigila.
 
+Se comparan los efectos, no los textos: un error de lengua no impide que una función sea
+equivalente. Esos errores están marcados en `mensajes/mensajes.textos`. Los textos fijos
+en segunda persona cuentan una sola vez, en `narrative_voice`.
+
 ## PR previstos
 
 Son los números del plan de trabajo, no los de GitHub. Cada función pendiente dice cuál
@@ -15,6 +19,7 @@ la resuelve.
 - PR 3: lengua y concordancia de los mensajes
 - PR 4: voz del protagonista
 - PR 5: lectura de lo que se escribe
+- PR 6: pronombres, infinitivos y dialecto
 - PR 7: lo que recibe el juego
 - PR 8: personalización por el autor
 - PR 9: varios objetos y «todo»
@@ -133,7 +138,7 @@ la resuelve.
 | `Empty: empty noun` | equivalente | «vacía la caja» hace lo mismo que «empty box» |
 | `Empty: empty 'out' noun` | equivalente | «vacía la caja» hace lo mismo que «empty out box» |
 | `Empty: empty noun 'out'` | equivalente | «vacía la caja» hace lo mismo que «empty box out» |
-| `EmptyT: empty noun 'to'/'into'/'on'/'onto' noun` | equivalente | `regresiones: vaciar_lo_que_no_es_recipiente` |
+| `EmptyT: empty noun 'to'/'into'/'on'/'onto' noun` | equivalente | «vacía la caja en la mesa» hace lo mismo que «empty box on table» |
 | `GoIn: enter/in` | equivalente | «entra» hace lo mismo que «enter» |
 | `Enter: enter/go noun` | equivalente | «sube a la mesa» hace lo mismo que «enter table» |
 | `Examine: examine/read noun` | equivalente | `diferencial: esperar y mirar` |
@@ -402,7 +407,8 @@ la resuelve.
 
 | Función | Estado | Prueba o motivo |
 |---|---|---|
-| `LanguageToInformese`, `LanguageContraction`, `LanguageDirection`, `LanguageNumber`, `LanguageTimeOfDay`, `LanguageVerb`, `LanguageVerbLikesAdverb`, `ThatOrThose`, `Tense`, `LowerCase`, `UpperCase`, `LanguageLM` | equivalente | INFSP6 tiene la suya para el español |
+| `LanguageToInformese` | pendiente (PR 6) | los verbos de nueve letras o más pierden el pronombre: «despiértala» ejecuta `Wake`, no `WakeOther` |
+| `LanguageContraction`, `LanguageDirection`, `LanguageNumber`, `LanguageTimeOfDay`, `LanguageVerb`, `LanguageVerbLikesAdverb`, `ThatOrThose`, `Tense`, `LowerCase`, `UpperCase`, `LanguageLM` | equivalente | INFSP6 tiene la suya para el español |
 | `LanguageVerbIsDebugging` | pendiente (PR 11) | no reconoce «gonear», «abstract», «purloin», «tree» ni «showobj» |
 | `LanguageVerbMayBeName` | pendiente (PR 5) | al responder a «¿Cuál concretamente…?», «corta» se toma por el verbo |
 | `ItOrThem`, `CThatOrThose`, `CTheyreOrThats`, `IsOrAre`, `nop`, `SubjectNotPlayer`, `CSubjectVoice`, `CSubjectVerb`, `CSubjectIs`, `CSubjectIsnt`, `CSubjectHas`, `CSubjectWill`, `CSubjectCan`, `CSubjectCant`, `CSubjectDont`, `OnesSelf`, `Possessive`, `PossessiveCaps`, `theActor`, `SupportObj`, `PluralObj`, `DecideAgainst` | adaptación | API inglesa de textos: INFSP6 tiene rutinas propias para el español |
@@ -427,4 +433,5 @@ la resuelve.
 | Función | Estado | Prueba o motivo |
 |---|---|---|
 | `parser_inflection` | pendiente (PR 8) | sin efecto en los nombres, porque la `ParseNoun` española responde antes. Solo leído |
+| `Preposiciones equivalentes` | pendiente (PR 10) | «siéntate dentro de», «mira encima de» y «ata X con Y» no se entienden; «siéntate en», «mira sobre» y «ata X a Y», sí |
 | `Sentarse en una puerta no la cruza` | pendiente (PR 7) | «siéntate en la puerta» la cruza |

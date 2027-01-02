@@ -495,12 +495,25 @@ def probar(juego, configuracion, entorno):
 
 
 def listar_casos(juegos):
-    """Da los títulos de los casos de cada juego, para comprobar los que cita la tabla."""
-    return {j.nombre: {linea[1:].strip().removesuffix(textos.PENDIENTE)
-                       for archivo in (j.guion, j.parejas, j.textos) if archivo.is_file()
-                       for linea in archivo.read_text(encoding="utf-8").splitlines()
-                       if linea.startswith("*") and not linea.startswith("**")}
-            for j in juegos}
+    """Da los casos de cada juego y si llevan alguna diferencia conocida.
+
+    Sirve para comprobar los que cita el inventario.
+    """
+    casos = {}
+    for juego in juegos:
+        casos[juego.nombre] = suyos = {}
+        if juego.parejas.is_file():
+            for caso in comparador.leer_casos(juego.parejas):
+                suyos[caso.nombre] = any(isinstance(p, comparador.Pareja) and p.conocida
+                                         for p in caso.pasos)
+        elif juego.textos.is_file():
+            suyos.update(dict.fromkeys(textos.leer_archivo(juego.textos)[1], False))
+        else:
+            # RegTest no juega los que empiezan por «-» o «_».
+            suyos.update(dict.fromkeys(
+                re.findall(r"^\*\s*([^*\s_-].*?)\s*$",
+                           juego.guion.read_text(encoding="utf-8"), re.MULTILINE), False))
+    return casos
 
 
 def probar_inventario(entorno, estricto):

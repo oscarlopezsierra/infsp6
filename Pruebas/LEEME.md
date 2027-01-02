@@ -209,6 +209,10 @@ motivo:
   número es el de la lista «PR previstos» del principio de la tabla. Solo se admiten las
   limitaciones decididas, que están en `inventario.py`.
 - `juego: caso`, entre acentos graves, cita una prueba de la batería. Si no existe, falla.
+  También si una función equivalente cita un caso con una diferencia conocida.
+
+La tabla describe la biblioteca de esta copia. Con `--biblioteca` y otra versión, falla si
+no sustituye las mismas rutinas del núcleo: `c3f7930`, por ejemplo, no tiene `CDefart`.
 
 Al acabar, la orden cuenta los estados y las funciones equivalentes que aún no citan la
 prueba que necesitan. Con `--estricto` falla también si queda algo pendiente:
