@@ -404,6 +404,12 @@ eat key | come la llave
 drink box | bebe la caja
 blow key | sopla la llave
 
+* soplar algo que no se lleva
+~ adaptación: «sopla» no coge antes el objeto, como pide «sopla la vela»
+en: LLAVE.en=JUGADOR, LLAVE.moved=sí, acción JUGADOR Take LLAVE -, acción JUGADOR Blow LLAVE -
+es: LLAVE.en=COCINA, LLAVE.moved=no, acción JUGADOR Blow LLAVE -
+blow key | sopla la llave
+
 * columpiarse
 swing table | colúmpiate en la mesa
 swing on table | balancéate en la mesa
@@ -525,6 +531,12 @@ yes | sí
 # «no» es la dirección noroeste; la respuesta es «nx».
 no | nx
 sorry | perdón
+
+* responder «no» sin que haya una pregunta
+~ adaptación: «no» es la dirección noroeste; la respuesta es «nx»
+en: acción JUGADOR No - -
+es: acción JUGADOR Go DIR12 -
+no | no
 
 * maldecir
 bother | tonto

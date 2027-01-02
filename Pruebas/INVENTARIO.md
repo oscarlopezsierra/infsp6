@@ -108,7 +108,7 @@ la resuelve.
 | `AskTo: ask/tell creature 'to' topic` | pendiente (PR 12) | falta la acción: «pide a ana que coja la llave» no se entiende. Sí «ana, coge la llave»: `diferencial: orden a un personaje: pedir que haga algo con «ask»`, `diferencial: orden a un personaje: pedir que haga algo con «tell»` |
 | `AskTo: ask 'that' creature topic` | pendiente (PR 12) | falta la acción: «pide a ana que coja la llave» no se entiende. Sí «ana, coge la llave»: `diferencial: orden a un personaje: pedir que haga algo con «ask that»` |
 | `Attack: attack noun` | equivalente | `diferencial: golpear, cortar y otras acciones con un objeto` |
-| `Blow: blow held` | equivalente | «sopla la llave». Si no se lleva, el inglés la coge antes y el español sopla sin cogerla, como pide «sopla la vela». Con la llave en la mano: `diferencial: comer, beber y soplar` |
+| `Blow: blow held` | adaptación | «sopla la llave». Si no se lleva, el inglés la coge antes y el español sopla sin cogerla, como pide «sopla la vela»: `diferencial: soplar algo que no se lleva`. Con la llave en la mano, hace lo mismo: `diferencial: comer, beber y soplar` |
 | `Mild: bother` | equivalente | `diferencial: maldecir` |
 | `Mild: bother topic` | equivalente | `diferencial: maldecir` |
 | `Burn: burn noun` | equivalente | `diferencial: quemar` |
@@ -179,7 +179,7 @@ la resuelve.
 | `Consult: look 'up' topic 'in' noun` | equivalente | `diferencial: consultar` |
 | `Examine: look noun=ADirection` | equivalente | `diferencial: mirar y registrar` |
 | `Examine: look 'to' noun=ADirection` | equivalente | `diferencial: mirar y registrar` |
-| `No: no` | equivalente | se responde con «nx», porque «no» es la dirección noroeste: `diferencial: decir sí, no y perdón` |
+| `No: no` | adaptación | se responde con «nx»: `diferencial: decir sí, no y perdón`. «No» es la dirección noroeste, salvo en las preguntas de sí o no: `diferencial: responder «no» sin que haya una pregunta` |
 | `Open: open noun` | equivalente | `diferencial: cerradura` |
 | `Unlock: open/pry/unlock noun 'with' held` | equivalente | `diferencial: cerradura`, `diferencial: abrir con llave y hacer palanca` |
 | `Take: peel noun` | equivalente | `diferencial: coger de varias formas` |
