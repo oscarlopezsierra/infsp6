@@ -108,7 +108,7 @@ la resuelve.
 | `AskTo: ask/tell creature 'to' topic` | pendiente (PR 12) | falta la acción: «pide a ana que coja la llave» no se entiende. Sí «ana, coge la llave»: `diferencial: orden a un personaje: pedir que haga algo con «ask»`, `diferencial: orden a un personaje: pedir que haga algo con «tell»` |
 | `AskTo: ask 'that' creature topic` | pendiente (PR 12) | falta la acción: «pide a ana que coja la llave» no se entiende. Sí «ana, coge la llave»: `diferencial: orden a un personaje: pedir que haga algo con «ask that»` |
 | `Attack: attack noun` | equivalente | `diferencial: golpear, cortar y otras acciones con un objeto` |
-| `Blow: blow held` | equivalente | «sopla la llave». Si no se lleva, el inglés la coge antes y el español sopla sin cogerla, como pide «sopla la vela»: `diferencial: comer, beber y soplar` |
+| `Blow: blow held` | equivalente | «sopla la llave». Si no se lleva, el inglés la coge antes y el español sopla sin cogerla, como pide «sopla la vela». Con la llave en la mano: `diferencial: comer, beber y soplar` |
 | `Mild: bother` | equivalente | `diferencial: maldecir` |
 | `Mild: bother topic` | equivalente | `diferencial: maldecir` |
 | `Burn: burn noun` | equivalente | `diferencial: quemar` |
@@ -121,7 +121,7 @@ la resuelve.
 | `Climb: climb 'up'/'over' noun` | equivalente | `diferencial: trepar y saltar` |
 | `Close: close noun` | equivalente | `diferencial: cerradura` |
 | `Close: close 'up' noun` | equivalente | `diferencial: cerrar del todo` |
-| `SwitchOff: close/switch/turn 'off' noun` | equivalente | `diferencial: encender y apagar` |
+| `SwitchOff: close/switch/turn 'off' noun` | equivalente | `diferencial: encender y apagar`, `diferencial: esperar y mirar` |
 | `Consult: consult noun 'about' topic` | equivalente | `diferencial: consultar` |
 | `Consult: consult noun 'on' topic` | equivalente | `diferencial: consultar` |
 | `Cut: cut noun` | equivalente | `diferencial: golpear, cortar y otras acciones con un objeto` |
@@ -141,11 +141,11 @@ la resuelve.
 | `EmptyT: empty noun 'to'/'into'/'on'/'onto' noun` | equivalente | `diferencial: vaciar en otro sitio` |
 | `GoIn: enter/in` | equivalente | `diferencial: entrar y salir del lugar` |
 | `Enter: enter/go noun` | equivalente | `diferencial: subirse y bajarse` |
-| `Examine: examine/read noun` | equivalente | `diferencial: mirar y registrar` |
+| `Examine: examine/read noun` | equivalente | `diferencial: mirar y registrar`, `diferencial: esperar y mirar` |
 | `Exit: exit/stand` | equivalente | `diferencial: subirse y bajarse` |
 | `Exit: exit/leave noun` | adaptación | «sal del baúl» hace salir igual, pero pasa antes por `GetOff` y `Exit` llega sin objeto: `diferencial: salir de algo nombrándolo` |
 | `Fill: fill noun` | equivalente | `diferencial: llenar` |
-| `Fill: fill noun 'from' noun` | pendiente (PR 10) | «llena la caja en el baúl» no se entiende: `diferencial: llenar con algo` |
+| `Fill: fill noun 'from' noun` | pendiente (PR 10) | «llena la caja del baúl» no se entiende: `diferencial: llenar con algo` |
 | `Exit: get 'out'/'off'/'up' 'of'/'from' noun` | adaptación | «sal del baúl» hace salir igual, pero pasa antes por `GetOff` y `Exit` llega sin objeto: `diferencial: salir de algo nombrándolo` |
 | `Enter: get 'in'/'into'/'on'/'onto' noun` | equivalente | `diferencial: subirse y bajarse` |
 | `GetOff: get 'off' noun` | equivalente | `diferencial: subirse y bajarse` |
@@ -179,9 +179,9 @@ la resuelve.
 | `Consult: look 'up' topic 'in' noun` | equivalente | `diferencial: consultar` |
 | `Examine: look noun=ADirection` | equivalente | `diferencial: mirar y registrar` |
 | `Examine: look 'to' noun=ADirection` | equivalente | `diferencial: mirar y registrar` |
-| `No: no` | equivalente | `diferencial: decir sí, no y perdón` |
+| `No: no` | equivalente | se responde con «nx», porque «no» es la dirección noroeste: `diferencial: decir sí, no y perdón` |
 | `Open: open noun` | equivalente | `diferencial: cerradura` |
-| `Unlock: open/pry/unlock noun 'with' held` | equivalente | `diferencial: cerradura` |
+| `Unlock: open/pry/unlock noun 'with' held` | equivalente | `diferencial: cerradura`, `diferencial: abrir con llave y hacer palanca` |
 | `Take: peel noun` | equivalente | `diferencial: coger de varias formas` |
 | `Take: peel 'off' noun` | equivalente | `diferencial: coger de varias formas` |
 | `Take: pick 'up' multi` | equivalente | `diferencial: coger de varias formas` |
@@ -226,7 +226,7 @@ la resuelve.
 | `SwitchOn: switch noun` | equivalente | `diferencial: encender y apagar` |
 | `SwitchOn: switch/turn noun 'on'` | equivalente | `diferencial: encender y apagar` |
 | `SwitchOff: switch/turn noun 'off'` | equivalente | `diferencial: encender y apagar` |
-| `SwitchOn: switch/turn 'on' noun` | equivalente | `diferencial: encender y apagar` |
+| `SwitchOn: switch/turn 'on' noun` | equivalente | `diferencial: encender y apagar`, `diferencial: esperar y mirar` |
 | `Disrobe: take 'off' multiheld` | pendiente (PR 9) | «quítate el sombrero y el abrigo» no admite varios objetos: `diferencial: quitarse varias prendas con «take off»` |
 | `Taste: taste noun` | equivalente | `diferencial: escuchar, oler, probar y tocar` |
 | `Tell: tell creature 'about' topic` | pendiente (PR 7) | el tema que recibe el juego es el artículo: con «la llave», `second` es `'la'`: `diferencial: hablar de un tema con artículo` |

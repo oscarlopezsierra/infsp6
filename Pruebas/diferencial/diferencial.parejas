@@ -405,7 +405,7 @@ drink box | bebe la caja
 blow key | sopla la llave
 
 * columpiarse
-swing table | columpiate en la mesa
+swing table | colúmpiate en la mesa
 swing on table | balancéate en la mesa
 
 * inventario
@@ -414,15 +414,15 @@ inventory | inventario
 take inventory | inventario
 carry inventory | inventario
 hold inventory | inventario
-inventory tall | inventario breve
+inventory tall | inventario estrecho
 inventory wide | inventario ancho
 
 # Otras acciones con objetos.
 
 * golpear, cortar y otras acciones con un objeto
-attack box | rompe la caja
+attack box | ataca la caja
 cut box | corta la caja
-rub box | limpia la caja
+rub box | frota la caja
 squeeze box | aprieta la caja
 turn box | gira la caja
 buy key | compra la llave
@@ -452,7 +452,7 @@ fill box | llena la caja
 ~ «llena» solo admite un objeto (PR 10)
 en: RELOJ.cuenta=1, turno=1, acción JUGADOR Fill CAJA BAUL
 es: RELOJ.cuenta=0, turno=0, error 2
-fill box from trunk | llena la caja en el baúl
+fill box from trunk | llena la caja del baúl
 
 * agitar
 sit 2
@@ -522,6 +522,7 @@ answer the key to ann | responde la llave a ana
 
 * decir sí, no y perdón
 yes | sí
+# «no» es la dirección noroeste; la respuesta es «nx».
 no | nx
 sorry | perdón
 
