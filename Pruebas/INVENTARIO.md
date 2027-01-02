@@ -117,8 +117,8 @@ la resuelve.
 | `Take: carry/get/hold/take multi` | equivalente | `diferencial: coger, meter y sacar`. Con «todo», el orden de los objetos es otro |
 | `Remove: carry/get/hold/take multiinside 'from'/'off' noun` | equivalente | `diferencial: coger, meter y sacar` |
 | `Inv: carry/hold/take 'inventory'` | equivalente | «inventario» hace lo mismo que «take inventory» |
-| `Climb: climb noun` | equivalente | «escala la mesa» hace lo mismo que «climb table» |
-| `Climb: climb 'up'/'over' noun` | equivalente | «trepa por la mesa» hace lo mismo que «climb up table» |
+| `Climb: climb noun` | equivalente | `diferencial: trepar y saltar` |
+| `Climb: climb 'up'/'over' noun` | equivalente | `diferencial: trepar y saltar` |
 | `Close: close noun` | equivalente | `diferencial: cerradura` |
 | `Close: close 'up' noun` | equivalente | «cierra la caja» hace lo mismo que «close up box» |
 | `SwitchOff: close/switch/turn 'off' noun` | equivalente | `diferencial: esperar y mirar` |
@@ -132,41 +132,41 @@ la resuelve.
 | `Disrobe: disrobe multi` | pendiente (PR 9) | «quítate el sombrero y el abrigo» no admite varios objetos |
 | `Drink: drink noun` | equivalente | «bebe la caja» hace lo mismo que «drink box» |
 | `Drop: drop multiheld` | equivalente | `diferencial: coger, meter y sacar` |
-| `Insert: drop multiexcept 'in'/'into'/'down' noun` | equivalente | «deja el sombrero y el abrigo en la caja» hace lo mismo que «drop hat and coat in box» |
-| `PutOn: drop/put multiexcept 'on'/'onto' noun` | equivalente | «pon el sombrero y el abrigo sobre la mesa» hace lo mismo que «put hat and coat on table» |
+| `Insert: drop multiexcept 'in'/'into'/'down' noun` | equivalente | `diferencial: sacar y meter varios objetos` |
+| `PutOn: drop/put multiexcept 'on'/'onto' noun` | equivalente | `diferencial: poner varios objetos sobre algo` |
 | `Eat: eat held` | equivalente | «come la llave» hace lo mismo que «eat key» |
-| `Empty: empty noun` | equivalente | «vacía la caja» hace lo mismo que «empty box» |
-| `Empty: empty 'out' noun` | equivalente | «vacía la caja» hace lo mismo que «empty out box» |
-| `Empty: empty noun 'out'` | equivalente | «vacía la caja» hace lo mismo que «empty box out» |
-| `EmptyT: empty noun 'to'/'into'/'on'/'onto' noun` | equivalente | «vacía la caja en la mesa» hace lo mismo que «empty box on table» |
-| `GoIn: enter/in` | equivalente | «entra» hace lo mismo que «enter» |
-| `Enter: enter/go noun` | equivalente | «sube a la mesa» hace lo mismo que «enter table» |
+| `Empty: empty noun` | equivalente | `diferencial: vaciar` |
+| `Empty: empty 'out' noun` | equivalente | `diferencial: vaciar` |
+| `Empty: empty noun 'out'` | equivalente | `diferencial: vaciar` |
+| `EmptyT: empty noun 'to'/'into'/'on'/'onto' noun` | equivalente | `diferencial: vaciar en otro sitio` |
+| `GoIn: enter/in` | equivalente | `diferencial: entrar y salir del lugar` |
+| `Enter: enter/go noun` | equivalente | `diferencial: subirse y bajarse` |
 | `Examine: examine/read noun` | equivalente | `diferencial: esperar y mirar` |
-| `Exit: exit/stand` | equivalente | «sal» hace lo mismo que «exit» |
-| `Exit: exit/leave noun` | equivalente | «sal de la mesa» hace lo mismo que «leave table», aunque pasa antes por `GetOff` |
+| `Exit: exit/stand` | equivalente | `diferencial: subirse y bajarse` |
+| `Exit: exit/leave noun` | adaptación | «sal del baúl» hace salir igual, pero pasa antes por `GetOff` y `Exit` llega sin objeto: `diferencial: salir de algo nombrándolo` |
 | `Fill: fill noun` | equivalente | «llena la caja» hace lo mismo que «fill box» |
 | `Fill: fill noun 'from' noun` | pendiente (PR 10) | «llena la caja en el armario» no se entiende |
-| `Exit: get 'out'/'off'/'up' 'of'/'from' noun` | equivalente | «sal de la mesa» hace lo mismo que «get out of table», aunque pasa antes por `GetOff` |
-| `Enter: get 'in'/'into'/'on'/'onto' noun` | equivalente | «súbete a la mesa» hace lo mismo que «get on table» |
-| `GetOff: get 'off' noun` | equivalente | «baja de la mesa» hace lo mismo que «get off table» |
+| `Exit: get 'out'/'off'/'up' 'of'/'from' noun` | adaptación | «sal del baúl» hace salir igual, pero pasa antes por `GetOff` y `Exit` llega sin objeto: `diferencial: salir de algo nombrándolo` |
+| `Enter: get 'in'/'into'/'on'/'onto' noun` | equivalente | `diferencial: subirse y bajarse` |
+| `GetOff: get 'off' noun` | equivalente | `diferencial: subirse y bajarse` |
 | `Give: give creature held reverse` | equivalente | «da a ana la llave» hace lo mismo que «give ann key» |
 | `Give: give held 'to' creature` | equivalente | «da la llave a ana» hace lo mismo que «give key to ann» |
 | `Give: give 'over' held 'to' creature` | equivalente | «da la llave a ana» hace lo mismo que «give over key to ann» |
-| `VagueGo: go/leave` | equivalente | «ve» hace lo mismo que «go» |
-| `Go: go/leave noun=ADirection` | equivalente | `diferencial: subir sin más` |
-| `Exit: go 'out'/'outside'` | pendiente (PR 10) | «ve fuera» sale del soporte, pero como `Go`; en inglés es `Exit` |
-| `GoIn: go 'in'/'inside'` | equivalente | «entra» hace lo mismo que «go in» |
-| `Enter: go/leave 'into'/'in'/'inside'/'through' noun` | equivalente | «entra en la mesa» hace lo mismo que «go in table» |
-| `Insert: insert multiexcept 'in'/'into' noun` | equivalente | «mete el sombrero y el abrigo en la caja» hace lo mismo que «insert hat and coat in box» |
+| `VagueGo: go/leave` | equivalente | `diferencial: ir en una dirección` |
+| `Go: go/leave noun=ADirection` | equivalente | `diferencial: ir en una dirección` |
+| `Exit: go 'out'/'outside'` | pendiente (PR 10) | «ve fuera» baja del soporte, pero como `Go`, y sale también del lugar; en inglés es `Exit`: `diferencial: ir fuera desde encima de algo` |
+| `GoIn: go 'in'/'inside'` | equivalente | `diferencial: entrar y salir del lugar` |
+| `Enter: go/leave 'into'/'in'/'inside'/'through' noun` | equivalente | `diferencial: meterse en un recipiente y salir` |
+| `Insert: insert multiexcept 'in'/'into' noun` | equivalente | `diferencial: sacar y meter varios objetos` |
 | `Inv: inventory` | equivalente | «inventario» hace lo mismo que «inventory» |
 | `InvTall: inventory 'tall'` | equivalente | «inventario breve» hace lo mismo que «inventory tall» |
 | `InvWide: inventory 'wide'` | equivalente | «inventario ancho» hace lo mismo que «inventory wide» |
-| `Jump: jump` | equivalente | «salta» hace lo mismo que «jump» |
-| `JumpIn: jump 'in' noun` | equivalente | «salta en la caja» hace lo mismo que «jump in box» |
-| `JumpIn: jump 'into' noun` | equivalente | «salta dentro de la caja» hace lo mismo que «jump into box» |
-| `JumpOn: jump 'on' noun` | pendiente (PR 10) | «salta arriba de la mesa» funciona; «salta encima de la mesa» no se entiende |
-| `JumpOn: jump 'upon' noun` | equivalente | «salta arriba de la mesa» hace lo mismo que «jump upon table» |
-| `JumpOver: jump 'over' noun` | equivalente | «salta por encima de la mesa» hace lo mismo que «jump over table» |
+| `Jump: jump` | equivalente | `diferencial: trepar y saltar` |
+| `JumpIn: jump 'in' noun` | equivalente | `diferencial: trepar y saltar` |
+| `JumpIn: jump 'into' noun` | equivalente | `diferencial: trepar y saltar` |
+| `JumpOn: jump 'on' noun` | pendiente (PR 10) | «salta arriba de la mesa» funciona; «salta encima de la mesa» no se entiende: `diferencial: saltar encima de algo` |
+| `JumpOn: jump 'upon' noun` | equivalente | `diferencial: trepar y saltar` |
+| `JumpOver: jump 'over' noun` | equivalente | `diferencial: trepar y saltar` |
 | `Kiss: kiss creature` | equivalente | «besa a ana» hace lo mismo que «kiss ann» |
 | `Listen: listen` | equivalente | «escucha» hace lo mismo que «listen» |
 | `Listen: listen noun` | equivalente | «escucha la caja» hace lo mismo que «listen box» |
@@ -182,26 +182,26 @@ la resuelve.
 | `No: no` | equivalente | «nx» hace lo mismo que «no» |
 | `Open: open noun` | equivalente | `diferencial: cerradura` |
 | `Unlock: open/pry/unlock noun 'with' held` | equivalente | `diferencial: cerradura` |
-| `Take: peel noun` | equivalente | «coge la llave» hace lo mismo que «peel key» |
-| `Take: peel 'off' noun` | equivalente | «coge la llave» hace lo mismo que «peel off key» |
-| `Take: pick 'up' multi` | equivalente | «coge la llave y la moneda» hace lo mismo que «pick up key and coin» |
-| `Take: pick multi 'up'` | equivalente | «coge la llave y la moneda» hace lo mismo que «pick key and coin up» |
+| `Take: peel noun` | equivalente | `diferencial: coger de varias formas` |
+| `Take: peel 'off' noun` | equivalente | `diferencial: coger de varias formas` |
+| `Take: pick 'up' multi` | equivalente | `diferencial: coger de varias formas` |
+| `Take: pick multi 'up'` | equivalente | `diferencial: coger de varias formas` |
 | `Pray: pray` | equivalente | «reza» hace lo mismo que «pray» |
 | `Unlock: pry 'apart'/'open' noun 'with' held` | equivalente | «palanca abre el armario con la llave» hace lo mismo que «pry open wardrobe with key» |
 | `Unlock: pry noun 'apart'/'open' 'with' held` | equivalente | «palanca el armario abre con la llave» hace lo mismo que «pry wardrobe open with key» |
-| `Pull: pull noun` | equivalente | «tira de la caja» hace lo mismo que «pull box» |
-| `Push: push noun` | equivalente | «empuja la caja» hace lo mismo que «push box» |
-| `PushDir: push noun noun` | pendiente (PR 7) | «empuja la caja al norte» coge la caja, como `Transfer`. «Empuja la caja hacia el norte» funciona |
-| `Transfer: push noun 'to' noun` | equivalente | «mueve la llave a la caja» hace lo mismo que «push key to box» |
+| `Pull: pull noun` | equivalente | `diferencial: empujar y tirar` |
+| `Push: push noun` | equivalente | `diferencial: empujar y tirar` |
+| `PushDir: push noun noun` | pendiente (PR 7) | «empuja la caja al norte» coge la caja, como `Transfer`. «Empuja la caja hacia el norte» funciona: `diferencial: empujar a una dirección` |
+| `Transfer: push noun 'to' noun` | equivalente | `diferencial: transferir` |
 | `Insert: put multiexcept 'in'/'inside'/'into' noun` | equivalente | `diferencial: coger, meter y sacar` |
 | `Wear: put 'on' multiheld` | pendiente (PR 9) | «ponte» no admite varios objetos: `diferencial: ponerse varias prendas` |
-| `Drop: put 'down' multiheld` | equivalente | «deja el sombrero y el abrigo» hace lo mismo que «put down hat and coat» |
-| `Drop: put multiheld 'down'` | equivalente | «deja el sombrero y el abrigo» hace lo mismo que «put hat and coat down» |
+| `Drop: put 'down' multiheld` | equivalente | `diferencial: coger y dejar varios objetos` |
+| `Drop: put multiheld 'down'` | equivalente | `diferencial: coger y dejar varios objetos` |
 | `Consult: read 'about' topic 'in' noun` | equivalente | «lee sobre moneda en la caja» hace lo mismo que «read about coin in box» |
 | `Consult: read topic 'in' noun` | equivalente | «lee moneda en la caja» hace lo mismo que «read coin in box» |
 | `Disrobe: remove worn` | pendiente (PR 7) | si se ordena a un personaje, lo hace el protagonista: `diferencial: orden a un personaje: quitar con «quita»` |
-| `Remove: remove multi` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo» |
-| `Remove: remove multiinside 'from' noun` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo» |
+| `Remove: remove multi` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo»: `diferencial: quitar varios objetos`. «Quita la moneda» llega como `Take`, una adaptación |
+| `Remove: remove multiinside 'from' noun` | pendiente (PR 9) | «quita la moneda» y «quita la moneda de la caja» funcionan, pero no con varios objetos ni con «todo»: `diferencial: quitar varios objetos de un recipiente` |
 | `Rub: rub noun` | equivalente | «limpia la caja» hace lo mismo que «rub box» |
 | `Search: search noun` | equivalente | «registra la caja» hace lo mismo que «search box» |
 | `Set: set noun` | equivalente | «ajusta la lámpara» hace lo mismo que «set lamp» |
@@ -211,15 +211,15 @@ la resuelve.
 | `Show: show creature held reverse` | equivalente | «muestra a ana la llave» hace lo mismo que «show ann key» |
 | `Show: show held 'to' creature` | equivalente | «muestra la llave a ana» hace lo mismo que «show key to ann» |
 | `Sing: sing` | equivalente | «canta» hace lo mismo que «sing» |
-| `Enter: sit 'on' 'top' 'of' noun` | pendiente (PR 10) | «siéntate encima de la mesa» no se entiende; «siéntate en la mesa», sí |
-| `Enter: sit 'on'/'in'/'inside' noun` | equivalente | «siéntate en la mesa» hace lo mismo que «sit on table» |
+| `Enter: sit 'on' 'top' 'of' noun` | pendiente (PR 10) | «siéntate encima de la mesa» no se entiende; «siéntate en la mesa», sí: `diferencial: sentarse encima de algo` |
+| `Enter: sit 'on'/'in'/'inside' noun` | equivalente | `diferencial: subirse y bajarse` |
 | `Sleep: sleep` | equivalente | «duerme» hace lo mismo que «sleep» |
 | `Smell: smell` | equivalente | «huele» hace lo mismo que «smell» |
 | `Smell: smell noun` | equivalente | «huele la caja» hace lo mismo que «smell box» |
 | `Sorry: sorry` | equivalente | «perdon» hace lo mismo que «sorry» |
 | `Squeeze: squeeze noun` | equivalente | «aprieta la caja» hace lo mismo que «squeeze box» |
-| `Exit: stand 'up'` | equivalente | «levántate» hace lo mismo que «stand up» |
-| `Enter: stand 'on' noun` | adaptación | «sube a la mesa» |
+| `Exit: stand 'up'` | equivalente | `diferencial: subirse y bajarse` |
+| `Enter: stand 'on' noun` | adaptación | «sube a la mesa»: `diferencial: subirse y bajarse` |
 | `Swim: swim` | equivalente | «nada» hace lo mismo que «swim» |
 | `Swing: swing noun` | equivalente | «balancéate en la mesa» hace lo mismo que «swing table» |
 | `Swing: swing 'on' noun` | equivalente | «balancéate en la mesa» hace lo mismo que «swing on table» |
@@ -231,13 +231,13 @@ la resuelve.
 | `Taste: taste noun` | equivalente | «prueba la caja» hace lo mismo que «taste box» |
 | `Tell: tell creature 'about' topic` | pendiente (PR 7) | el tema que recibe el juego es el artículo: con «la llave», `second` es `'la'` |
 | `Think: think` | equivalente | «piensa» hace lo mismo que «think» |
-| `ThrowAt: throw noun` | adaptación | «lanza la llave» pregunta a dónde, en lugar de responder que no serviría de nada |
-| `ThrowAt: throw held 'at'/'against'/'on'/'onto' noun` | pendiente (PR 10) | «lanza la llave contra la caja» funciona; «lanza la llave sobre la mesa» no se entiende |
+| `ThrowAt: throw noun` | adaptación | «lanza la llave» pregunta a dónde, en lugar de responder que no serviría de nada: `diferencial: lanzar sin destino` |
+| `ThrowAt: throw held 'at'/'against'/'on'/'onto' noun` | pendiente (PR 10) | «lanza la llave contra la caja» funciona: `diferencial: lanzar contra algo`. «Lanza la llave sobre la mesa» no se entiende: `diferencial: lanzar sobre algo` |
 | `Tie: tie noun` | equivalente | «ata la caja» hace lo mismo que «tie box» |
 | `Tie: tie noun 'to' noun` | equivalente | «ata la caja a la mesa» hace lo mismo que «tie box to table» |
 | `Touch: touch noun` | equivalente | «toca la caja» hace lo mismo que «touch box» |
-| `Transfer: transfer noun 'to' noun=NotPlayer` | equivalente | «transfiere la llave a la caja» hace lo mismo que «transfer key to box» |
-| `Take: transfer noun 'to' noun=IsPlayer` | pendiente (PR 7) | «transfiere la llave a mí» no se entiende |
+| `Transfer: transfer noun 'to' noun=NotPlayer` | equivalente | `diferencial: transferir` |
+| `Take: transfer noun 'to' noun=IsPlayer` | pendiente (PR 7) | «transfiere la llave a mí» no se entiende: `diferencial: transferirse algo` |
 | `Turn: turn noun` | equivalente | «gira la caja» hace lo mismo que «turn box» |
 | `Wait: wait` | equivalente | `diferencial: esperar y mirar` |
 | `Wake: wake` | equivalente | «despierta» hace lo mismo que «wake» |

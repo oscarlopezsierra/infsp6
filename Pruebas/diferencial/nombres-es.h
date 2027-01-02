@@ -8,6 +8,7 @@ Class N_Mesa with short_name "mesa", name 'mesa', has female;
 Class N_Caja with short_name "caja", name 'caja', has female;
 Class N_Moneda with short_name "moneda", name 'moneda', has female;
 Class N_Armario with short_name "armario", name 'armario';
+Class N_Baul with short_name "baúl", name 'baúl' 'baul';
 Class N_Llave with short_name "llave", name 'llave', has female;
 Class N_Lampara with short_name "lámpara", name 'lámpara' 'lampara', has female;
 Class N_Sombrero with short_name "sombrero", name 'sombrero';

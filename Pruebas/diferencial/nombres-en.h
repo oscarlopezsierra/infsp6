@@ -8,6 +8,7 @@ Class N_Mesa with short_name "table", name 'table';
 Class N_Caja with short_name "box", name 'box';
 Class N_Moneda with short_name "coin", name 'coin';
 Class N_Armario with short_name "wardrobe", name 'wardrobe';
+Class N_Baul with short_name "trunk", name 'trunk';
 Class N_Llave with short_name "key", name 'key';
 Class N_Lampara with short_name "lamp", name 'lamp';
 Class N_Sombrero with short_name "hat", name 'hat';

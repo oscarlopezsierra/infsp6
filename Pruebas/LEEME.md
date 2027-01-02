@@ -79,7 +79,7 @@ nueva:
 ```
 * orden a un personaje: quitar con «quita»
 sit 1
-~ la orden la ejecuta el protagonista, no Ana
+~ la orden la ejecuta el protagonista, no Ana (PR 7)
 en: SOMBRERO.worn=no, acción orden a ANA Disrobe SOMBRERO -, acción ANA Disrobe SOMBRERO -
 es: SOMBRERO.worn=sí, acción JUGADOR Take SOMBRERO -
 ann, take off hat | ana, quita el sombrero
@@ -95,6 +95,9 @@ ann, take off hat | ana, quita el sombrero
   la prueba falla; si desaparece, también, para que se quite la marca. Cuando
   cambia el estado, tiene que ser la última orden del caso, porque lo que siga ya
   no se puede comparar.
+  Si la diferencia se va a corregir, el motivo acaba con el número de PR, de la lista
+  «PR previstos» de `INVENTARIO.md`; si no, empieza por «adaptación» o «limitación
+  conocida».
 - `? motivo`: ningún idioma entiende la pareja siguiente, y es lo que se quiere
   probar. Sin la marca, el caso es inválido y la prueba falla. También la necesita
   lo que solo se le dice a un personaje, como «ana, hola».
