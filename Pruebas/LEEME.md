@@ -16,6 +16,7 @@ en las versiones fijas de `dependencias.json`, y comprueba su suma SHA-256.
 
 ```sh
 python3 Pruebas/probar.py partida-corta                  # solo ese juego
+python3 Pruebas/probar.py inventario                     # solo el inventario
 python3 Pruebas/probar.py --biblioteca ../otra/carpeta   # otra copia de INFSP6
 python3 Pruebas/probar.py --biblioteca c3f7930           # la de un commit o rama
 ```
@@ -23,7 +24,8 @@ python3 Pruebas/probar.py --biblioteca c3f7930           # la de un commit o ram
 La orden termina con código 1 si un juego no compila, si aparece un aviso no
 previsto (o falta uno previsto), si un texto no coincide, si una orden no hace lo
 mismo en inglés y en español o si falta un dato esperado: el juego, su guion, sus
-parejas o sus textos, los casos o lo que cada caso espera.
+parejas o sus textos, los casos o lo que cada caso espera. También si una función de la
+biblioteca inglesa no tiene estado en el inventario.
 
 La biblioteca de `c3f7930` pasa `partida-corta` y falla en `regresiones`, que
 reproduce sus errores.
@@ -182,6 +184,38 @@ python3 Pruebas/probar.py --escribir-textos mensajes
 Lo que no cambia conserva sus marcas. Lo que cambia las pierde y su mensaje queda
 pendiente de lectura: hay que revisarlo con `git diff`. Los motivos que falten se
 escriben a mano, y hasta entonces la prueba falla.
+
+## Inventario de equivalencia
+
+`INVENTARIO.md` dice qué pasa en INFSP6 con cada función de la biblioteca inglesa. La
+lista se saca en cada prueba de su código: los patrones de cada acción, los mensajes, los
+puntos de extensión, las opciones de compilación, las propiedades y las rutinas de
+idioma. Las sustituciones del núcleo se sacan de INFSP6. Si aparece una función sin
+estado, o sobra una en la tabla, la prueba falla. Solo «Otros comportamientos» se escribe
+a mano, sin nada con que compararlo.
+
+Cada fila lleva una o varias funciones entre acentos graves, su estado y su prueba o
+motivo:
+
+```
+| `Lock: lock noun 'with' held` | equivalente | `diferencial: cerradura` |
+| `Take 1-13` | equivalente | dice lo mismo que el inglés, cotejado por lectura |
+| `Wave: wave noun 'at' noun` | pendiente (PR 10) | «agita la llave a ana» no se entiende |
+```
+
+- Un patrón se escribe `Acción: verbos patrón`, con la primera palabra de cada verbo
+  inglés que lo tiene. `Take 1-13` son trece mensajes.
+- Estados: `equivalente`, `adaptación`, `limitación conocida` y `pendiente (PR N)`. El
+  número es el de la lista «PR previstos» del principio de la tabla. Solo se admiten las
+  limitaciones decididas, que están en `inventario.py`.
+- `juego: caso`, entre acentos graves, cita una prueba de la batería. Si no existe, falla.
+
+Al acabar, la orden cuenta los estados y las funciones equivalentes que aún no citan la
+prueba que necesitan. Con `--estricto` falla también si queda algo pendiente:
+
+```sh
+python3 Pruebas/probar.py --estricto inventario
+```
 
 ## Comprobar la propia batería
 
