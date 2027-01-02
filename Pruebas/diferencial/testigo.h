@@ -15,6 +15,7 @@
 
 Property clave;
 Property cuenta;
+Property tema;
 
 Constant MAX_ANOTACIONES = 60;
 Constant CAMPOS_ANOTACION = 5;

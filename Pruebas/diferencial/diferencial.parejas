@@ -277,3 +277,319 @@ sit 2
 en: LLAVE.moved=sí, RELOJ.cuenta=1, turno=1, acción JUGADOR ThrowAt LLAVE -
 es: LLAVE.moved=no, RELOJ.cuenta=0, turno=0, acción JUGADOR Miscellany.49 - -
 throw key | lanza la llave
+
+# Ropa.
+
+* ponerse y quitarse una prenda
+sit 4
+wear hat | ponte el sombrero
+disrobe hat | quítate el sombrero
+put on hat | ponte el sombrero
+remove hat | quita el sombrero
+
+* ponerse varias prendas con «put on»
+sit 4
+~ «ponte» no admite varios objetos (PR 9)
+en: ABRIGO.moved=sí, ABRIGO.worn=sí, RELOJ.cuenta=1, SOMBRERO.moved=sí, SOMBRERO.worn=sí, turno=1, acción JUGADOR Wear SOMBRERO -, acción JUGADOR Wear ABRIGO -
+es: ABRIGO.moved=no, ABRIGO.worn=no, RELOJ.cuenta=0, SOMBRERO.moved=no, SOMBRERO.worn=no, turno=0, error 7
+put on hat and coat | ponte el sombrero y el abrigo
+
+* quitarse varias prendas
+sit 4
+wear hat | ponte el sombrero
+wear coat | ponte el abrigo
+~ «quítate» no admite varios objetos (PR 9)
+en: ABRIGO.worn=no, RELOJ.cuenta=3, SOMBRERO.worn=no, turno=3, acción JUGADOR Disrobe SOMBRERO -, acción JUGADOR Disrobe ABRIGO -
+es: ABRIGO.worn=sí, RELOJ.cuenta=2, SOMBRERO.worn=sí, turno=2, error 7
+disrobe hat and coat | quítate el sombrero y el abrigo
+
+* quitarse varias prendas con «take off»
+sit 4
+wear hat | ponte el sombrero
+wear coat | ponte el abrigo
+~ «quítate» no admite varios objetos (PR 9)
+en: ABRIGO.worn=no, RELOJ.cuenta=3, SOMBRERO.worn=no, turno=3, acción JUGADOR Disrobe SOMBRERO -, acción JUGADOR Disrobe ABRIGO -
+es: ABRIGO.worn=sí, RELOJ.cuenta=2, SOMBRERO.worn=sí, turno=2, error 7
+take off hat and coat | quítate el sombrero y el abrigo
+
+# Abrir, cerrar y encender.
+
+* cerrar del todo
+close up box | cierra la caja
+open box | abre la caja
+
+* abrir con llave y hacer palanca
+sit 2
+open wardrobe with key | abre el armario con la llave
+lock wardrobe with key | cierra el armario con la llave
+pry wardrobe with key | palanca el armario con la llave
+lock wardrobe with key | cierra el armario con la llave
+pry open wardrobe with key | palanca abre el armario con la llave
+lock wardrobe with key | cierra el armario con la llave
+pry apart wardrobe with key | palanca aparte el armario con la llave
+lock wardrobe with key | cierra el armario con la llave
+pry wardrobe open with key | palanca el armario abre con la llave
+lock wardrobe with key | cierra el armario con la llave
+pry wardrobe apart with key | palanca el armario aparte con la llave
+
+* encender y apagar
+switch lamp | enciende la lámpara
+switch lamp off | apaga la lámpara
+switch lamp on | enciende la lámpara
+switch off lamp | apaga la lámpara
+turn lamp on | enciende la lámpara
+turn lamp off | apaga la lámpara
+turn on lamp | enciende la lámpara
+close off lamp | apaga la lámpara
+
+* quemar
+sit 2
+burn box | quema la caja
+light box | enciende la caja
+burn box with key | quema la caja con la llave
+
+* encender algo con otra cosa
+sit 2
+~ «enciende» no admite «con» (PR 10)
+en: LLAVE.moved=sí, RELOJ.cuenta=1, turno=1, acción JUGADOR Burn CAJA LLAVE
+es: LLAVE.moved=no, RELOJ.cuenta=0, turno=0, error 4
+light box with key | enciende la caja con la llave
+
+# Mirar y los demás sentidos.
+
+* mirar y registrar
+look at box | mira la caja
+read box | lee la caja
+look in box | mira en la caja
+look inside box | mira dentro de la caja
+look into box | mira dentro de la caja
+look through box | mira a través de la caja
+look on table | mira sobre la mesa
+look under table | mira debajo de la mesa
+look north | mira norte
+look to north | mira al norte
+search box | registra la caja
+
+* consultar
+consult box about coin | consulta la caja sobre moneda
+consult box on coin | consulta la caja acerca de moneda
+look up coin in box | busca moneda en la caja
+read about coin in box | lee sobre moneda en la caja
+read coin in box | lee moneda en la caja
+
+* escuchar, oler, probar y tocar
+listen | escucha
+listen box | escucha la caja
+listen to ann | escucha a ana
+smell | huele
+smell box | huele la caja
+taste box | prueba la caja
+touch box | toca la caja
+
+# El cuerpo.
+
+* dormir, despertar y otras acciones sin objeto
+sleep | duerme
+wake | despierta
+wake up | despierta
+sing | canta
+pray | reza
+think | piensa
+swim | nada
+wave | gesticula
+
+* comer, beber y soplar
+sit 2
+eat key | come la llave
+drink box | bebe la caja
+blow key | sopla la llave
+
+* soplar algo que no se lleva
+~ adaptación: «sopla» no coge antes el objeto, como pide «sopla la vela»
+en: LLAVE.en=JUGADOR, LLAVE.moved=sí, acción JUGADOR Take LLAVE -, acción JUGADOR Blow LLAVE -
+es: LLAVE.en=COCINA, LLAVE.moved=no, acción JUGADOR Blow LLAVE -
+blow key | sopla la llave
+
+* columpiarse
+swing table | colúmpiate en la mesa
+swing on table | balancéate en la mesa
+
+* inventario
+sit 2
+inventory | inventario
+take inventory | inventario
+carry inventory | inventario
+hold inventory | inventario
+inventory tall | inventario estrecho
+inventory wide | inventario ancho
+
+# Otras acciones con objetos.
+
+* golpear, cortar y otras acciones con un objeto
+attack box | ataca la caja
+cut box | corta la caja
+rub box | frota la caja
+squeeze box | aprieta la caja
+turn box | gira la caja
+buy key | compra la llave
+set lamp | ajusta la lámpara
+
+* ajustar a un valor
+~ el valor no llega al juego (PR 7)
+en: LAMPARA.cuenta=5, acción JUGADOR SetTo LAMPARA valor
+es: LAMPARA.cuenta=0, acción JUGADOR SetTo LAMPARA -
+set lamp to 5 | ajusta la lámpara a 5
+
+* cavar
+sit 2
+dig box | cava la caja
+dig box with key | cava la caja con la llave
+dig in box | cava en la caja
+dig in box with key | cava en la caja con la llave
+
+* atar
+tie box | ata la caja
+tie box to table | ata la caja a la mesa
+
+* llenar
+fill box | llena la caja
+
+* llenar con algo
+~ «llena» solo admite un objeto (PR 10)
+en: RELOJ.cuenta=1, turno=1, acción JUGADOR Fill CAJA BAUL
+es: RELOJ.cuenta=0, turno=0, error 2
+fill box from trunk | llena la caja del baúl
+
+* agitar
+sit 2
+wave key | agita la llave
+
+* agitar algo a alguien
+sit 2
+~ «agita» no admite a quién (PR 10)
+en: LLAVE.moved=sí, RELOJ.cuenta=1, turno=1, acción JUGADOR Wave LLAVE ANA
+es: LLAVE.moved=no, RELOJ.cuenta=0, turno=0, error 11
+wave key at ann | agita la llave a ana
+
+* saludar a alguien
+~ «saluda» solo admite «con la mano» (PR 10)
+en: RELOJ.cuenta=1, turno=1, acción JUGADOR WaveHands ANA -
+es: RELOJ.cuenta=0, turno=0, error 1
+wave at ann | saluda a ana
+
+# Personajes y conversación.
+
+* dar
+sit 2
+sit 4
+give ann hat | da a ana el sombrero
+give coat to ann | da el abrigo a ana
+give over key to ann | da la llave a ana
+
+* mostrar
+sit 2
+show ann key | muestra a ana la llave
+show key to ann | muestra la llave a ana
+
+* besar, despertar y atacar a alguien
+kiss ann | besa a ana
+wake ann | despierta a ana
+wake ann up | despierta a ana
+wake up ann | despierta a ana
+attack ann | ataca a ana
+
+* pedir algo a alguien
+sit 1
+ask ann for hat | pide el sombrero a ana
+
+* hablar de un tema
+ask ann about key | pregunta a ana por llave
+tell ann about key | habla a ana de llave
+answer key to ann | responde llave a ana
+ask ann about coin | pregunta a ana por moneda
+
+* preguntar por un tema con artículo
+~ el tema que recibe el juego es el artículo (PR 7)
+en: ANA.cuenta=1
+es: ANA.cuenta=0
+ask ann about the key | pregunta a ana por la llave
+
+* hablar de un tema con artículo
+~ el tema que recibe el juego es el artículo (PR 7)
+en: ANA.cuenta=1
+es: ANA.cuenta=0
+tell ann about the key | habla a ana de la llave
+
+* responder con un tema con artículo
+~ el tema que recibe el juego es el artículo (PR 7)
+en: ANA.cuenta=1
+es: ANA.cuenta=0
+answer the key to ann | responde la llave a ana
+
+* decir sí, no y perdón
+yes | sí
+# «no» es la dirección noroeste; la respuesta es «nx».
+no | nx
+sorry | perdón
+
+* responder «no» sin que haya una pregunta
+~ adaptación: «no» es la dirección noroeste; la respuesta es «nx»
+en: acción JUGADOR No - -
+es: acción JUGADOR Go DIR12 -
+no | no
+
+* maldecir
+bother | tonto
+bother box | tonto caja
+shit | mierda
+shit box | mierda caja
+
+# Órdenes a un personaje.
+
+* orden a un personaje: pedir que haga algo con «ask»
+~ falta la acción AskTo (PR 12)
+en: LLAVE.en=ANA, RELOJ.cuenta=1, actor=ANA, turno=1, acción orden a ANA Take LLAVE -, acción ANA Take LLAVE -
+es: LLAVE.en=COCINA, RELOJ.cuenta=0, actor=JUGADOR, turno=0, error 4
+ask ann to take key | pide a ana que coja la llave
+
+* orden a un personaje: pedir que haga algo con «ask that»
+~ falta la acción AskTo (PR 12)
+en: LLAVE.en=ANA, RELOJ.cuenta=1, actor=ANA, turno=1, acción orden a ANA Take LLAVE -, acción ANA Take LLAVE -
+es: LLAVE.en=COCINA, RELOJ.cuenta=0, actor=JUGADOR, turno=0, error 4
+ask that ann take key | pide a ana que coja la llave
+
+* orden a un personaje: pedir que haga algo con «tell»
+~ falta la acción AskTo (PR 12)
+en: LLAVE.en=ANA, actor=ANA, acción orden a ANA Take LLAVE -, acción ANA Take LLAVE -
+es: LLAVE.en=COCINA, actor=JUGADOR, acción JUGADOR Answer valor ANA
+tell ann to take key | dile a ana que coja la llave
+
+* orden a un personaje: manejar objetos
+ann, take key | ana, coge la llave
+ann, put key in box | ana, mete la llave en la caja
+ann, close box | ana, cierra la caja
+ann, open box | ana, abre la caja
+ann, switch on lamp | ana, enciende la lámpara
+ann, take hat | ana, coge el sombrero
+ann, wear hat | ana, ponte el sombrero
+
+* orden a un personaje: dar algo a quien juega
+ann, take key | ana, coge la llave
+ann, give me key | ana, dame la llave
+
+* orden a un personaje: esperar, mirar y marcharse
+ann, wait | ana, espera
+ann, examine box | ana, examina la caja
+ann, inventory | ana, inventario
+ann, north | ana, norte
+
+* orden a un personaje: bajar
+sit 9
+~ la orden la ejecuta el protagonista, no Ana (PR 7)
+en: ANA.en=COCINA, JUGADOR.en=DESVAN, lugar=DESVAN, lugar_real=DESVAN, acción orden a ANA Go DIR16 -, acción ANA Go DIR16 -
+es: ANA.en=DESVAN, JUGADOR.en=COCINA, lugar=COCINA, lugar_real=COCINA, acción JUGADOR Go DIR16 -
+ann, go down | ana, baja
+
+* orden a un personaje: algo que no es una orden
+? se le dice a Ana, y no es una orden
+ann, hello | ana, hola
