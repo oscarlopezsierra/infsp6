@@ -7582,7 +7582,7 @@ yo
 siempre
 |Sólo era una pregunta retórica.¶
 
-* números de 0 a 9 [pendiente]
+* números de 0 a 9
 siempre
 |0 = cero¶
 |1 = un¶
@@ -7595,7 +7595,7 @@ siempre
 |8 = ocho¶
 |9 = nueve¶
 
-* números de 10 a 19 [pendiente]
+* números de 10 a 19
 siempre
 |10 = diez¶
 |11 = once¶
@@ -7609,7 +7609,7 @@ siempre
 |19 = diecinueve¶
 
 * números de 20 a 29 [pendiente]
-? ¿«veintiún», con tilde?
+! es «veintiún», con tilde
 siempre
 |20 = veinte¶
 |21 = veintiun¶
@@ -7622,7 +7622,7 @@ siempre
 |28 = veintiocho¶
 |29 = veintinueve¶
 
-* números de 30 a 39 [pendiente]
+* números de 30 a 39
 siempre
 |30 = treinta¶
 |31 = treinta y un¶
@@ -7635,7 +7635,7 @@ siempre
 |38 = treinta y ocho¶
 |39 = treinta y nueve¶
 
-* números de 40 a 49 [pendiente]
+* números de 40 a 49
 siempre
 |40 = cuarenta¶
 |41 = cuarenta y un¶
@@ -7648,7 +7648,7 @@ siempre
 |48 = cuarenta y ocho¶
 |49 = cuarenta y nueve¶
 
-* números de 50 a 59 [pendiente]
+* números de 50 a 59
 siempre
 |50 = cincuenta¶
 |51 = cincuenta y un¶
@@ -7661,7 +7661,7 @@ siempre
 |58 = cincuenta y ocho¶
 |59 = cincuenta y nueve¶
 
-* números de 60 a 69 [pendiente]
+* números de 60 a 69
 siempre
 |60 = sesenta¶
 |61 = sesenta y un¶
@@ -7674,7 +7674,7 @@ siempre
 |68 = sesenta y ocho¶
 |69 = sesenta y nueve¶
 
-* números de 70 a 79 [pendiente]
+* números de 70 a 79
 siempre
 |70 = setenta¶
 |71 = setenta y un¶
@@ -7687,7 +7687,7 @@ siempre
 |78 = setenta y ocho¶
 |79 = setenta y nueve¶
 
-* números de 80 a 89 [pendiente]
+* números de 80 a 89
 siempre
 |80 = ochenta¶
 |81 = ochenta y un¶
@@ -7700,7 +7700,7 @@ siempre
 |88 = ochenta y ocho¶
 |89 = ochenta y nueve¶
 
-* números de 90 a 99 [pendiente]
+* números de 90 a 99
 siempre
 |90 = noventa¶
 |91 = noventa y un¶
@@ -7727,7 +7727,7 @@ siempre
 |108 = ciento ocho¶
 |109 = ciento nueve¶
 
-* números de 110 a 119 [pendiente]
+* números de 110 a 119
 siempre
 |110 = ciento diez¶
 |111 = ciento once¶
@@ -7741,7 +7741,7 @@ siempre
 |119 = ciento diecinueve¶
 
 * números de 120 a 129 [pendiente]
-? ¿«veintiún», con tilde?
+! es «veintiún», con tilde
 siempre
 |120 = ciento veinte¶
 |121 = ciento veintiun¶
@@ -7754,7 +7754,7 @@ siempre
 |128 = ciento veintiocho¶
 |129 = ciento veintinueve¶
 
-* números de 130 a 139 [pendiente]
+* números de 130 a 139
 siempre
 |130 = ciento treinta¶
 |131 = ciento treinta y un¶
@@ -7767,7 +7767,7 @@ siempre
 |138 = ciento treinta y ocho¶
 |139 = ciento treinta y nueve¶
 
-* números de 140 a 149 [pendiente]
+* números de 140 a 149
 siempre
 |140 = ciento cuarenta¶
 |141 = ciento cuarenta y un¶
@@ -7780,7 +7780,7 @@ siempre
 |148 = ciento cuarenta y ocho¶
 |149 = ciento cuarenta y nueve¶
 
-* números de 150 a 159 [pendiente]
+* números de 150 a 159
 siempre
 |150 = ciento cincuenta¶
 |151 = ciento cincuenta y un¶
@@ -7793,7 +7793,7 @@ siempre
 |158 = ciento cincuenta y ocho¶
 |159 = ciento cincuenta y nueve¶
 
-* números de 160 a 169 [pendiente]
+* números de 160 a 169
 siempre
 |160 = ciento sesenta¶
 |161 = ciento sesenta y un¶
@@ -7806,7 +7806,7 @@ siempre
 |168 = ciento sesenta y ocho¶
 |169 = ciento sesenta y nueve¶
 
-* números de 170 a 179 [pendiente]
+* números de 170 a 179
 siempre
 |170 = ciento setenta¶
 |171 = ciento setenta y un¶
@@ -7819,7 +7819,7 @@ siempre
 |178 = ciento setenta y ocho¶
 |179 = ciento setenta y nueve¶
 
-* números de 180 a 189 [pendiente]
+* números de 180 a 189
 siempre
 |180 = ciento ochenta¶
 |181 = ciento ochenta y un¶
@@ -7832,7 +7832,7 @@ siempre
 |188 = ciento ochenta y ocho¶
 |189 = ciento ochenta y nueve¶
 
-* números de 190 a 199 [pendiente]
+* números de 190 a 199
 siempre
 |190 = ciento noventa¶
 |191 = ciento noventa y un¶
@@ -7845,7 +7845,7 @@ siempre
 |198 = ciento noventa y ocho¶
 |199 = ciento noventa y nueve¶
 
-* centenas [pendiente]
+* centenas
 siempre
 |200 = doscientos¶
 |300 = trescientos¶
@@ -7861,7 +7861,7 @@ siempre
 
 * millares [pendiente]
 ! 1100 es «mil cien»
-? ¿«veintiún», con tilde?
+! es «veintiún», con tilde
 siempre
 |1000 = mil¶
 |1001 = mil un¶
@@ -7877,7 +7877,7 @@ siempre
 
 * números negativos [pendiente]
 ! -100 es «menos cien»
-? ¿«veintiún», con tilde?
+! es «veintiún», con tilde
 siempre
 |-1 = menos un¶
 |-10 = menos diez¶
@@ -7891,7 +7891,7 @@ siempre
 
 * horas de la mañana [pendiente]
 ! sobra el espacio ante las horas de una cifra y ante las 12
-? ¿«a. m.» y «p. m.»?
+! es «a. m.» y «p. m.»
 siempre
 |0:00 =  12:00 am¶
 |1:00 =  1:00 am¶
@@ -7911,7 +7911,7 @@ siempre
 
 * horas de la tarde [pendiente]
 ! sobra el espacio ante las horas de una cifra y ante las 12
-? ¿«a. m.» y «p. m.»?
+! es «a. m.» y «p. m.»
 siempre
 |12:00 =  12:00 pm¶
 |13:00 =  1:00 pm¶
@@ -7929,8 +7929,7 @@ siempre
 |13:10 =  1:10 pm¶
 |23:59 = 11:59 pm¶
 
-* direcciones [pendiente]
-? «al suroeste» frente a «al sudeste» y a «sudoeste», que es el nombre del objeto
+* direcciones
 siempre
 |norte = al norte¶
 |sur = al sur¶
@@ -7945,7 +7944,7 @@ siempre
 |interior = dentro¶
 |exterior = fuera¶
 
-* artículos y contracciones (el gorro) [pendiente]
+* artículos y contracciones (el gorro)
 siempre
 |(the) = el gorro¶
 |(The) = El gorro¶
@@ -7958,7 +7957,7 @@ siempre
 |(al) = al gorro¶
 |(_Al) = Al gorro¶
 
-* artículos y contracciones (los guantes) [pendiente]
+* artículos y contracciones (los guantes)
 siempre
 |(the) = los guantes¶
 |(The) = Los guantes¶
@@ -7971,7 +7970,7 @@ siempre
 |(al) = a los guantes¶
 |(_Al) = A los guantes¶
 
-* artículos y contracciones (la llave) [pendiente]
+* artículos y contracciones (la llave)
 siempre
 |(the) = la llave¶
 |(The) = La llave¶
@@ -7984,7 +7983,7 @@ siempre
 |(al) = a la llave¶
 |(_Al) = A la llave¶
 
-* artículos y contracciones (las botas) [pendiente]
+* artículos y contracciones (las botas)
 siempre
 |(the) = las botas¶
 |(The) = Las botas¶
@@ -7997,7 +7996,7 @@ siempre
 |(al) = a las botas¶
 |(_Al) = A las botas¶
 
-* artículos y contracciones (el águila) [pendiente]
+* artículos y contracciones (el águila)
 siempre
 |(the) = el águila¶
 |(The) = El águila¶
@@ -8038,7 +8037,7 @@ siempre
 |(al) = a agua¶
 |(_Al) = A agua¶
 
-* artículos y contracciones (Ana) [pendiente]
+* artículos y contracciones (Ana)
 siempre
 |(the) = Ana¶
 |(The) = Ana¶
@@ -8051,7 +8050,7 @@ siempre
 |(al) = a Ana¶
 |(_Al) = A Ana¶
 
-* artículos y contracciones (algo de pan) [pendiente]
+* artículos y contracciones (algo de pan)
 siempre
 |(the) = el pan¶
 |(The) = El pan¶
@@ -8176,7 +8175,7 @@ todos: 3sm
 |(_Del) = De él mismo¶
 |(al) = a él mismo¶
 |(_Al) = A él mismo¶
-? (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
+! (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
 todos: 3sf
 |(the) = ella misma¶
 |(The) = Ella misma¶
@@ -8188,7 +8187,7 @@ todos: 3sf
 |(_Del) = De ella misma¶
 |(al) = al ella misma¶
 |(_Al) = Al ella misma¶
-? (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
+! (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
 todos: 3pm
 |(the) = ellos mismos¶
 |(The) = Ellos mismos¶
@@ -8200,7 +8199,7 @@ todos: 3pm
 |(_Del) = De ellos mismos¶
 |(al) = al ellos mismos¶
 |(_Al) = Al ellos mismos¶
-? (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
+! (al) da «al ella misma», «al ellos mismos» o «al ellas mismas»
 todos: 3pf
 |(the) = ellas mismas¶
 |(The) = Ellas mismas¶
@@ -8226,7 +8225,7 @@ todos: 3sm
 |(al) = a él mismo¶
 |(_Al) = A él mismo¶
 
-* infinitivos de abandonar [pendiente]
+* infinitivos de abandonar
 siempre
 |abandonar = abandonar el juego¶
 |acabar = abandonar el juego¶
@@ -8235,12 +8234,12 @@ siempre
 |quit = abandonar el juego¶
 |terminar = abandonar el juego¶
 
-* infinitivos de abraza [pendiente]
+* infinitivos de abraza
 siempre
 |abraza = abrazar¶
 |besa = besar¶
 
-* infinitivos de abre [pendiente]
+* infinitivos de abre
 siempre
 |abre = abrir¶
 
@@ -8254,21 +8253,20 @@ siempre
 |limpia = limpiar¶
 |pule = pulir¶
 
-* infinitivos de aburrido [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+* infinitivos de aburrido
 siempre
 |aburrido = aburridor¶
 |bobo = bobor¶
 |idiota = idiotar¶
 |tonto = tontor¶
 
-* infinitivos de adquiere [pendiente]
+* infinitivos de adquiere
 siempre
 |adquiere = adquirir¶
 |compra = comprar¶
 
 * infinitivos de afuera [pendiente]
-? «levantarse» y «levantarte» pierden el pronombre al cortarse a nueve letras
+! «levantarse» y «levantarte» pierden el pronombre al cortarse a nueve letras
 siempre
 |afuera = salir¶
 |fuera = salir¶
@@ -8276,19 +8274,19 @@ siempre
 |levantart = levantar¶
 |sal = salir¶
 
-* infinitivos de agita [pendiente]
+* infinitivos de agita
 siempre
 |agita = agitar¶
 |ondea = ondear¶
 |sacude = sacudir¶
 
-* infinitivos de ajusta [pendiente]
+* infinitivos de ajusta
 siempre
 |ajusta = ajustar¶
 |fija = fijar¶
 |set = ajustar¶
 
-* infinitivos de anda [pendiente]
+* infinitivos de anda
 siempre
 |anda = andar¶
 |camina = caminar¶
@@ -8303,7 +8301,7 @@ siempre
 |apaga = apagar¶
 |desconect = desconectr¶
 
-* infinitivos de aplasta [pendiente]
+* infinitivos de aplasta
 siempre
 |aplasta = aplastar¶
 |destruye = destruir¶
@@ -8312,19 +8310,19 @@ siempre
 |pisotea = pisotear¶
 |rompe = romper¶
 
-* infinitivos de aprieta [pendiente]
+* infinitivos de aprieta
 siempre
 |aprieta = apretar¶
 |estruja = estrujar¶
 |retuerce = retorcer¶
 |tuerce = torcer¶
 
-* infinitivos de arroja [pendiente]
+* infinitivos de arroja
 siempre
 |arroja = arrojar¶
 |lanza = lanzar¶
 
-* infinitivos de asesina [pendiente]
+* infinitivos de asesina
 siempre
 |asesina = asesinar¶
 |ataca = atacar¶
@@ -8332,7 +8330,7 @@ siempre
 |noquea = noquear¶
 |tortura = torturar¶
 
-* infinitivos de ata [pendiente]
+* infinitivos de ata
 siempre
 |ata = atar¶
 |enchufa = enchufar¶
@@ -8346,15 +8344,15 @@ siempre
 |desatorni = desatornir¶
 |gira = girar¶
 
-* infinitivos de atraviesa [pendiente]
+* infinitivos de atraviesa
 siempre
 |atraviesa = atravesar¶
 
-* infinitivos de baja [pendiente]
+* infinitivos de baja
 siempre
 |baja = bajar¶
 
-* infinitivos de bajarse (en -me, -te o -se) [pendiente]
+* infinitivos de bajarse (en -me, -te o -se)
 todos: 1s
 |bajarse = bajarme¶
 |bajarte = bajarme¶
@@ -8397,32 +8395,31 @@ todos: 3 orco elfas
 |salte = salirse¶
 
 * infinitivos de balancear [pendiente]
-? pierden el pronombre al cortarse a nueve letras
+! pierden el pronombre al cortarse a nueve letras
 siempre
 |balancear = balancear¶
 |balanceat = balancear¶
 |columpiar = columpiar¶
 |columpiat = columpiar¶
 
-* infinitivos de bebe [pendiente]
+* infinitivos de bebe
 siempre
 |bebe = beber¶
 
-* infinitivos de breve [pendiente]
+* infinitivos de breve
 siempre
 |breve = cambiar a modo BREVE¶
 
-* infinitivos de brinca [pendiente]
+* infinitivos de brinca
 siempre
 |brinca = brincar¶
 |salta = saltar¶
 
-* infinitivos de busca [pendiente]
+* infinitivos de busca
 siempre
 |busca = buscar¶
 
-* infinitivos de cabron [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+* infinitivos de cabron
 siempre
 |cabron = cabronr¶
 |cono = conor¶
@@ -8432,16 +8429,16 @@ siempre
 |puta = putar¶
 |puto = putor¶
 
-* infinitivos de cambia [pendiente]
+* infinitivos de cambia
 siempre
 |cambia = cambiar¶
 |transfier = transferir¶
 
-* infinitivos de canta [pendiente]
+* infinitivos de canta
 siempre
 |canta = cantar¶
 
-* infinitivos de cargar [pendiente]
+* infinitivos de cargar
 siempre
 |cargar = cargar un juego previamente guardado en disco¶
 |load = cargar un juego previamente guardado en disco¶
@@ -8449,96 +8446,91 @@ siempre
 |restaurar = cargar un juego previamente guardado en disco¶
 |restore = cargar un juego previamente guardado en disco¶
 
-* infinitivos de cava [pendiente]
+* infinitivos de cava
 siempre
 |cava = cavar¶
 |excava = excavar¶
 
-* infinitivos de cierra [pendiente]
+* infinitivos de cierra
 siempre
 |cierra = cerrar¶
 
-* infinitivos de coge [pendiente]
+* infinitivos de coge
 siempre
 |coge = coger¶
 |recoge = recoger¶
 |toma = tomar¶
 
-* infinitivos de coloca [pendiente]
+* infinitivos de coloca
 siempre
 |coloca = colocar¶
 |echa = echar¶
 |inserta = insertar¶
 |pon = poner¶
 
-* infinitivos de come (en -me, -te o -se) [pendiente]
-? «come» no lleva pronombre
+* infinitivos de come (en -me, -te o -se)
 todos: 1s
 |come = comerme¶
 |comerse = comerme¶
 |comerte = comerme¶
 |comete = comerme¶
-? «come» no lleva pronombre
 todos: 1p
 |come = comernos¶
 |comerse = comernos¶
 |comerte = comernos¶
 |comete = comernos¶
-? «come» no lleva pronombre
 todos: 2s
 |come = comerte¶
 |comerse = comerte¶
 |comerte = comerte¶
 |comete = comerte¶
-? «come» no lleva pronombre
 todos: 2p
 |come = comeros¶
 |comerse = comeros¶
 |comerte = comeros¶
 |comete = comeros¶
-? «come» no lleva pronombre
 todos: 3 orco elfas
 |come = comerse¶
 |comerse = comerse¶
 |comerte = comerse¶
 |comete = comerse¶
 
-* infinitivos de conecta [pendiente]
+* infinitivos de conecta
 siempre
 |conecta = conectar¶
 
-* infinitivos de consulta [pendiente]
+* infinitivos de consulta
 siempre
 |consulta = consultar¶
 
-* infinitivos de corta [pendiente]
+* infinitivos de corta
 siempre
 |corta = cortar¶
 |rasga = rasgar¶
 
-* infinitivos de corto [pendiente]
+* infinitivos de corto
 siempre
 |corto = cambiar a modo SUPERBREVE¶
 |superbrev = cambiar a modo SUPERBREVE¶
 
-* infinitivos de cruza [pendiente]
+* infinitivos de cruza
 siempre
 |cruza = cruzar¶
 |entra = entrar¶
 
-* infinitivos de cubre [pendiente]
+* infinitivos de cubre
 siempre
 |cubre = cubrir¶
 |tapa = tapar¶
 
-* infinitivos de cuenta [pendiente]
+* infinitivos de cuenta
 siempre
 |cuenta = contar¶
 |explica = explicar¶
 |habla = hablar¶
 |narra = narrar¶
 
-* infinitivos de da [pendiente]
+* infinitivos de da
 siempre
 |da = dar¶
 |dale = darle¶
@@ -8546,33 +8538,33 @@ siempre
 |regala = regalar¶
 
 * infinitivos de darse (en -me, -te o -se) [pendiente]
-? «darse» y «dase» llevan dos pronombres
+! «darse» y «dase» llevan dos pronombres
 todos: 1s
 |darse = darleme¶
 |dase = darleme¶
-? «darse» y «dase» llevan dos pronombres
+! «darse» y «dase» llevan dos pronombres
 todos: 1p
 |darse = darlenos¶
 |dase = darlenos¶
-? «darse» y «dase» llevan dos pronombres
+! «darse» y «dase» llevan dos pronombres
 todos: 2s
 |darse = darlete¶
 |dase = darlete¶
-? «darse» y «dase» llevan dos pronombres
+! «darse» y «dase» llevan dos pronombres
 todos: 2p
 |darse = darleos¶
 |dase = darleos¶
-? «darse» y «dase» llevan dos pronombres
+! «darse» y «dase» llevan dos pronombres
 todos: 3 orco elfas
 |darse = darlese¶
 |dase = darlese¶
 
-* infinitivos de deja [pendiente]
+* infinitivos de deja
 siempre
 |deja = dejar¶
 |suelta = soltar¶
 
-* infinitivos de descansa [pendiente]
+* infinitivos de descansa
 siempre
 |descansa = descansar¶
 |ronca = roncar¶
@@ -8586,61 +8578,54 @@ siempre
 |inspeccio = inspeccior¶
 |observa = observar¶
 
-* infinitivos de descubre [pendiente]
+* infinitivos de descubre
 siempre
 |descubre = descubrir¶
 |destapa = destapar¶
 
-* infinitivos de despierta [pendiente]
+* infinitivos de despierta
 siempre
 |despierta = despertar¶
 |espabila = espabilar¶
 
-* infinitivos de desplaza [pendiente]
+* infinitivos de desplaza
 siempre
 |desplaza = desplazar¶
 |empuja = empujar¶
 |menea = menear¶
 |mueve = mover¶
 
-* infinitivos de di [pendiente]
+* infinitivos de di
 siempre
 |di = decir¶
 |dile = decir¶
 |grita = gritar¶
 |responde = responder¶
 
-* infinitivos de dialecto [pendiente]
+* infinitivos de dialecto
 siempre
 |dialecto = cambiar el dialecto del juego¶
 
-* infinitivos de disculpa [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+* infinitivos de disculpa
 siempre
 |disculpa = disculpar¶
 |perdon = perdonr¶
 |perdona = perdonar¶
 |sorry = sorryr¶
 
-* infinitivos de duerme (en -me, -te o -se) [pendiente]
-? «duerme» no lleva pronombre
+* infinitivos de duerme (en -me, -te o -se)
 todos: 1s
 |duerme = dormirme¶
-? «duerme» no lleva pronombre
 todos: 1p
 |duerme = dormirnos¶
-? «duerme» no lleva pronombre
 todos: 2s
 |duerme = dormirte¶
-? «duerme» no lleva pronombre
 todos: 2p
 |duerme = dormiros¶
-? «duerme» no lleva pronombre
 todos: 3 orco elfas
 |duerme = dormirse¶
 
-* infinitivos de echarse (en -me, -te o -se) [pendiente]
-? «echarte» da «sentar», y «echarse», «echar»
+* infinitivos de echarse (en -me, -te o -se)
 todos: 1s
 |echarse = echarme¶
 |echarte = sentarme¶
@@ -8648,7 +8633,6 @@ todos: 1s
 |sentarse = sentarme¶
 |sentarte = sentarme¶
 |sientate = sentarme¶
-? «echarte» da «sentar», y «echarse», «echar»
 todos: 1p
 |echarse = echarnos¶
 |echarte = sentarnos¶
@@ -8656,7 +8640,6 @@ todos: 1p
 |sentarse = sentarnos¶
 |sentarte = sentarnos¶
 |sientate = sentarnos¶
-? «echarte» da «sentar», y «echarse», «echar»
 todos: 2s
 |echarse = echarte¶
 |echarte = sentarte¶
@@ -8664,7 +8647,6 @@ todos: 2s
 |sentarse = sentarte¶
 |sentarte = sentarte¶
 |sientate = sentarte¶
-? «echarte» da «sentar», y «echarse», «echar»
 todos: 2p
 |echarse = echaros¶
 |echarte = sentaros¶
@@ -8672,7 +8654,6 @@ todos: 2p
 |sentarse = sentaros¶
 |sentarte = sentaros¶
 |sientate = sentaros¶
-? «echarte» da «sentar», y «echarse», «echar»
 todos: 3 orco elfas
 |echarse = echarse¶
 |echarte = sentarse¶
@@ -8681,73 +8662,72 @@ todos: 3 orco elfas
 |sentarte = sentarse¶
 |sientate = sentarse¶
 
-* infinitivos de enciende [pendiente]
+* infinitivos de enciende
 siempre
 |enciende = encender¶
 |prende = prender¶
 
 * infinitivos de ensena [pendiente]
-? es «enseñar»
+! es «enseñar»
 siempre
 |ensena = ensenar¶
 |muestra = mostrar¶
 
-* infinitivos de escala [pendiente]
+* infinitivos de escala
 siempre
 |escala = escalar¶
 |trepa = trepar¶
 
 * infinitivos de escucha [pendiente]
-? es «oír», con tilde
+! es «oír», con tilde
 siempre
 |escucha = escuchar¶
 |oye = oir¶
 
-* infinitivos de espabilar [pendiente]
-? pierden el pronombre al cortarse a nueve letras
+* infinitivos de espabilar
 siempre
 |espabilar = despertar¶
 |espabilat = despertar¶
 
-* infinitivos de espera [pendiente]
+* infinitivos de espera
 siempre
 |espera = esperar¶
 |z = esperar¶
 
 * infinitivos de exits [pendiente]
-? «exitsr» no existe; ¿puede verlo quien juega?
+! «exitsr» no existe
 siempre
 |exits = exitsr¶
 |salidas = mostrar las salidas¶
 
-* infinitivos de gesticula [pendiente]
+* infinitivos de gesticula
 siempre
 |gesticula = gesticular¶
 
-* infinitivos de guardar [pendiente]
+* infinitivos de guardar
 siempre
 |guardar = guardar en disco el estado del juego¶
 |salvar = guardar en disco el estado del juego¶
 |save = guardar en disco el estado del juego¶
 
-* infinitivos de huele [pendiente]
+* infinitivos de huele
 siempre
 |huele = oler¶
 |olfatea = olfatear¶
 
-* infinitivos de i [pendiente]
+* infinitivos de i
 siempre
 |i = mostrar inventario¶
 |inv = mostrar inventario¶
 |inventari = mostrar inventario¶
 
-* infinitivos de ingiere [pendiente]
+* infinitivos de ingiere
 siempre
 |ingiere = ingerir¶
 |mastica = masticar¶
 |traga = tragar¶
 
-* infinitivos de interroga [pendiente]
+* infinitivos de interroga
 siempre
 |interroga = interrogar¶
 |pregunta = preguntar¶
@@ -8761,94 +8741,86 @@ siempre
 |mira = mirar¶
 |ver = verr¶
 
-* infinitivos de lame (en -me, -te o -se) [pendiente]
-? «lame» no lleva pronombre
+* infinitivos de lame (en -me, -te o -se)
 todos: 1s
 |lame = lamerme¶
-? «lame» no lleva pronombre
 todos: 1p
 |lame = lamernos¶
-? «lame» no lleva pronombre
 todos: 2s
 |lame = lamerte¶
-? «lame» no lleva pronombre
 todos: 2p
 |lame = lameros¶
-? «lame» no lleva pronombre
 todos: 3 orco elfas
 |lame = lamerse¶
 
-* infinitivos de lamento [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+* infinitivos de lamento
 siempre
 |lamento = lamentor¶
 |siento = sientor¶
 
-* infinitivos de largo [pendiente]
+* infinitivos de largo
 siempre
 |largo = cambiar a modo LARGO¶
 
-* infinitivos de lee [pendiente]
+* infinitivos de lee
 siempre
 |lee = leer¶
 
-* infinitivos de llena [pendiente]
+* infinitivos de llena
 siempre
 |llena = llenar¶
 |rellena = rellenar¶
 
-* infinitivos de lleva [pendiente]
-? «sujeta» da «llevar», que es otra cosa
+* infinitivos de lleva
 siempre
 |lleva = llevar¶
 |sujeta = llevar¶
 
-* infinitivos de lo [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+* infinitivos de lo
 siempre
 |lo = lor¶
 
-* infinitivos de lucha [pendiente]
+* infinitivos de lucha
 siempre
 |lucha = luchar¶
 
-* infinitivos de lugares [pendiente]
+* infinitivos de lugares
 siempre
 |lugares = listar los lugares visitados¶
 |places = listar los lugares visitados¶
 
 * infinitivos de menearse (en -me, -te o -se) [pendiente]
-? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+! «menearte» añade el pronombre a un infinitivo que ya lo lleva
 todos: 1s
 |menearse = balancearme¶
 |menearte = menearterme¶
 |meneate = balancearme¶
-? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+! «menearte» añade el pronombre a un infinitivo que ya lo lleva
 todos: 1p
 |menearse = balancearnos¶
 |menearte = menearternos¶
 |meneate = balancearnos¶
-? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+! «menearte» añade el pronombre a un infinitivo que ya lo lleva
 todos: 2s
 |menearse = balancearte¶
 |menearte = menearterte¶
 |meneate = balancearte¶
-? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+! «menearte» añade el pronombre a un infinitivo que ya lo lleva
 todos: 2p
 |menearse = balancearos¶
 |menearte = menearteros¶
 |meneate = balancearos¶
-? «menearte» añade el pronombre a un infinitivo que ya lo lleva
+! «menearte» añade el pronombre a un infinitivo que ya lo lleva
 todos: 3 orco elfas
 |menearse = balancearse¶
 |menearte = menearterse¶
 |meneate = balancearse¶
 
-* infinitivos de mete (en -me, -te o -se) [pendiente]
+* infinitivos de mete (en -me, -te o -se)
 siempre
 |mete = meter¶
 
-* infinitivos de meteme (en -me, -te o -se) [pendiente]
+* infinitivos de meteme (en -me, -te o -se)
 todos: 1s
 |meteme = meterme¶
 |meterme = meterme¶
@@ -8880,78 +8852,78 @@ todos: 3 orco elfas
 |meterte = meterse¶
 |metete = meterse¶
 
-* infinitivos de nada [pendiente]
+* infinitivos de nada
 siempre
 |nada = nadar¶
 
-* infinitivos de normal [pendiente]
+* infinitivos de normal
 siempre
 |normal = volver al modo de descripciones inicial¶
 
-* infinitivos de noscript [pendiente]
+* infinitivos de noscript
 siempre
 |noscript = desactivar la transcripción a disco¶
 |notranscr = desactivar la transcripción a disco¶
 |unscript = desactivar la transcripción a disco¶
 
 * infinitivos de notificac [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+! «notificacr»: el diccionario corta el verbo a nueve letras, y le añade una «r»
 siempre
 |notificac = notificacr¶
 |notificar = cambiar el estado de la NOTIFICACIÓN de PUNTOS¶
 |notify = cambiar el estado de la NOTIFICACIÓN de PUNTOS¶
 
-* infinitivos de nx [pendiente]
+* infinitivos de nx
 siempre
 |nx = responder "no"¶
 
-* infinitivos de objects [pendiente]
+* infinitivos de objects
 siempre
 |objects = listar los objetos que se han tenido¶
 |objetos = listar los objetos que se han tenido¶
 
-* infinitivos de ora [pendiente]
+* infinitivos de ora
 siempre
 |ora = orar¶
 |reza = rezar¶
 
 * infinitivos de p [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
-? «pronames» es «pronombres»
+! «pr»: añade una «r» a una abreviatura
+! «pronames» es «pronombres»
 siempre
 |p = pr¶
 |pronombre = ver el estado de los pronames¶
 
-* infinitivos de paladea [pendiente]
+* infinitivos de paladea
 siempre
 |paladea = paladear¶
 |prueba = probar¶
 |saborea = saborear¶
 
 * infinitivos de palanca [pendiente]
+! en «¿Qué quieres hacer palanca en?» la preposición queda suelta
 siempre
 |palanca = hacer palanca en¶
 
-* infinitivos de palpa [pendiente]
+* infinitivos de palpa
 siempre
 |palpa = palpar¶
 |toca = tocar¶
 
-* infinitivos de pasa [pendiente]
+* infinitivos de pasa
 siempre
 |pasa = pasar¶
 
-* infinitivos de pide [pendiente]
+* infinitivos de pide
 siempre
 |pide = pedir¶
 |pidele = pedir¶
 
-* infinitivos de piensa [pendiente]
+* infinitivos de piensa
 siempre
 |piensa = pensar¶
 
-* infinitivos de ponerme (en -me, -te o -se) [pendiente]
-? «viste» no lleva pronombre
+* infinitivos de ponerme (en -me, -te o -se)
 todos: 1s
 |ponerme = ponerme¶
 |ponerse = ponerme¶
@@ -8964,7 +8936,6 @@ todos: 1s
 |viste = ponerme¶
 |visteme = ponerme¶
 |vistete = ponerme¶
-? «viste» no lleva pronombre
 todos: 1p
 |ponerme = ponernos¶
 |ponerse = ponernos¶
@@ -8977,7 +8948,6 @@ todos: 1p
 |viste = ponernos¶
 |visteme = ponernos¶
 |vistete = ponernos¶
-? «viste» no lleva pronombre
 todos: 2s
 |ponerme = ponerte¶
 |ponerse = ponerte¶
@@ -8990,7 +8960,6 @@ todos: 2s
 |viste = ponerte¶
 |visteme = ponerte¶
 |vistete = ponerte¶
-? «viste» no lleva pronombre
 todos: 2p
 |ponerme = poneros¶
 |ponerse = poneros¶
@@ -9003,7 +8972,6 @@ todos: 2p
 |viste = poneros¶
 |visteme = poneros¶
 |vistete = poneros¶
-? «viste» no lleva pronombre
 todos: 3 orco elfas
 |ponerme = ponerse¶
 |ponerse = ponerse¶
@@ -9017,31 +8985,31 @@ todos: 3 orco elfas
 |visteme = ponerse¶
 |vistete = ponerse¶
 
-* infinitivos de pt [pendiente]
+* infinitivos de pt
 siempre
 |pt = conocer la puntuación detallada¶
 |total = conocer la puntuación detallada¶
 
-* infinitivos de pulsa [pendiente]
+* infinitivos de pulsa
 siempre
 |pulsa = pulsar¶
 
-* infinitivos de puntos [pendiente]
+* infinitivos de puntos
 siempre
 |puntos = conocer la puntuación¶
 |puntuacio = conocer la puntuación¶
 |score = conocer la puntuación¶
 
-* infinitivos de quema [pendiente]
+* infinitivos de quema
 siempre
 |quema = quemar¶
 
-* infinitivos de quita [pendiente]
+* infinitivos de quita
 siempre
 |quita = quitar¶
 |quitale = quitarle¶
 
-* infinitivos de quitame (en -me, -te o -se) [pendiente]
+* infinitivos de quitame (en -me, -te o -se)
 todos: 1s
 |quitame = quitarme¶
 |quitarme = quitarme¶
@@ -9098,47 +9066,47 @@ todos: 3 orco elfas
 |sacarte = quitarse¶
 |sacate = quitarse¶
 
-* infinitivos de rebusca [pendiente]
+* infinitivos de rebusca
 siempre
 |rebusca = rebuscar¶
 |registra = registrar¶
 
-* infinitivos de reiniciar [pendiente]
+* infinitivos de reiniciar
 siempre
 |reiniciar = reiniciar el juego¶
 
-* infinitivos de saca [pendiente]
+* infinitivos de saca
 siempre
 |saca = sacar¶
 
-* infinitivos de saluda [pendiente]
+* infinitivos de saluda
 siempre
 |saluda = saludar¶
 
-* infinitivos de script [pendiente]
+* infinitivos de script
 siempre
 |script = activar la transcripción a disco¶
 |transcrip = activar la transcripción a disco¶
 
 * infinitivos de si [pendiente]
-? no son verbos y salen palabras que no existen; ¿puede verlas quien juega?
+! «sír»: añade una «r» a «sí»
 siempre
 |si = responder "sí"¶
 |sí = sír¶
 
-* infinitivos de sienta [pendiente]
+* infinitivos de sienta
 siempre
 |sienta = sentar¶
 
-* infinitivos de sopla [pendiente]
+* infinitivos de sopla
 siempre
 |sopla = soplar¶
 
-* infinitivos de sube [pendiente]
+* infinitivos de sube
 siempre
 |sube = subir¶
 
-* infinitivos de subete (en -me, -te o -se) [pendiente]
+* infinitivos de subete (en -me, -te o -se)
 todos: 1s
 |subete = subirme¶
 |subirse = subirme¶
@@ -9160,40 +9128,40 @@ todos: 3 orco elfas
 |subirse = subirse¶
 |subirte = subirse¶
 
-* infinitivos de tira [pendiente]
+* infinitivos de tira
 siempre
 |tira = tirar¶
 
-* infinitivos de vacia [pendiente]
+* infinitivos de vacia
 siempre
 |vacia = vaciar¶
 
 * infinitivos de verbose (en -me, -te o -se) [pendiente]
-? añade un pronombre a «LARGO»
+! añade un pronombre a «LARGO»
 todos: 1s
 |verbose = cambiar a modo LARGOme¶
-? añade un pronombre a «LARGO»
+! añade un pronombre a «LARGO»
 todos: 1p
 |verbose = cambiar a modo LARGOnos¶
-? añade un pronombre a «LARGO»
+! añade un pronombre a «LARGO»
 todos: 2s
 |verbose = cambiar a modo LARGOte¶
-? añade un pronombre a «LARGO»
+! añade un pronombre a «LARGO»
 todos: 2p
 |verbose = cambiar a modo LARGOos¶
-? añade un pronombre a «LARGO»
+! añade un pronombre a «LARGO»
 todos: 3 orco elfas
 |verbose = cambiar a modo LARGOse¶
 
-* infinitivos de verificar [pendiente]
+* infinitivos de verificar
 siempre
 |verificar = verificar la corrección del juego¶
 
-* infinitivos de version [pendiente]
+* infinitivos de version
 siempre
 |version = conocer el número de VERSIÓN del juego¶
 
-* infinitivos de vete (en -me, -te o -se) [pendiente]
+* infinitivos de vete (en -me, -te o -se)
 todos: 1s
 |vete = irme¶
 todos: 1p
@@ -9205,18 +9173,17 @@ todos: 2p
 todos: 3 orco elfas
 |vete = irse¶
 
-* infinitivos de x [pendiente]
+* infinitivos de x
 siempre
 |x = examinar¶
 
-* verbo coger según el dialecto [pendiente]
+* verbo coger según el dialecto
 siempre
 |(coge) = coger¶
 |(MCoge) = Coger¶
 |(MMCoge) = COGER¶
 
-* respuestas de DIALECTO [pendiente]
-? «estás» y «puedes» no siguen la voz; ¿se dirigen a quien juega?
+* respuestas de DIALECTO
 siempre
 |Actualmente estás jugando en el dialecto castellano. Puedes elegir dialecto usando el comando DIALECTO SUDAMERICANO o bien DIALECTO CASTELLANO.¶
 |Elegido dialecto SUDAMERICANO.¶
@@ -9465,7 +9432,7 @@ botas: elfas
 agua
 |Antes tendrías quetomarla, y no sabes si se dejará.¶
 
-* Take 1 en sudamericano [pendiente]
+* Take 1 en sudamericano
 gorro perro yo
 |Tomado.¶
 botas
@@ -9473,161 +9440,140 @@ botas
 ana agua
 |Tomada.¶
 
-* verbo coger según el dialecto en sudamericano [pendiente]
+* verbo coger según el dialecto en sudamericano
 siempre
 |(coge) = tomar¶
 |(MCoge) = Tomar¶
 |(MMCoge) = TOMAR¶
 
-* respuestas de DIALECTO en sudamericano [pendiente]
-? «estás» y «puedes» no siguen la voz; ¿se dirigen a quien juega?
+* respuestas de DIALECTO en sudamericano
 siempre
 |Actualmente estás jugando en el dialecto sudamericano. Puedes elegir dialecto usando el comando DIALECTO SUDAMERICANO o bien DIALECTO CASTELLANO.¶
 |Elegido dialecto SUDAMERICANO.¶
 |Elegido dialecto CASTELLANO.¶
 
-* infinitivos de abstract [pendiente]
+* infinitivos de abstract
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |abstract = abstractr¶
 |xmueve = xmuever¶
 
-* infinitivos de acciones [pendiente]
+* infinitivos de acciones
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |acciones = accionesr¶
 |actions = actionsr¶
 
-* infinitivos de acentos [pendiente]
+* infinitivos de acentos
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |acentos = acentosr¶
 
-* infinitivos de alcance [pendiente]
+* infinitivos de alcance
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |alcance = alcancer¶
 |scope = scoper¶
 
-* infinitivos de aleatorio [pendiente]
+* infinitivos de aleatorio
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |aleatorio = aleatorior¶
 |predecibl = predeciblr¶
 |random = randomr¶
 
-* infinitivos de arboljueg [pendiente]
+* infinitivos de arboljueg
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |arboljueg = arboljuegr¶
 |tree = treer¶
 |xarbol = xarbolr¶
 
-* infinitivos de cambios [pendiente]
+* infinitivos de cambios
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |cambios = cambiosr¶
 |changes = changesr¶
 
-* infinitivos de daemons [pendiente]
+* infinitivos de daemons
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |daemons = daemonsr¶
 |temporiza = temporizar¶
 |timers = timersr¶
 
-* infinitivos de dict [pendiente]
+* infinitivos de dict
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |dict = dictr¶
 |showdict = showdictr¶
 |xdicciona = xdiccionar¶
 
-* infinitivos de gonear [pendiente]
+* infinitivos de gonear
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |gonear = gonearr¶
 
-* infinitivos de goto [pendiente]
+* infinitivos de goto
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |goto = gotor¶
 
-* infinitivos de grabacion [pendiente]
+* infinitivos de grabacion
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |grabacion = grabacionr¶
 |recording = recordingr¶
 
-* infinitivos de irdonde [pendiente]
+* infinitivos de irdonde
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |irdonde = irdonder¶
 |xir = xirr¶
 
-* infinitivos de mensajes [pendiente]
+* infinitivos de mensajes
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |mensajes = mensajesr¶
 |messages = messagesr¶
 |routines = routinesr¶
 |rutinas = rutinasr¶
 
-* infinitivos de purloin [pendiente]
+* infinitivos de purloin
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |purloin = purloinr¶
 |xroba = xrobar¶
 
-* infinitivos de replay [pendiente]
+* infinitivos de replay
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |replay = replayr¶
 |reproduci = reproducir¶
 
-* infinitivos de showobj [pendiente]
+* infinitivos de showobj
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |showobj = showobjr¶
 |xobjeto = xobjetor¶
 
-* infinitivos de trace [pendiente]
+* infinitivos de trace
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |trace = tracer¶
 |traza = trazar¶
 
-* infinitivos de xlista [pendiente]
+* infinitivos de xlista
 @ DEBUG: el verbo solo existe con DEBUG
 siempre
 |xlista = xlistar¶
 
-* infinitivos de xverbo [pendiente]
+* infinitivos de xverbo
 @ DEBUG: el verbo solo existe con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |xverbo = xverbor¶
 
-* infinitivos de glklist [pendiente]
+* infinitivos de glklist
 @ Glulx con DEBUG: el verbo solo existe en Glulx con DEBUG
-? no son infinitivos, pero solo los ve quien prueba un juego
 siempre
 |glklist = glklistr¶
