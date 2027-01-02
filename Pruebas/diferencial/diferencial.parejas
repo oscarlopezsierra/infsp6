@@ -54,7 +54,7 @@ down | baja
 
 * ponerse varias prendas
 sit 4
-~ «ponte» no admite varios objetos
+~ «ponte» no admite varios objetos (PR 9)
 en: ABRIGO.moved=sí, ABRIGO.worn=sí, RELOJ.cuenta=1, SOMBRERO.moved=sí, SOMBRERO.worn=sí, turno=1, acción JUGADOR Wear SOMBRERO -, acción JUGADOR Wear ABRIGO -
 es: ABRIGO.moved=no, ABRIGO.worn=no, RELOJ.cuenta=0, SOMBRERO.moved=no, SOMBRERO.worn=no, turno=0, error 7
 wear hat and coat | ponte el sombrero y el abrigo
@@ -68,13 +68,13 @@ ann, take off hat | ana, quítate el sombrero
 
 * orden a un personaje: quitar con «quita»
 sit 1
-~ la orden la ejecuta el protagonista, no Ana
+~ la orden la ejecuta el protagonista, no Ana (PR 7)
 en: SOMBRERO.worn=no, acción orden a ANA Disrobe SOMBRERO -, acción ANA Disrobe SOMBRERO -
 es: SOMBRERO.worn=sí, acción JUGADOR Take SOMBRERO -
 ann, take off hat | ana, quita el sombrero
 
 * orden a un personaje: subir
-~ la orden la ejecuta el protagonista, no Ana
+~ la orden la ejecuta el protagonista, no Ana (PR 7)
 en: ANA.en=DESVAN, DESVAN.visited=no, JUGADOR.en=COCINA, lugar=COCINA, lugar_real=COCINA, acción orden a ANA Go DIR15 -, acción ANA Go DIR15 -
 es: ANA.en=COCINA, DESVAN.visited=sí, JUGADOR.en=DESVAN, lugar=DESVAN, lugar_real=DESVAN, acción JUGADOR Go DIR15 -
 ann, go up | ana, sube
@@ -96,3 +96,183 @@ wait | espera
 quit | abandonar
 no | no
 wait | espera
+
+# Moverse, entrar y salir.
+
+* ir en una dirección
+go | ve
+go north | ve al norte
+leave south | vete al sur
+leave | vete
+
+* entrar y salir del lugar
+exit | sal
+enter | entra
+out | fuera
+go in | entra
+outside | afuera
+in | entra
+
+* subirse y bajarse
+enter table | súbete a la mesa
+stand | levántate
+go table | ve a la mesa
+stand up | levántate
+get on table | súbete a la mesa
+get off table | baja de la mesa
+stand on table | sube a la mesa
+exit | sal
+sit on table | siéntate en la mesa
+
+* meterse en un recipiente y salir
+go into trunk | entra en el baúl
+exit | sal
+get in trunk | métete en el baúl
+exit | sal
+leave through trunk | entra por el baúl
+exit | sal
+sit in trunk | siéntate en el baúl
+
+* salir de algo nombrándolo
+sit 7
+~ adaptación: «sal de» pasa antes por GetOff, y Exit llega sin objeto
+en: acción JUGADOR Exit BAUL -
+es: acción JUGADOR GetOff BAUL -, acción JUGADOR Exit - -
+exit trunk | sal del baúl
+enter trunk | entra en el baúl
+~ adaptación: «sal de» pasa antes por GetOff, y Exit llega sin objeto
+en: acción JUGADOR Exit BAUL -
+es: acción JUGADOR GetOff BAUL -, acción JUGADOR Exit - -
+get out of trunk | sal del baúl
+
+* ir fuera desde encima de algo
+sit 6
+~ «ve fuera» es Go, y además de bajar de la mesa sale del lugar (PR 10)
+en: JARDIN.visited=no, JUGADOR.en=COCINA, lugar=COCINA, lugar_real=COCINA, acción JUGADOR Exit - -
+es: JARDIN.visited=sí, JUGADOR.en=JARDIN, lugar=JARDIN, lugar_real=JARDIN, acción JUGADOR Go DIR18 -, acción JUGADOR Exit MESA -
+go out | ve fuera
+
+* sentarse encima de algo
+~ «siéntate» no admite «encima de» (PR 10)
+en: JUGADOR.en=MESA, RELOJ.cuenta=1, turno=1, acción JUGADOR Enter MESA -
+es: JUGADOR.en=COCINA, RELOJ.cuenta=0, turno=0, error 1
+sit on top of table | siéntate encima de la mesa
+
+* trepar y saltar
+climb table | escala la mesa
+climb up table | trepa por la mesa
+jump | salta
+jump in trunk | salta en el baúl
+jump into trunk | salta dentro del baúl
+jump over table | salta por encima de la mesa
+jump upon table | salta arriba de la mesa
+
+* saltar encima de algo
+~ «salta» no admite «encima de» (PR 10)
+en: JUGADOR.en=MESA, RELOJ.cuenta=1, turno=1, acción JUGADOR JumpOn MESA -, acción JUGADOR Enter MESA -
+es: JUGADOR.en=COCINA, RELOJ.cuenta=0, turno=0, error 4
+jump on table | salta encima de la mesa
+
+# Manejar objetos.
+
+* coger de varias formas
+get lamp | coge la lámpara
+pick up hat and coat | recoge el sombrero y el abrigo
+pick red ball and green ball up | toma la bola roja y la bola verde
+peel coin | coge la moneda
+peel off key | coge la llave
+
+* coger y dejar varios objetos
+sit 4
+drop hat and coat | deja el sombrero y el abrigo
+carry hat and coat | lleva el sombrero y el abrigo
+put down hat and coat | suelta el sombrero y el abrigo
+hold hat and coat | sujeta el sombrero y el abrigo
+put hat and coat down | deja el sombrero y el abrigo
+
+* sacar y meter varios objetos
+sit 4
+sit 8
+take key and coin from box | saca la llave y la moneda de la caja
+insert hat and coat in box | mete el sombrero y el abrigo en la caja
+get hat and coat off box | coge el sombrero y el abrigo de la caja
+drop key and coin into box | deja la llave y la moneda en la caja
+put hat and coat inside box | pon el sombrero y el abrigo dentro de la caja
+
+* poner varios objetos sobre algo
+sit 4
+put hat and coat on table | pon el sombrero y el abrigo sobre la mesa
+take hat and coat | coge el sombrero y el abrigo
+drop hat and coat onto table | deja el sombrero y el abrigo encima de la mesa
+
+* quitar varios objetos
+sit 8
+~ adaptación: «quita» sin recipiente es Take, con el mismo efecto
+en: acción JUGADOR Remove MONEDA -
+es: acción JUGADOR Take MONEDA -
+remove coin | quita la moneda
+put coin in box | mete la moneda en la caja
+~ «quita» no admite varios objetos (PR 9)
+en: LLAVE.en=JUGADOR, LLAVE.moved=sí, MONEDA.en=JUGADOR, RELOJ.cuenta=3, turno=3, acción JUGADOR Remove LLAVE -, acción JUGADOR Remove MONEDA -
+es: LLAVE.en=CAJA, LLAVE.moved=no, MONEDA.en=CAJA, RELOJ.cuenta=2, turno=2, error 7
+remove key and coin | quita la llave y la moneda
+
+* quitar varios objetos de un recipiente
+sit 8
+remove coin from box | quita la moneda de la caja
+put coin in box | mete la moneda en la caja
+~ «quita» no admite varios objetos (PR 9)
+en: LLAVE.en=JUGADOR, LLAVE.moved=sí, MONEDA.en=JUGADOR, RELOJ.cuenta=3, turno=3, acción JUGADOR Remove LLAVE CAJA, acción JUGADOR Remove MONEDA CAJA
+es: LLAVE.en=CAJA, LLAVE.moved=no, MONEDA.en=CAJA, RELOJ.cuenta=2, turno=2, error 7
+remove key and coin from box | quita la llave y la moneda de la caja
+
+* vaciar
+empty box | vacía la caja
+put coin in box | mete la moneda en la caja
+empty out box | vacía la caja
+put coin in box | mete la moneda en la caja
+empty box out | vacía la caja
+
+* vaciar en otro sitio
+empty box into trunk | vacía la caja dentro del baúl
+empty trunk onto table | vacía el baúl sobre la mesa
+
+* transferir
+transfer key to box | transfiere la llave a la caja
+push coin to table | mueve la moneda a la mesa
+
+* transferirse algo
+~ «transfiere X a mí» no se entiende (PR 7)
+en: LLAVE.en=JUGADOR, LLAVE.moved=sí, RELOJ.cuenta=1, turno=1, acción JUGADOR Take LLAVE JUGADOR
+es: LLAVE.en=COCINA, LLAVE.moved=no, RELOJ.cuenta=0, turno=0, error 4
+transfer key to me | transfiere la llave a mí
+
+* empujar y tirar
+push trunk | empuja el baúl
+pull trunk | tira del baúl
+push trunk north | empuja el baúl hacia el norte
+
+* empujar a una dirección
+~ «empuja X al norte» se toma por Transfer (PR 7)
+en: BAUL.en=JARDIN, JARDIN.visited=sí, JUGADOR.en=JARDIN, lugar=JARDIN, lugar_real=JARDIN, acción JUGADOR PushDir BAUL DIR7, acción JUGADOR Go DIR7 -
+es: BAUL.en=COCINA, JARDIN.visited=no, JUGADOR.en=COCINA, lugar=COCINA, lugar_real=COCINA, acción JUGADOR Transfer BAUL DIR7
+push trunk north | empuja el baúl al norte
+
+* lanzar contra algo
+sit 2
+throw key at box | lanza la llave contra la caja
+throw key at ann | lanza la llave a ana
+
+* lanzar sobre algo
+sit 2
+~ «lanza» no admite «sobre» (PR 10)
+en: LLAVE.moved=sí, RELOJ.cuenta=1, turno=1, acción JUGADOR ThrowAt LLAVE MESA
+es: LLAVE.moved=no, RELOJ.cuenta=0, turno=0, error 1
+throw key on table | lanza la llave sobre la mesa
+
+* lanzar sin destino
+sit 2
+~ adaptación: «lanza X» pregunta a dónde
+en: LLAVE.moved=sí, RELOJ.cuenta=1, turno=1, acción JUGADOR ThrowAt LLAVE -
+es: LLAVE.moved=no, RELOJ.cuenta=0, turno=0, acción JUGADOR Miscellany.49 - -
+throw key | lanza la llave

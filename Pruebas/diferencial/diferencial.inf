@@ -20,12 +20,12 @@ Include ">nombres-en.h";
 
 Object cocina
   class N_Cocina
-  with clave "COCINA", n_to jardin, u_to desvan,
+  with clave "COCINA", n_to jardin, out_to jardin, u_to desvan,
   has light;
 
 Object jardin
   class N_Jardin
-  with clave "JARDIN", s_to cocina,
+  with clave "JARDIN", s_to cocina, in_to cocina,
   has light;
 
 Object desvan
@@ -51,6 +51,14 @@ Object armario cocina
   class N_Armario
   with clave "ARMARIO", with_key llave,
   has container openable lockable locked static;
+
+! Se puede entrar en él y empujarlo a otro lugar.
+Object baul cocina
+  class N_Baul
+  with
+    clave "BAUL",
+    before [; PushDir: AllowPushDir(); rtrue; ],
+  has container enterable open static;
 
 Object llave cocina
   class N_Llave
@@ -90,7 +98,7 @@ Object ana cocina
         rtrue;
     ],
     life [;
-      Give:
+      Give, ThrowAt:
         move noun to self;
         print "OK.^";
         rtrue;
@@ -111,6 +119,8 @@ Object reloj
       4: move sombrero to player; move abrigo to player;
       5: move sombrero to player; give sombrero worn;
       6: move player to mesa;
+      7: move player to baul;
+      8: move llave to caja;
       default: AnotaError(0);
     }
 ];
